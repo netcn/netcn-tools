@@ -26,13 +26,9 @@ live data sources and fail visibly when unavailable.
 
 ## License
 
-- Content (tool descriptions, data, text): CC BY 4.0.
-- Code (HTML/CSS/JS, build scripts): MIT.
-- `pdf-lib` is MIT, Copyright (c) 2019 Andrew Dillon; see `THIRD_PARTY.md`.
+- Content (tool descriptions, data, text) and code (HTML/CSS/JS, build scripts): CC BY 4.0.
+- `pdf-lib` remains MIT, Copyright (c) 2019 Andrew Dillon; see `THIRD_PARTY.md`.
 
 Commercial use, modification and redistribution are allowed with credit to
 **netcn.org**, a link to <https://netcn.org/> and the CC BY 4.0 license. See
 `LICENSING.md`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
