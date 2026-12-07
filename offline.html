@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<title>离线 · Offline | netcn 工具</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f7;--ink:#12262b;--muted:#5b7075;--card:#fff;--line:#dce4e5;--teal:#0e7490}
+@media (prefers-color-scheme:dark){:root{--bg:#05080d;--ink:#e9eff6;--muted:#98a6b7;--card:#0b1219;--line:#1a2733;--teal:#22d3ee}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.card{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px 30px;box-shadow:0 18px 50px rgba(11,20,22,.08)}
+.badge{display:inline-flex;align-items:center;gap:8px;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.badge img{width:28px;height:28px;border-radius:8px}
+h1{font-size:28px;line-height:1.25;margin:18px 0 10px}
+p{margin:0 0 14px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:11px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+a.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.small{font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<main class="card">
+  <span class="badge"><img src="/assets/icon-192.png" alt="">netcn tools</span>
+  <h1>现在处于离线状态<br>You are offline</h1>
+  <p>网络恢复后刷新即可继续。已缓存的计算器仍可打开；汇率需要联网，离线时会明确显示数据获取失败。</p>
+  <p>Refresh when you are back online. Cached calculators still work; exchange rates need the network and will show a visible failure while offline.</p>
+  <div class="actions"><a class="primary" href="/">返回首页 · Home</a><a href="/en/">English</a></div>
+  <p class="small">netcn 工具 · 本地计算，文件不上传 / Local processing, no file uploads.</p>
+</main>
+</body>
+</html>
