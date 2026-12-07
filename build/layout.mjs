@@ -1,6 +1,6 @@
-﻿const SITE = 'https://tools.netcn.org';
+const SITE = 'https://tools.netcn.org';
 const ASSET = '20261207h4';
-const SHELL_JS = '20261207a5';
+const SHELL_JS = '20261207f1';
 const SHELL_CSS = '20261207a2';
 
 export { SITE, ASSET, SHELL_JS, SHELL_CSS };
@@ -155,7 +155,7 @@ function footer(lang) {
   <nav class="nc-foot-nav" aria-label="${isEn(lang) ? 'netcn sites' : 'netcn 站点'}">
 ${links.map(([href, key, text]) => `<a href="${href}" data-nc-to="${key}"${key === 'tools' ? ' aria-current="page"' : ''}>${esc(text)}</a>`).join('')}
   </nav>
-  <span class="nc-foot-note">© 2011–2026 netcn.org</span>
+  <span class="nc-foot-note">CC BY 4.0 · netcn.org</span>
   <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">${isEn(lang) ? 'Disclaimer' : '免责声明'}</a>
   <span class="nc-foot-site">${isEn(lang) ? 'Tools · local processing' : '工具站 · 本地计算'}</span>
 </footer>`;
