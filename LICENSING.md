@@ -37,10 +37,9 @@ file (`LICENSE` or `LICENSE.txt`).
 
 ## Third-party assets
 
-Third-party assets keep their own licenses. If this repository includes
-`tools/assets/vendor/pdf-lib.min.js`, that library is MIT licensed,
+Third-party assets keep their own licenses. If this repository includes `assets/vendor/pdf-lib.min.js`, that library is MIT licensed,
 Copyright (c) 2019 Andrew Dillon; see `THIRD_PARTY.md` and
-`tools/assets/vendor/pdf-lib.LICENSE.txt`. Other repositories may not include
+`assets/vendor/pdf-lib.LICENSE.txt`. Other repositories may not include
 that file.
 
 If a file contains its own license or copyright notice, that notice controls
