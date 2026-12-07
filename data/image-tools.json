@@ -1,0 +1,435 @@
+{
+  "tools": [
+    {
+      "id": "image-compress",
+      "slug": "files/image-compress",
+      "zh": "图片压缩",
+      "en": "Image Compressor",
+      "aliases": [
+        "图片压缩",
+        "压缩图片",
+        "照片压缩",
+        "compress image",
+        "image compressor",
+        "jpg compress"
+      ],
+      "desc": {
+        "zh": "在浏览器本地压缩 JPG、PNG、WebP，可调质量和最大宽度。",
+        "en": "Compress JPG, PNG and WebP locally with adjustable quality and max width."
+      },
+      "intro": {
+        "zh": "选择图片，调整质量、最大宽度和输出格式，在浏览器本地压缩并下载。页面会显示原图尺寸、原始大小和压缩后大小；文件不会上传到服务器，适合压小照片、截图和网页素材。",
+        "en": "Choose an image, adjust quality, maximum width and output format, then compress and download locally in your browser. The page shows original dimensions, original size and compressed size; files are never uploaded, making it useful for photos, screenshots and web assets."
+      },
+      "notes": {
+        "zh": "JPEG 不支持透明，透明区域会变成白色或黑色；PNG 压缩通常不会显著减小照片体积；WebP 一般比 JPEG 更小，但旧软件可能不支持。压缩会重新编码并移除 EXIF 等元数据，重要原图请先备份。超大图片受设备内存限制。",
+        "en": "JPEG does not support transparency and transparent areas become white or black; PNG compression often does little for photos; WebP is usually smaller than JPEG but older software may not support it. Compression re-encodes the image and strips metadata such as EXIF, so keep the original. Very large images are limited by device memory."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "压缩会损失画质吗？",
+            "en": "Does compression reduce quality?"
+          },
+          "a": {
+            "zh": "JPEG/WebP 是有损压缩，质量越低体积越小、细节越少；PNG 为无损，但照片体积可能仍然很大。",
+            "en": "JPEG/WebP are lossy: lower quality means smaller files and fewer details. PNG is lossless, but photos may still be large."
+          }
+        },
+        {
+          "q": {
+            "zh": "图片会上传吗？",
+            "en": "Are images uploaded?"
+          },
+          "a": {
+            "zh": "不会。读取、缩放、编码和下载都在浏览器本地完成。",
+            "en": "No. Reading, resizing, encoding and downloading all happen locally in your browser."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么 PNG 压缩后没变小？",
+            "en": "Why is the PNG not much smaller?"
+          },
+          "a": {
+            "zh": "PNG 是无损格式，照片类内容本身压缩率有限；要显著变小可改用 JPEG 或 WebP。",
+            "en": "PNG is lossless and compresses photos poorly; use JPEG or WebP for a much smaller file."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API",
+        "browser image encoders",
+        "EXIF metadata note"
+      ]
+    },
+    {
+      "id": "image-convert",
+      "slug": "files/image-convert",
+      "zh": "图片格式转换",
+      "en": "Image Converter",
+      "aliases": [
+        "图片格式",
+        "PNG转JPG",
+        "JPG转PNG",
+        "WebP",
+        "image converter",
+        "png to jpg"
+      ],
+      "desc": {
+        "zh": "在 JPG、PNG、WebP 之间本地转换，支持质量调节。",
+        "en": "Convert between JPG, PNG and WebP locally with quality control."
+      },
+      "intro": {
+        "zh": "选择图片并指定输出格式，浏览器会在本地重新编码并生成下载文件。支持 JPG、PNG、WebP，适合把截图转成 JPG、把照片转成 WebP，或把透明图转成 PNG。",
+        "en": "Choose an image and output format; the browser re-encodes it locally and produces a download. JPG, PNG and WebP are supported, useful for turning screenshots into JPG, photos into WebP or transparent images into PNG."
+      },
+      "notes": {
+        "zh": "转成 JPG 会丢失透明通道，并可能把透明区域填成白色；GIF 动图只会保留第一帧。格式转换通常是有损重编码，不能恢复原图细节。文件不上传，转换结果只存在于当前页面内存中。",
+        "en": "Converting to JPG loses transparency and may fill transparent areas with white; animated GIFs keep only the first frame. Conversion usually re-encodes lossily and cannot restore original detail. Files are not uploaded, and results exist only in page memory."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "透明背景转 JPG 会怎样？",
+            "en": "What happens to transparency in JPG?"
+          },
+          "a": {
+            "zh": "JPG 不支持透明，透明区域通常会变成白色；需要透明请选 PNG 或 WebP。",
+            "en": "JPG does not support transparency, so transparent areas usually become white; choose PNG or WebP to keep transparency."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持 HEIC 吗？",
+            "en": "Is HEIC supported?"
+          },
+          "a": {
+            "zh": "取决于浏览器是否能解码 HEIC；多数桌面浏览器不支持，建议先在系统里导出为 JPG。",
+            "en": "It depends on whether the browser can decode HEIC; most desktop browsers cannot, so export to JPG first."
+          }
+        },
+        {
+          "q": {
+            "zh": "转换会保留 EXIF 吗？",
+            "en": "Is EXIF preserved?"
+          },
+          "a": {
+            "zh": "通常不会。Canvas 重新编码会移除 EXIF、GPS 和拍摄参数。",
+            "en": "Usually not. Canvas re-encoding removes EXIF, GPS and camera settings."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API",
+        "browser image encoders"
+      ]
+    },
+    {
+      "id": "image-resize",
+      "slug": "files/image-resize",
+      "zh": "图片缩放",
+      "en": "Image Resizer",
+      "aliases": [
+        "图片缩放",
+        "修改尺寸",
+        "图片大小",
+        "resize image",
+        "image dimensions"
+      ],
+      "desc": {
+        "zh": "按像素调整图片宽高，可锁定比例并导出。",
+        "en": "Resize an image by pixel width and height with optional aspect lock, then export."
+      },
+      "intro": {
+        "zh": "输入目标宽度或高度，按比例缩放图片；也可以解锁比例分别设置宽高。适合把大图缩到网页尺寸、把照片改成平台要求的像素，或放大做简单预览。",
+        "en": "Enter a target width or height to scale the image proportionally, or unlock the ratio to set both independently. Useful for shrinking large images for the web, meeting platform pixel requirements or enlarging a quick preview."
+      },
+      "notes": {
+        "zh": "缩小图片通常效果良好，放大不会增加真实细节，只会插值变模糊。浏览器使用插值算法，和专业图像软件的锐化/降噪不同。导出格式和质量的设置会影响最终体积；原图不会被修改。",
+        "en": "Downscaling usually looks good; enlarging cannot add real detail and only interpolates, so it looks soft. Browsers use interpolation, not the sharpening or noise reduction of professional software. Export format and quality affect final size; the original is never modified."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "放大图片会变清晰吗？",
+            "en": "Will enlarging make an image sharper?"
+          },
+          "a": {
+            "zh": "不会。放大只能插值填补像素，无法恢复不存在的细节。",
+            "en": "No. Enlarging interpolates pixels and cannot recover detail that was never captured."
+          }
+        },
+        {
+          "q": {
+            "zh": "锁定比例有什么用？",
+            "en": "What does aspect lock do?"
+          },
+          "a": {
+            "zh": "修改一边时自动按原图比例调整另一边，避免图片被拉伸变形。",
+            "en": "It adjusts the other side proportionally to avoid stretching and distortion."
+          }
+        },
+        {
+          "q": {
+            "zh": "尺寸单位是什么？",
+            "en": "What unit is used?"
+          },
+          "a": {
+            "zh": "像素（px）。打印尺寸还需要结合 DPI 换算，例如 300 dpi 下 1200 px 约等于 4 英寸。",
+            "en": "Pixels. Print size also depends on DPI; at 300 dpi, 1,200 px is about 4 inches."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API",
+        "browser image interpolation"
+      ]
+    },
+    {
+      "id": "image-rotate",
+      "slug": "files/image-rotate",
+      "zh": "图片旋转与翻转",
+      "en": "Rotate & Flip Image",
+      "aliases": [
+        "图片旋转",
+        "翻转图片",
+        "旋转90度",
+        "rotate image",
+        "flip image"
+      ],
+      "desc": {
+        "zh": "本地旋转 90°/180°/270° 或水平、垂直翻转图片。",
+        "en": "Rotate images by 90°, 180° or 270°, or flip them horizontally or vertically, locally."
+      },
+      "intro": {
+        "zh": "选择图片后，按 90° 步进旋转或做水平/垂直翻转，实时预览并导出。适合修正手机照片方向、镜像自拍和调整扫描件；所有处理都在浏览器完成。",
+        "en": "Choose an image, rotate in 90° steps or flip horizontally/vertically, preview live and export. Useful for fixing phone-photo orientation, mirroring selfies and straightening scans; everything runs in the browser."
+      },
+      "notes": {
+        "zh": "旋转和翻转会重新编码图片，JPEG 可能有轻微画质损失；PNG 可保持无损。手机照片可能带有方向 EXIF，浏览器通常已按 EXIF 显示，导出后方向会被固化。原图不会被修改。",
+        "en": "Rotation and flipping re-encode the image, so JPEG may lose a little quality; PNG can stay lossless. Phone photos may carry orientation EXIF, which browsers usually apply for display; exporting bakes the orientation in. The original is not modified."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "旋转会损失画质吗？",
+            "en": "Does rotation reduce quality?"
+          },
+          "a": {
+            "zh": "JPEG 重新编码会有轻微损失；PNG 旋转是无损的。",
+            "en": "JPEG re-encoding loses a little quality; PNG rotation is lossless."
+          }
+        },
+        {
+          "q": {
+            "zh": "手机照片方向不对怎么办？",
+            "en": "What if a phone photo has the wrong orientation?"
+          },
+          "a": {
+            "zh": "用旋转按钮转正后导出，方向会被写入新文件；也可以先用系统相册修正。",
+            "en": "Rotate it upright and export; the new file bakes in the orientation. You can also fix it in the system photo app first."
+          }
+        },
+        {
+          "q": {
+            "zh": "翻转和旋转有什么区别？",
+            "en": "How is flipping different from rotating?"
+          },
+          "a": {
+            "zh": "旋转改变图片方向但保持内容左右关系；翻转会产生镜像。",
+            "en": "Rotation changes orientation while keeping left/right relationships; flipping mirrors the image."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API",
+        "EXIF orientation"
+      ]
+    },
+    {
+      "id": "image-filter",
+      "slug": "files/image-filter",
+      "zh": "图片滤镜",
+      "en": "Image Filters",
+      "aliases": [
+        "图片滤镜",
+        "黑白",
+        "复古",
+        "反色",
+        "image filter",
+        "grayscale",
+        "sepia"
+      ],
+      "desc": {
+        "zh": "本地应用黑白、复古、反色、亮度对比度滤镜。",
+        "en": "Apply grayscale, sepia, invert, brightness and contrast filters locally."
+      },
+      "intro": {
+        "zh": "选择图片并调整黑白、复古、反色、亮度和对比度，实时预览后导出。滤镜在浏览器本地用 Canvas 完成，适合快速做社交图片、文档插图和视觉测试。",
+        "en": "Choose an image and adjust grayscale, sepia, invert, brightness and contrast, preview live and export. Filters run locally with Canvas, useful for quick social images, document illustrations and visual tests."
+      },
+      "notes": {
+        "zh": "滤镜会重新编码图片，JPEG 可能有画质损失；PNG 可以保留无损和透明。亮度/对比度是简单的像素映射，不等同于专业调色。原图不会被修改，导出的文件才包含滤镜效果。",
+        "en": "Filters re-encode the image, so JPEG may lose quality; PNG can stay lossless and keep transparency. Brightness and contrast are simple pixel mappings, not professional color grading. The original is untouched; only the exported file contains the effect."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "滤镜会保存到原图吗？",
+            "en": "Are filters saved to the original?"
+          },
+          "a": {
+            "zh": "不会。原图不变，只有点击下载后的新文件包含滤镜。",
+            "en": "No. The original stays unchanged; only the downloaded file contains the filter."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以叠加多个滤镜吗？",
+            "en": "Can I combine filters?"
+          },
+          "a": {
+            "zh": "可以。黑白、复古和反色可叠加，亮度和对比度会一起应用。",
+            "en": "Yes. Grayscale, sepia and invert can combine, and brightness/contrast apply together."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么导出的体积变大了？",
+            "en": "Why is the exported file larger?"
+          },
+          "a": {
+            "zh": "重新编码和格式选择会影响体积；JPEG 可调质量，PNG 通常更大。",
+            "en": "Re-encoding and format choice affect size; JPEG quality is adjustable, while PNG is often larger."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas filters",
+        "CSS filter functions"
+      ]
+    },
+    {
+      "id": "image-crop",
+      "slug": "files/image-crop",
+      "zh": "图片裁剪",
+      "en": "Image Cropper",
+      "aliases": [
+        "裁剪图片",
+        "图片裁剪",
+        "裁剪",
+        "crop image",
+        "image cropper"
+      ],
+      "desc": {
+        "zh": "按 1:1、4:3、16:9 等比例居中裁剪图片。",
+        "en": "Center-crop images to 1:1, 4:3, 16:9 and other ratios."
+      },
+      "intro": {
+        "zh": "选择图片和目标比例，自动从中心裁剪并导出。适合做头像、封面、社交图片和统一尺寸的素材；裁剪在浏览器本地完成，不上传文件。",
+        "en": "Choose an image and target ratio to center-crop and export. Useful for avatars, covers, social images and consistent assets; cropping runs locally with no uploads."
+      },
+      "notes": {
+        "zh": "本工具是居中裁剪，不会让你拖动裁剪框；需要保留特定区域时，先用其他工具调整构图。裁剪会重新编码图片，JPEG 可能有轻微画质损失。",
+        "en": "This is a center crop without a draggable frame; adjust composition first if you need a specific area. Cropping re-encodes the image, so JPEG may lose a little quality."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "可以自由裁剪吗？",
+            "en": "Can I crop freely?"
+          },
+          "a": {
+            "zh": "本页提供固定比例和原图比例，暂不支持任意拖动。",
+            "en": "This page offers fixed ratios and the original ratio, not free dragging."
+          }
+        },
+        {
+          "q": {
+            "zh": "裁剪会改变画质吗？",
+            "en": "Does cropping reduce quality?"
+          },
+          "a": {
+            "zh": "会重新编码，JPEG 有轻微损失，PNG 可保持无损。",
+            "en": "It re-encodes; JPEG may lose slightly, while PNG can stay lossless."
+          }
+        },
+        {
+          "q": {
+            "zh": "文件会上传吗？",
+            "en": "Are files uploaded?"
+          },
+          "a": {
+            "zh": "不会，全部在浏览器本地处理。",
+            "en": "No, everything runs locally."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API"
+      ]
+    },
+    {
+      "id": "image-watermark",
+      "slug": "files/image-watermark",
+      "zh": "图片加水印",
+      "en": "Image Watermark",
+      "aliases": [
+        "图片水印",
+        "加水印",
+        "文字水印",
+        "watermark image",
+        "image watermark"
+      ],
+      "desc": {
+        "zh": "在图片上添加文字水印，可调位置、透明度和大小。",
+        "en": "Add a text watermark with adjustable position, opacity and size."
+      },
+      "intro": {
+        "zh": "输入水印文字，选择九宫格位置、透明度和字号，在浏览器本地把文字叠加到图片上并下载。适合版权标记、样稿和社交分享；水印是文字，不支持上传图片 logo。",
+        "en": "Enter watermark text, choose a nine-grid position, opacity and size, then overlay it on the image locally and download. Useful for copyright marks, proofs and social sharing; the watermark is text only, not an uploaded logo."
+      },
+      "notes": {
+        "zh": "水印会重新编码图片，JPEG 可能有画质损失；透明度和字号过大可能遮挡主体。水印不是防篡改技术，只能起提示作用；正式版权保护仍需其他手段。",
+        "en": "Watermarking re-encodes the image, so JPEG may lose quality; excessive opacity or size can obscure the subject. A watermark is a notice, not tamper-proof protection; formal copyright protection needs other measures."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "可以用图片 logo 吗？",
+            "en": "Can I use an image logo?"
+          },
+          "a": {
+            "zh": "本工具只支持文字水印。",
+            "en": "This tool supports text watermarks only."
+          }
+        },
+        {
+          "q": {
+            "zh": "水印能去掉吗？",
+            "en": "Can the watermark be removed?"
+          },
+          "a": {
+            "zh": "叠加后已写入导出文件，无法在工具内撤销，请保留原图。",
+            "en": "It is baked into the export; keep the original file."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持中文吗？",
+            "en": "Does it support Chinese?"
+          },
+          "a": {
+            "zh": "支持，使用系统字体渲染。",
+            "en": "Yes, using system fonts."
+          }
+        }
+      ],
+      "sources": [
+        "HTML Canvas API",
+        "system fonts"
+      ]
+    }
+  ]
+}

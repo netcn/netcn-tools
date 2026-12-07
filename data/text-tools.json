@@ -1,0 +1,1223 @@
+{
+  "tools": [
+    {
+      "id": "word-count",
+      "slug": "text/word-count",
+      "zh": "字数统计",
+      "en": "Word & Character Count",
+      "aliases": [
+        "字数",
+        "字符数",
+        "词数",
+        "行数",
+        "阅读时长",
+        "word count",
+        "character count"
+      ],
+      "desc": {
+        "zh": "统计中英文字数、字符数、行数和阅读时长。",
+        "en": "Count characters, words, lines and reading time for Chinese and English text."
+      },
+      "intro": {
+        "zh": "粘贴或输入文本，即时统计字符数、不含空格字符数、英文单词数、行数和预计阅读时长。中英文混排时，中文按字符数、英文按单词数分别计算，适合写稿、翻译和平台字数限制。",
+        "en": "Paste or type text to see characters, characters without spaces, English words, lines and estimated reading time. For mixed Chinese and English, Chinese is counted by character and English by word, useful for writing, translation and platform limits."
+      },
+      "notes": {
+        "zh": "不同平台对“字数”的定义不同：有的把标点算进去，有的只算汉字；英文单词按空格和标点切分，缩写和连字符可能被算作一个或多个词。阅读时长按中文 500 字/分钟、英文 200 词/分钟估算，只作参考。所有统计在浏览器完成，文本不会上传。",
+        "en": "Platforms define “word count” differently: some include punctuation, some count only Chinese characters; English words are split by spaces and punctuation, and abbreviations or hyphenated words may count differently. Reading time assumes 500 Chinese characters or 200 English words per minute and is only an estimate. Everything runs locally; text is never uploaded."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "中文字数怎么算？",
+            "en": "How are Chinese characters counted?"
+          },
+          "a": {
+            "zh": "每个汉字、标点和数字都算一个字符；不含空格字符数会排除空格、换行和制表符。",
+            "en": "Each Chinese character, punctuation mark and digit counts as one character; the no-space count excludes spaces, line breaks and tabs."
+          }
+        },
+        {
+          "q": {
+            "zh": "英文单词怎么统计？",
+            "en": "How are English words counted?"
+          },
+          "a": {
+            "zh": "按连续字母/数字序列统计，常见缩写算一个词；不同平台的规则可能略有差异。",
+            "en": "A word is a run of letters or digits; common abbreviations count as one word. Platform rules may differ slightly."
+          }
+        },
+        {
+          "q": {
+            "zh": "文本会被上传吗？",
+            "en": "Is the text uploaded?"
+          },
+          "a": {
+            "zh": "不会。统计完全在浏览器本地完成，关闭页面后文本不会保留。",
+            "en": "No. Counting happens entirely in your browser, and the text is not retained after you close the page."
+          }
+        }
+      ],
+      "sources": [
+        "Unicode text segmentation",
+        "common reading-speed estimates"
+      ]
+    },
+    {
+      "id": "case",
+      "slug": "text/case",
+      "zh": "大小写转换",
+      "en": "Case Converter",
+      "aliases": [
+        "大小写",
+        "大写",
+        "小写",
+        "首字母大写",
+        "驼峰",
+        "case converter",
+        "uppercase",
+        "lowercase"
+      ],
+      "desc": {
+        "zh": "英文大写、小写、标题格式和句首大写转换。",
+        "en": "Convert English text to upper case, lower case, title case or sentence case."
+      },
+      "intro": {
+        "zh": "输入英文文本，一键转换为全大写、全小写、标题格式（每个实词首字母大写）或句首大写。适合整理标题、代码常量、标签和批量文案；转换结果可复制。",
+        "en": "Enter English text and convert it to all caps, all lower case, title case (capitalize major words) or sentence case. Useful for headlines, code constants, labels and bulk copy; the result is easy to copy."
+      },
+      "notes": {
+        "zh": "标题格式按常见英文规则处理，但冠词、介词和连词的取舍会因风格指南而异；品牌名、缩写和专有名词可能被改写，正式发布前请人工检查。中文没有大小写，本工具不会改变汉字。",
+        "en": "Title case follows common English conventions, but style guides differ on articles, prepositions and conjunctions. Brand names, abbreviations and proper nouns may be altered, so review before publishing. Chinese has no letter case and is left unchanged."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "标题格式会改哪些词？",
+            "en": "Which words does title case change?"
+          },
+          "a": {
+            "zh": "通常每个实词首字母大写，短介词、冠词和连词保持小写；不同风格指南细节不同。",
+            "en": "Major words are capitalized, while short prepositions, articles and conjunctions usually stay lowercase; details vary by style guide."
+          }
+        },
+        {
+          "q": {
+            "zh": "会改变中文吗？",
+            "en": "Does it change Chinese text?"
+          },
+          "a": {
+            "zh": "不会。只处理英文字母，汉字、数字和标点保持原样。",
+            "en": "No. Only English letters are changed; Chinese characters, digits and punctuation stay as they are."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以处理多行吗？",
+            "en": "Does it handle multiple lines?"
+          },
+          "a": {
+            "zh": "可以。换行会保留，逐行转换。",
+            "en": "Yes. Line breaks are preserved and each line is converted."
+          }
+        }
+      ],
+      "sources": [
+        "English case conventions"
+      ]
+    },
+    {
+      "id": "json",
+      "slug": "text/json",
+      "zh": "JSON 格式化",
+      "en": "JSON Formatter",
+      "aliases": [
+        "JSON",
+        "格式化",
+        "压缩",
+        "校验",
+        "json formatter",
+        "json validator",
+        "minify"
+      ],
+      "desc": {
+        "zh": "JSON 格式化、压缩和语法校验，全部在本地完成。",
+        "en": "Format, minify and validate JSON locally."
+      },
+      "intro": {
+        "zh": "粘贴 JSON，选择 2 或 4 空格缩进进行格式化，也可以压缩成一行或只做语法校验。解析失败时会指出错误位置附近的文本；所有处理都在浏览器完成，数据不会上传。",
+        "en": "Paste JSON to format it with 2- or 4-space indentation, minify it to one line, or validate syntax. Parse errors show nearby text; everything runs in the browser and data is never uploaded."
+      },
+      "notes": {
+        "zh": "JSON 标准不允许注释、尾随逗号和单引号；如果数据来自 JavaScript 对象，需要先改成合法 JSON。格式化不会改变数据内容，但会改变键的顺序显示（按解析后的对象顺序）。超大文件可能受浏览器内存限制。",
+        "en": "Standard JSON does not allow comments, trailing commas or single quotes; JavaScript object literals must be converted to valid JSON first. Formatting does not change values but may reorder keys as parsed. Very large files are limited by browser memory."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "为什么提示 JSON 无效？",
+            "en": "Why is my JSON invalid?"
+          },
+          "a": {
+            "zh": "常见原因包括尾随逗号、单引号、注释、未加引号的键或字符串里的换行；按提示位置检查。",
+            "en": "Common causes are trailing commas, single quotes, comments, unquoted keys or raw line breaks in strings; check near the reported position."
+          }
+        },
+        {
+          "q": {
+            "zh": "格式化和压缩会改数据吗？",
+            "en": "Does formatting or minifying change the data?"
+          },
+          "a": {
+            "zh": "不会改变值和类型，只改变空白和缩进；数字精度以 JavaScript 解析结果为准。",
+            "en": "Values and types are unchanged; only whitespace and indentation change. Number precision follows JavaScript parsing."
+          }
+        },
+        {
+          "q": {
+            "zh": "数据会上传吗？",
+            "en": "Is the data uploaded?"
+          },
+          "a": {
+            "zh": "不会。解析、格式化和压缩都在本地浏览器完成。",
+            "en": "No. Parsing, formatting and minifying all run locally in your browser."
+          }
+        }
+      ],
+      "sources": [
+        "RFC 8259 JSON",
+        "ECMAScript JSON.parse/stringify"
+      ]
+    },
+    {
+      "id": "json-csv",
+      "slug": "text/json-csv",
+      "zh": "JSON 与 CSV 互转",
+      "en": "JSON ↔ CSV",
+      "aliases": [
+        "JSON转CSV",
+        "CSV转JSON",
+        "表格转换",
+        "json to csv",
+        "csv to json"
+      ],
+      "desc": {
+        "zh": "在 JSON 对象数组和 CSV 表格之间双向转换。",
+        "en": "Convert between a JSON array of objects and CSV tables in both directions."
+      },
+      "intro": {
+        "zh": "把 JSON 对象数组转换成 CSV，或把 CSV 转换成 JSON 对象数组。适合整理导出数据、表格和接口测试数据；支持带引号的 CSV 字段和 UTF-8 中文。",
+        "en": "Convert a JSON array of objects to CSV, or CSV to a JSON array of objects. Useful for exports, spreadsheets and API test data; quoted CSV fields and UTF-8 Chinese are supported."
+      },
+      "notes": {
+        "zh": "JSON→CSV 要求顶层是对象数组，嵌套对象/数组会被转成 JSON 字符串放在单元格里。CSV→JSON 默认第一行为表头，空单元格保留为空字符串；重复表头会覆盖。复杂嵌套结构建议先扁平化。",
+        "en": "JSON→CSV expects a top-level array of objects; nested objects or arrays are stored as JSON strings in cells. CSV→JSON treats the first row as headers and keeps empty cells as empty strings; duplicate headers overwrite. Flatten complex nested data first."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "支持嵌套 JSON 吗？",
+            "en": "Does it support nested JSON?"
+          },
+          "a": {
+            "zh": "顶层必须是数组；嵌套值会作为 JSON 字符串写入单元格，不会自动拆成多列。",
+            "en": "The top level must be an array; nested values are written as JSON strings and are not automatically expanded into columns."
+          }
+        },
+        {
+          "q": {
+            "zh": "CSV 里的逗号和引号怎么处理？",
+            "en": "How are commas and quotes in CSV handled?"
+          },
+          "a": {
+            "zh": "包含逗号、引号或换行的字段会用双引号包裹，内部引号写成两个双引号。",
+            "en": "Fields containing commas, quotes or line breaks are wrapped in double quotes, with internal quotes doubled."
+          }
+        },
+        {
+          "q": {
+            "zh": "转换会丢数据吗？",
+            "en": "Will conversion lose data?"
+          },
+          "a": {
+            "zh": "扁平对象不会丢；嵌套结构会变成字符串，数字和布尔值在 CSV 中会变成文本。",
+            "en": "Flat objects are preserved; nested structures become strings, and numbers or booleans become text in CSV."
+          }
+        }
+      ],
+      "sources": [
+        "RFC 4180 CSV",
+        "RFC 8259 JSON"
+      ]
+    },
+    {
+      "id": "base64",
+      "slug": "text/base64",
+      "zh": "Base64 编解码",
+      "en": "Base64 Encode / Decode",
+      "aliases": [
+        "Base64",
+        "编码",
+        "解码",
+        "base64 encode",
+        "base64 decode"
+      ],
+      "desc": {
+        "zh": "UTF-8 文本与 Base64 字符串互转，本地完成。",
+        "en": "Convert UTF-8 text to and from Base64 locally."
+      },
+      "intro": {
+        "zh": "把文本编码成 Base64，或把 Base64 解码回文本。使用 UTF-8 处理中文和 emoji，避免传统 btoa 对非 Latin-1 字符报错；适合调试接口、邮件头和简单数据嵌入。",
+        "en": "Encode text to Base64 or decode Base64 back to text. UTF-8 handles Chinese and emoji correctly, avoiding the classic btoa error on non-Latin-1 characters; useful for API debugging, email headers and simple data embedding."
+      },
+      "notes": {
+        "zh": "Base64 不是加密，只是编码，任何人都能解码。它会让数据增大约 33%；不要把 Base64 当作密码保护。解码时如果输入包含换行或缺失填充，工具会尽量清理，但严重损坏的数据仍会报错。",
+        "en": "Base64 is encoding, not encryption; anyone can decode it. It increases size by about 33%, so do not use it to protect passwords. When decoding, the tool cleans line breaks and missing padding where possible, but badly corrupted data still errors."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "Base64 能加密吗？",
+            "en": "Does Base64 encrypt data?"
+          },
+          "a": {
+            "zh": "不能。它只是可逆编码，不提供任何保密性。",
+            "en": "No. It is reversible encoding and provides no confidentiality."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么中文会报错？",
+            "en": "Why do Chinese characters cause errors?"
+          },
+          "a": {
+            "zh": "浏览器旧接口 btoa 只接受 Latin-1；本工具先按 UTF-8 转字节，再编码，所以支持中文。",
+            "en": "The old btoa API only accepts Latin-1; this tool converts to UTF-8 bytes first, so Chinese works."
+          }
+        },
+        {
+          "q": {
+            "zh": "解码失败怎么办？",
+            "en": "What if decoding fails?"
+          },
+          "a": {
+            "zh": "检查是否包含非 Base64 字符、是否缺填充或数据被截断；可先去掉空格和换行再试。",
+            "en": "Check for non-Base64 characters, missing padding or truncated data; remove spaces and line breaks and try again."
+          }
+        }
+      ],
+      "sources": [
+        "RFC 4648 Base64",
+        "WHATWG Encoding Standard"
+      ]
+    },
+    {
+      "id": "url",
+      "slug": "text/url",
+      "zh": "URL 编解码",
+      "en": "URL Encode / Decode",
+      "aliases": [
+        "URL编码",
+        "URL解码",
+        "百分号编码",
+        "url encode",
+        "url decode",
+        "percent encoding"
+      ],
+      "desc": {
+        "zh": "对 URL 参数和文本做百分号编码或解码。",
+        "en": "Percent-encode or decode URL components and text."
+      },
+      "intro": {
+        "zh": "使用 encodeURIComponent 对查询参数值进行百分号编码，或把 %E4%B8%AD 这样的编码解码回文本。适合拼接 API 参数、调试链接和处理中文搜索词。",
+        "en": "Use encodeURIComponent to percent-encode query parameter values, or decode strings such as %E4%B8%AD back to text. Useful for API parameters, debugging links and Chinese search terms."
+      },
+      "notes": {
+        "zh": "本工具按“参数值”编码，会转义 /、?、&、= 等字符；如果要编码完整 URL，应保留协议和路径分隔符，直接使用浏览器地址栏即可。解码不会自动判断字符集，非 UTF-8 的旧链接可能出现乱码。",
+        "en": "This tool encodes values, so /, ?, &, = and similar characters are escaped. To encode a full URL, keep the protocol and path separators; the browser address bar already does that. Decoding assumes UTF-8, so legacy non-UTF-8 links may look garbled."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "encodeURI 和 encodeURIComponent 有什么区别？",
+            "en": "What is the difference between encodeURI and encodeURIComponent?"
+          },
+          "a": {
+            "zh": "encodeURI 保留 :/?#& 等结构字符；encodeURIComponent 会把它们也编码，适合参数值。",
+            "en": "encodeURI preserves structural characters such as :/?#&; encodeURIComponent encodes them too, which suits parameter values."
+          }
+        },
+        {
+          "q": {
+            "zh": "空格会变成什么？",
+            "en": "What happens to spaces?"
+          },
+          "a": {
+            "zh": "编码后变成 %20；表单提交有时会把空格写成 +，解码时两种都可能遇到。",
+            "en": "A space becomes %20; form submissions sometimes use +, so both may appear when decoding."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么中文解码后是乱码？",
+            "en": "Why is decoded Chinese garbled?"
+          },
+          "a": {
+            "zh": "原链接可能使用 GBK 等非 UTF-8 编码；本工具按 UTF-8 解码，无法自动识别所有旧编码。",
+            "en": "The original link may use GBK or another non-UTF-8 encoding; this tool decodes as UTF-8 and cannot detect every legacy encoding."
+          }
+        }
+      ],
+      "sources": [
+        "RFC 3986 URI",
+        "WHATWG URL Standard"
+      ]
+    },
+    {
+      "id": "hash",
+      "slug": "text/hash",
+      "zh": "哈希计算",
+      "en": "Hash Generator",
+      "aliases": [
+        "哈希",
+        "SHA-256",
+        "SHA-1",
+        "摘要",
+        "hash generator",
+        "sha256",
+        "digest"
+      ],
+      "desc": {
+        "zh": "计算文本的 SHA-1/SHA-256/SHA-384/SHA-512 摘要。",
+        "en": "Compute SHA-1, SHA-256, SHA-384 or SHA-512 digests of text."
+      },
+      "intro": {
+        "zh": "输入文本，选择 SHA-1、SHA-256、SHA-384 或 SHA-512，计算十六进制哈希值。适合校验文本一致性、生成测试数据和理解摘要算法；计算在浏览器本地完成。",
+        "en": "Enter text, choose SHA-1, SHA-256, SHA-384 or SHA-512, and compute a hexadecimal digest. Useful for checking text consistency, generating test data and learning about hashing; all computation is local."
+      },
+      "notes": {
+        "zh": "哈希是单向摘要，不能还原原文；同一输入总是得到同一结果，输入改变一个字符结果就会完全不同。SHA-1 已不适合安全用途，只建议用于兼容旧系统；密码应使用专门的慢哈希（如 Argon2、bcrypt）并加盐。",
+        "en": "A hash is a one-way digest and cannot be reversed; the same input always gives the same result, while a one-character change produces a completely different digest. SHA-1 is no longer suitable for security and should only be used for legacy compatibility. Passwords need salted, slow hashes such as Argon2 or bcrypt."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "SHA-256 能解密吗？",
+            "en": "Can SHA-256 be decrypted?"
+          },
+          "a": {
+            "zh": "不能。哈希不可逆，只能通过猜测输入并重新计算来比对。",
+            "en": "No. Hashing is irreversible; you can only guess the input and recompute the digest to compare."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么 SHA-1 不推荐？",
+            "en": "Why is SHA-1 not recommended?"
+          },
+          "a": {
+            "zh": "SHA-1 已被证明存在可行碰撞攻击，不适合签名、证书等安全场景。",
+            "en": "Practical collision attacks against SHA-1 exist, so it is unsuitable for signatures, certificates and other security uses."
+          }
+        },
+        {
+          "q": {
+            "zh": "哈希和加密有什么区别？",
+            "en": "How is hashing different from encryption?"
+          },
+          "a": {
+            "zh": "加密可逆，需要密钥；哈希不可逆，不需要密钥，常用于完整性校验。",
+            "en": "Encryption is reversible and uses a key; hashing is irreversible and keyless, commonly used for integrity checks."
+          }
+        }
+      ],
+      "sources": [
+        "FIPS 180-4 SHA",
+        "Web Crypto API"
+      ]
+    },
+    {
+      "id": "uuid",
+      "slug": "text/uuid",
+      "zh": "UUID 生成",
+      "en": "UUID Generator",
+      "aliases": [
+        "UUID",
+        "GUID",
+        "唯一标识",
+        "uuid generator",
+        "guid"
+      ],
+      "desc": {
+        "zh": "批量生成随机 UUID v4，可复制或下载。",
+        "en": "Generate random UUID v4 values in bulk and copy them."
+      },
+      "intro": {
+        "zh": "生成符合 UUID v4 格式的随机标识符，一次可生成 1、5、10 或 50 个，支持大写和复制。使用浏览器的加密随机数接口，适合测试数据、数据库主键和临时标识。",
+        "en": "Generate random UUID v4 identifiers, 1, 5, 10 or 50 at a time, with uppercase and copy support. Uses the browser's cryptographic random source, suitable for test data, database keys and temporary IDs."
+      },
+      "notes": {
+        "zh": "UUID 不是绝对唯一，只是碰撞概率极低；v4 的随机位约 122 位。不要在安全场景中把 UUID 当作秘密或访问令牌，它可被预测性低但不等于授权。需要可排序 ID 时考虑 UUID v7 或 ULID。",
+        "en": "A UUID is not absolutely unique, only extremely unlikely to collide; v4 has about 122 random bits. Do not treat a UUID as a secret or access token; low predictability is not authorization. For sortable IDs, consider UUID v7 or ULID."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "UUID 会重复吗？",
+            "en": "Can UUIDs repeat?"
+          },
+          "a": {
+            "zh": "理论上可能，但 v4 的随机空间极大，正常使用中碰撞概率可以忽略。",
+            "en": "Theoretically yes, but v4 has a huge random space and the collision probability is negligible in normal use."
+          }
+        },
+        {
+          "q": {
+            "zh": "UUID 可以当密码吗？",
+            "en": "Can a UUID be used as a password?"
+          },
+          "a": {
+            "zh": "不建议。UUID 不是为保密设计的，应使用专用的随机令牌和密码哈希。",
+            "en": "Not recommended. UUIDs are not designed for secrecy; use dedicated random tokens and password hashing."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持 UUID v7 吗？",
+            "en": "Does it support UUID v7?"
+          },
+          "a": {
+            "zh": "本页只生成 v4；v7 需要时间排序语义，后续可作为独立工具。",
+            "en": "This page generates v4 only; v7 has time-ordering semantics and may come as a separate tool later."
+          }
+        }
+      ],
+      "sources": [
+        "RFC 9562 UUID",
+        "Web Crypto API"
+      ]
+    },
+    {
+      "id": "regex",
+      "slug": "text/regex",
+      "zh": "正则测试",
+      "en": "Regex Tester",
+      "aliases": [
+        "正则",
+        "正则表达式",
+        "匹配测试",
+        "regex tester",
+        "regexp"
+      ],
+      "desc": {
+        "zh": "测试 JavaScript 正则表达式并高亮匹配结果。",
+        "en": "Test JavaScript regular expressions and highlight matches."
+      },
+      "intro": {
+        "zh": "输入正则表达式、选择 g/i/m/s/u 标志，再粘贴测试文本，即可看到匹配数量和高亮结果。适合调试表单校验、日志筛选和文本提取；表达式在浏览器本地执行。",
+        "en": "Enter a regular expression, choose g/i/m/s/u flags and paste test text to see match counts and highlighted results. Useful for form validation, log filtering and text extraction; the expression runs locally."
+      },
+      "notes": {
+        "zh": "本页使用 JavaScript 正则语法，与其他语言（如 PCRE、Python）存在差异。全局匹配时注意零宽匹配可能导致循环；复杂表达式可能在大文本上变慢。不要在页面中运行不可信来源的正则。",
+        "en": "This page uses JavaScript regex syntax, which differs from PCRE, Python and other engines. When matching globally, zero-width matches can cause loops; complex patterns may be slow on large text. Do not run untrusted patterns."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "为什么匹配不到？",
+            "en": "Why is there no match?"
+          },
+          "a": {
+            "zh": "检查是否需要 i（忽略大小写）、m（多行）或 g（全局）标志，以及特殊字符是否已转义。",
+            "en": "Check whether you need the i (case-insensitive), m (multiline) or g (global) flag, and whether special characters are escaped."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持命名分组吗？",
+            "en": "Are named groups supported?"
+          },
+          "a": {
+            "zh": "支持现代浏览器实现的命名分组 (?<name>...)，但本页只展示整体匹配，不展开分组。",
+            "en": "Named groups (?<name>...) work in modern browsers, but this page shows whole matches and does not expand groups."
+          }
+        },
+        {
+          "q": {
+            "zh": "正则会卡死吗？",
+            "en": "Can a regex hang?"
+          },
+          "a": {
+            "zh": "某些灾难性回溯表达式可能长时间占用主线程；遇到卡顿请简化表达式或缩短文本。",
+            "en": "Some catastrophic-backtracking patterns can occupy the main thread for a long time; simplify the pattern or shorten the text if it hangs."
+          }
+        }
+      ],
+      "sources": [
+        "ECMAScript RegExp",
+        "MDN regular expressions"
+      ]
+    },
+    {
+      "id": "diff",
+      "slug": "text/diff",
+      "zh": "文本对比",
+      "en": "Text Diff",
+      "aliases": [
+        "文本对比",
+        "差异对比",
+        "diff",
+        "text compare",
+        "compare text"
+      ],
+      "desc": {
+        "zh": "逐行比较两段文本，标出新增、删除和相同行。",
+        "en": "Compare two texts line by line and mark additions, deletions and unchanged lines."
+      },
+      "intro": {
+        "zh": "把原文本和修改后的文本分别粘贴，逐行对比并标出新增（+）和删除（−）的行。适合校对文案、比较配置和查看代码片段差异；所有比较在本地完成。",
+        "en": "Paste the original and modified text to compare them line by line, marking added (+) and removed (−) lines. Useful for proofreading, comparing configs and reviewing code snippets; all comparison is local."
+      },
+      "notes": {
+        "zh": "本工具按行比较，不显示行内字符级差异；空行和行尾空格会影响结果。大文本的差异算法可能较慢，建议先截取相关片段。对比结果不保存，关闭页面即丢失。",
+        "en": "Comparison is line-based and does not show character-level changes; blank lines and trailing spaces affect the result. The diff algorithm may be slow on large texts, so compare relevant excerpts. Results are not saved after you close the page."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "支持行内差异吗？",
+            "en": "Does it show character-level changes?"
+          },
+          "a": {
+            "zh": "不支持，本页按行标记新增和删除；行内小改动会显示为整行变化。",
+            "en": "No, this page marks whole added or removed lines; small in-line edits appear as a changed line."
+          }
+        },
+        {
+          "q": {
+            "zh": "空白字符会影响结果吗？",
+            "en": "Do whitespace characters affect the result?"
+          },
+          "a": {
+            "zh": "会。行尾空格、制表符和空行都参与比较，建议先统一格式。",
+            "en": "Yes. Trailing spaces, tabs and blank lines are compared, so normalize formatting first."
+          }
+        },
+        {
+          "q": {
+            "zh": "文本会上传吗？",
+            "en": "Is the text uploaded?"
+          },
+          "a": {
+            "zh": "不会。比较在浏览器本地完成，不会发送到服务器。",
+            "en": "No. The comparison runs locally in your browser and is not sent to a server."
+          }
+        }
+      ],
+      "sources": [
+        "longest common subsequence diff",
+        "line-based comparison"
+      ]
+    },
+    {
+      "id": "dedupe",
+      "slug": "text/dedupe",
+      "zh": "去除重复行",
+      "en": "Remove Duplicate Lines",
+      "aliases": [
+        "去重",
+        "重复行",
+        "删除重复",
+        "dedupe",
+        "remove duplicates"
+      ],
+      "desc": {
+        "zh": "删除文本中的重复行，保留首次出现。",
+        "en": "Remove duplicate lines and keep the first occurrence."
+      },
+      "intro": {
+        "zh": "粘贴多行文本，删除重复行并保留第一次出现的顺序。可选择忽略大小写和首尾空格，适合整理名单、关键词和日志。",
+        "en": "Paste multi-line text to remove duplicates while keeping the first occurrence and original order. Optionally ignore case and surrounding spaces; useful for lists, keywords and logs."
+      },
+      "notes": {
+        "zh": "去重按整行比较，不会合并相似但不完全相同的行；忽略大小写时保留第一次出现的写法。空行默认保留，可在“整理空白”工具里删除。",
+        "en": "Deduplication compares whole lines and does not merge similar but different lines; with case-insensitive mode, the first spelling is kept. Blank lines are preserved by default; use the whitespace tool to remove them."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "会保留原顺序吗？",
+            "en": "Is the original order kept?"
+          },
+          "a": {
+            "zh": "会，保留第一次出现的行和顺序。",
+            "en": "Yes, the first occurrence and order are kept."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以忽略大小写吗？",
+            "en": "Can it ignore case?"
+          },
+          "a": {
+            "zh": "可以，勾选后 Apple 和 apple 视为重复。",
+            "en": "Yes; with the option on, Apple and apple are duplicates."
+          }
+        },
+        {
+          "q": {
+            "zh": "空行会删除吗？",
+            "en": "Are blank lines removed?"
+          },
+          "a": {
+            "zh": "默认保留，需要删除请用整理空白工具。",
+            "en": "They are kept by default; use the whitespace tool to remove them."
+          }
+        }
+      ],
+      "sources": [
+        "line-based deduplication"
+      ]
+    },
+    {
+      "id": "sort-lines",
+      "slug": "text/sort",
+      "zh": "文本排序",
+      "en": "Sort Lines",
+      "aliases": [
+        "排序",
+        "文本排序",
+        "按字母排序",
+        "sort lines",
+        "alphabetical sort"
+      ],
+      "desc": {
+        "zh": "按字母、数字、长度或倒序排列文本行。",
+        "en": "Sort lines alphabetically, numerically, by length or in reverse."
+      },
+      "intro": {
+        "zh": "粘贴多行文本，选择按字母、数字、长度或倒序排列。适合整理名单、关键词、代码片段和表格列；排序在浏览器本地完成。",
+        "en": "Paste multi-line text and sort alphabetically, numerically, by length or in reverse. Useful for lists, keywords, code snippets and table columns; sorting runs locally."
+      },
+      "notes": {
+        "zh": "字母排序使用浏览器的本地化比较规则，中文可能按拼音或编码排序，不同浏览器略有差异。数字排序只对整行是数字的行有效，混合内容会排在后面。",
+        "en": "Alphabetical sorting uses the browser locale, so Chinese order may vary by browser. Numeric sorting works when the whole line is a number; mixed lines are placed after numbers."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "支持中文排序吗？",
+            "en": "Does it sort Chinese?"
+          },
+          "a": {
+            "zh": "支持，但顺序取决于浏览器本地化规则。",
+            "en": "Yes, but order depends on browser locale rules."
+          }
+        },
+        {
+          "q": {
+            "zh": "会删除空行吗？",
+            "en": "Are blank lines removed?"
+          },
+          "a": {
+            "zh": "不会，空行也参与排序。",
+            "en": "No, they participate in sorting."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以按长度排序吗？",
+            "en": "Can I sort by length?"
+          },
+          "a": {
+            "zh": "可以，选择“按长度”即可。",
+            "en": "Yes, choose “By length”."
+          }
+        }
+      ],
+      "sources": [
+        "ECMAScript localeCompare",
+        "line sorting conventions"
+      ]
+    },
+    {
+      "id": "trim",
+      "slug": "text/trim",
+      "zh": "整理空白",
+      "en": "Trim Whitespace",
+      "aliases": [
+        "去空格",
+        "空行",
+        "整理文本",
+        "trim whitespace",
+        "remove blank lines"
+      ],
+      "desc": {
+        "zh": "删除行首尾空格、空行和多余空格。",
+        "en": "Remove leading/trailing spaces, blank lines and extra spaces."
+      },
+      "intro": {
+        "zh": "粘贴文本，一键删除行首尾空格、空行和连续空格。适合清理从网页、PDF 或表格复制的文本；所有处理在本地完成。",
+        "en": "Paste text to remove leading and trailing spaces, blank lines and repeated spaces. Useful for cleaning text copied from websites, PDFs or spreadsheets; all processing is local."
+      },
+      "notes": {
+        "zh": "“合并连续空格”会把制表符和多个空格压成一个空格，可能影响代码缩进；处理代码时请只勾选需要选项。中文之间的全角空格不会被当作普通空格。",
+        "en": "“Collapse spaces” turns tabs and multiple spaces into one space and may break code indentation; choose options carefully for code. Full-width spaces between Chinese characters are not treated as normal spaces."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "会改变中文内容吗？",
+            "en": "Does it change Chinese text?"
+          },
+          "a": {
+            "zh": "不会，只处理空格、制表符和换行。",
+            "en": "No, only spaces, tabs and line breaks."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以只删空行吗？",
+            "en": "Can I remove only blank lines?"
+          },
+          "a": {
+            "zh": "可以，只勾选“删除空行”。",
+            "en": "Yes, tick only “Remove blank lines”."
+          }
+        },
+        {
+          "q": {
+            "zh": "会删除行内空格吗？",
+            "en": "Does it remove spaces inside lines?"
+          },
+          "a": {
+            "zh": "默认只整理行首尾；勾选合并连续空格才会压缩行内空格。",
+            "en": "Only with “Collapse spaces”; otherwise just the edges."
+          }
+        }
+      ],
+      "sources": [
+        "whitespace normalization"
+      ]
+    },
+    {
+      "id": "reverse",
+      "slug": "text/reverse",
+      "zh": "文本反转",
+      "en": "Reverse Text",
+      "aliases": [
+        "反转",
+        "倒序",
+        "文字倒过来",
+        "reverse text",
+        "backwards text"
+      ],
+      "desc": {
+        "zh": "反转字符、单词或行顺序。",
+        "en": "Reverse characters, words or line order."
+      },
+      "intro": {
+        "zh": "把文本按字符、单词或行反转。适合做文字游戏、检查回文和生成趣味文案；中文、emoji 和多字节字符会按可见字符处理。",
+        "en": "Reverse text by characters, words or lines. Useful for word games, palindrome checks and fun copy; Chinese, emoji and multi-byte characters are handled as visible characters."
+      },
+      "notes": {
+        "zh": "按字符反转会把整段文字倒过来，阅读方向也会反转；按行反转只改变行的顺序，不改行内内容。反转不改变大小写或标点。",
+        "en": "Character reversal flips the whole string, including reading direction; line reversal only changes line order. Reversal does not change case or punctuation."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "emoji 会乱码吗？",
+            "en": "Will emoji break?"
+          },
+          "a": {
+            "zh": "不会，按 Unicode 字符处理，常见 emoji 不会被拆坏。",
+            "en": "No, they are handled as Unicode characters."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以只反转行顺序吗？",
+            "en": "Can I reverse only lines?"
+          },
+          "a": {
+            "zh": "可以，选择“按行反转”。",
+            "en": "Yes, choose “Reverse lines”."
+          }
+        },
+        {
+          "q": {
+            "zh": "会改变标点吗？",
+            "en": "Does it change punctuation?"
+          },
+          "a": {
+            "zh": "不会，只改变顺序。",
+            "en": "No, only the order."
+          }
+        }
+      ],
+      "sources": [
+        "Unicode string handling"
+      ]
+    },
+    {
+      "id": "slug",
+      "slug": "text/slug",
+      "zh": "URL Slug 生成",
+      "en": "Slug Generator",
+      "aliases": [
+        "slug",
+        "URL slug",
+        "标题转URL",
+        "slug generator"
+      ],
+      "desc": {
+        "zh": "把标题转成小写、连字符分隔的 URL slug。",
+        "en": "Turn a title into a lowercase, hyphen-separated URL slug."
+      },
+      "intro": {
+        "zh": "输入标题或短语，生成适合 URL 的 slug：转小写、空格转连字符、去掉大部分标点，保留中文和字母数字。适合博客、文档和静态站点。",
+        "en": "Enter a title or phrase to generate a URL slug: lowercase, spaces to hyphens, most punctuation removed, Chinese and alphanumerics kept. Useful for blogs, docs and static sites."
+      },
+      "notes": {
+        "zh": "中文 slug 在 URL 中会被百分号编码，可读性和分享效果因平台而异；需要纯英文 slug 时应先翻译或转写。生成结果不保证唯一，正式发布前要检查是否与已有页面冲突。",
+        "en": "Chinese slugs are percent-encoded in URLs and behave differently across platforms; translate or transliterate first if you need ASCII. The result is not guaranteed unique, so check for conflicts before publishing."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "中文会保留吗？",
+            "en": "Are Chinese characters kept?"
+          },
+          "a": {
+            "zh": "会保留汉字，但浏览器地址栏可能显示为编码。",
+            "en": "Yes, though browsers may display them encoded."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以限制长度吗？",
+            "en": "Can I limit length?"
+          },
+          "a": {
+            "zh": "本工具不截断，建议控制在 60–80 个字符内。",
+            "en": "This tool does not truncate; aim for 60–80 characters."
+          }
+        },
+        {
+          "q": {
+            "zh": "会处理重名吗？",
+            "en": "Does it handle duplicates?"
+          },
+          "a": {
+            "zh": "不会，需要自己加日期或序号。",
+            "en": "No; add a date or suffix yourself."
+          }
+        }
+      ],
+      "sources": [
+        "URL slug conventions",
+        "RFC 3986"
+      ]
+    },
+    {
+      "id": "lorem",
+      "slug": "text/lorem",
+      "zh": "Lorem Ipsum",
+      "en": "Lorem Ipsum",
+      "aliases": [
+        "Lorem",
+        "占位文本",
+        "假文",
+        "lorem ipsum generator"
+      ],
+      "desc": {
+        "zh": "生成 Lorem Ipsum 占位文本，用于排版测试。",
+        "en": "Generate Lorem Ipsum placeholder text for layout testing."
+      },
+      "intro": {
+        "zh": "选择段落、句子或单词数量，生成 Lorem Ipsum 占位文本。适合网页排版、设计稿和内容长度测试；文本没有实际含义。",
+        "en": "Choose paragraphs, sentences or words to generate Lorem Ipsum placeholder text. Useful for web layout, design mockups and content-length tests; the text has no meaning."
+      },
+      "notes": {
+        "zh": "Lorem Ipsum 是拉丁文占位文本，不应作为正式内容发布。生成结果是随机的，每次可能不同；需要固定文本时请复制保存。",
+        "en": "Lorem Ipsum is Latin placeholder text and should not be published as real content. Output is random and may differ each time; copy and save it if you need a fixed version."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "可以生成中文占位吗？",
+            "en": "Can it generate Chinese placeholders?"
+          },
+          "a": {
+            "zh": "本工具只生成拉丁文 Lorem Ipsum。",
+            "en": "No, it generates Latin Lorem Ipsum only."
+          }
+        },
+        {
+          "q": {
+            "zh": "数量怎么选？",
+            "en": "How do I choose the amount?"
+          },
+          "a": {
+            "zh": "可以按段落、句子或单词生成。",
+            "en": "Generate by paragraphs, sentences or words."
+          }
+        },
+        {
+          "q": {
+            "zh": "文本有版权吗？",
+            "en": "Is it copyrighted?"
+          },
+          "a": {
+            "zh": "Lorem Ipsum 是传统占位文本，可自由用于排版测试。",
+            "en": "It is traditional placeholder text and free for layout testing."
+          }
+        }
+      ],
+      "sources": [
+        "Lorem Ipsum tradition"
+      ]
+    },
+    {
+      "id": "password",
+      "slug": "text/password",
+      "zh": "密码生成",
+      "en": "Password Generator",
+      "aliases": [
+        "密码",
+        "随机密码",
+        "强密码",
+        "password generator",
+        "strong password"
+      ],
+      "desc": {
+        "zh": "生成指定长度和字符集的随机密码。",
+        "en": "Generate random passwords with a chosen length and character set."
+      },
+      "intro": {
+        "zh": "选择长度和字符类型，生成一个或多个随机密码。使用浏览器加密随机数，适合注册账号和测试；生成结果只显示在页面，不会上传或保存。",
+        "en": "Choose length and character types to generate one or more random passwords. Uses cryptographic randomness, suitable for accounts and testing; results are shown only on the page and are not uploaded or saved."
+      },
+      "notes": {
+        "zh": "建议至少 12–16 位，混合大小写、数字和符号，并配合密码管理器；不要在多个网站重复使用同一密码。本工具不检查密码是否已泄露，也不保存历史。",
+        "en": "Use at least 12–16 characters with mixed case, digits and symbols, and store them in a password manager; never reuse a password across sites. This tool does not check breach status or save history."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "密码会上传吗？",
+            "en": "Are passwords uploaded?"
+          },
+          "a": {
+            "zh": "不会，生成和复制都在浏览器本地完成。",
+            "en": "No, generation and copying happen locally."
+          }
+        },
+        {
+          "q": {
+            "zh": "多长才安全？",
+            "en": "How long is safe?"
+          },
+          "a": {
+            "zh": "通常至少 12–16 位，重要账号更长。",
+            "en": "At least 12–16 characters, longer for important accounts."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以排除相似字符吗？",
+            "en": "Can I exclude similar characters?"
+          },
+          "a": {
+            "zh": "本工具不提供排除选项，可生成后手动替换。",
+            "en": "Not currently; replace them manually if needed."
+          }
+        }
+      ],
+      "sources": [
+        "Web Crypto API",
+        "password guidance"
+      ]
+    },
+    {
+      "id": "password-strength",
+      "slug": "text/password-strength",
+      "zh": "密码强度",
+      "en": "Password Strength",
+      "aliases": [
+        "密码强度",
+        "密码安全",
+        "熵",
+        "password strength",
+        "entropy"
+      ],
+      "desc": {
+        "zh": "估算密码熵和暴力破解时间。",
+        "en": "Estimate password entropy and brute-force time."
+      },
+      "intro": {
+        "zh": "输入密码，估算字符集大小、熵（bits）和离线暴力破解时间，并给出改进建议。适合检查密码复杂度；估算假设攻击者拥有高速哈希设备，实际风险还受泄露和复用影响。",
+        "en": "Enter a password to estimate character-set size, entropy and offline brute-force time, with suggestions. Useful for checking complexity; the estimate assumes a fast offline attacker, and real risk also depends on breaches and reuse."
+      },
+      "notes": {
+        "zh": "熵只是理论上限，常见密码、键盘模式、日期和重复字符会大幅降低实际强度。本工具不联网检查泄露库；即使显示“强”，也不要在多个网站复用。",
+        "en": "Entropy is a theoretical ceiling; common passwords, keyboard patterns, dates and repeats reduce real strength. This tool does not check breach databases; even a “strong” result should not be reused across sites."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "熵多少算强？",
+            "en": "What entropy is strong?"
+          },
+          "a": {
+            "zh": "一般 60 bits 以上较好，80 bits 以上更强；还要看是否泄露和复用。",
+            "en": "Around 60+ bits is good and 80+ stronger; breach and reuse still matter."
+          }
+        },
+        {
+          "q": {
+            "zh": "密码会发送到服务器吗？",
+            "en": "Is the password sent anywhere?"
+          },
+          "a": {
+            "zh": "不会，全部在浏览器本地计算。",
+            "en": "No, everything is calculated locally."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么常见密码熵也高？",
+            "en": "Why do common passwords show high entropy?"
+          },
+          "a": {
+            "zh": "本工具按字符集估算理论上限，常见密码会被字典攻击快速猜到。",
+            "en": "It estimates the theoretical ceiling; dictionaries can guess common passwords quickly."
+          }
+        }
+      ],
+      "sources": [
+        "information entropy",
+        "password strength conventions"
+      ]
+    },
+    {
+      "id": "roman",
+      "slug": "text/roman",
+      "zh": "罗马数字",
+      "en": "Roman Numerals",
+      "aliases": [
+        "罗马数字",
+        "罗马数字转换",
+        "roman numerals",
+        "roman converter"
+      ],
+      "desc": {
+        "zh": "阿拉伯数字与罗马数字互转。",
+        "en": "Convert between Arabic numbers and Roman numerals."
+      },
+      "intro": {
+        "zh": "输入 1–3999 的整数或罗马数字，双向转换。适合阅读标题、钟表、章节和版权年份；超出范围或不符合规则的罗马数字会报错。",
+        "en": "Enter an integer from 1 to 3999 or a Roman numeral to convert both ways. Useful for titles, clocks, chapters and copyright years; out-of-range or invalid numerals report an error."
+      },
+      "notes": {
+        "zh": "标准罗马数字通常只表示 1–3999，使用 I、V、X、L、C、D、M；更大数值需要横线或其他扩展记法，本工具不支持。输入按大写处理，大小写不敏感。",
+        "en": "Standard Roman numerals usually cover 1–3999 with I, V, X, L, C, D and M; larger values need overlines or other extensions, which this tool does not support. Input is case-insensitive."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "为什么最大是 3999？",
+            "en": "Why is the maximum 3999?"
+          },
+          "a": {
+            "zh": "标准字母组合到 MMMCMXCIX 为止；更大数值需要扩展记法。",
+            "en": "Standard letters reach MMMCMXCIX; larger values need extensions."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持小写吗？",
+            "en": "Is lowercase supported?"
+          },
+          "a": {
+            "zh": "支持，输入 iv 会按 IV 处理。",
+            "en": "Yes, iv is treated as IV."
+          }
+        },
+        {
+          "q": {
+            "zh": "IIII 和 IV 哪个对？",
+            "en": "Is IIII or IV correct?"
+          },
+          "a": {
+            "zh": "标准写法是 IV；IIII 常见于钟表，但不是标准罗马数字。",
+            "en": "IV is standard; IIII appears on clocks but is non-standard."
+          }
+        }
+      ],
+      "sources": [
+        "Roman numeral conventions"
+      ]
+    },
+    {
+      "id": "morse",
+      "slug": "text/morse",
+      "zh": "摩斯电码",
+      "en": "Morse Code",
+      "aliases": [
+        "摩斯电码",
+        "摩尔斯",
+        "morse code",
+        "morse"
+      ],
+      "desc": {
+        "zh": "英文和数字与摩斯电码互转。",
+        "en": "Convert English letters and digits to and from Morse code."
+      },
+      "intro": {
+        "zh": "把英文、数字和常用标点转换成摩斯电码（点、划和空格），或把摩斯电码解码回文本。适合学习、趣味消息和无线电入门；中文需要先转成拼音或英文。",
+        "en": "Convert English letters, digits and common punctuation to Morse code (dots, dashes and spaces), or decode Morse back to text. Useful for learning, fun messages and radio basics; Chinese must be transliterated first."
+      },
+      "notes": {
+        "zh": "本工具用空格分隔字母、用斜杠分隔单词；不同教材可能用不同分隔符。摩斯电码不区分大小写，未收录的字符会显示为问号或被忽略。",
+        "en": "This tool separates letters with spaces and words with slashes; conventions vary. Morse is case-insensitive, and unsupported characters appear as question marks or are ignored."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "支持中文吗？",
+            "en": "Does it support Chinese?"
+          },
+          "a": {
+            "zh": "不支持，中文需先转拼音或英文。",
+            "en": "No; transliterate to pinyin or English first."
+          }
+        },
+        {
+          "q": {
+            "zh": "点划怎么输入？",
+            "en": "How do I enter dots and dashes?"
+          },
+          "a": {
+            "zh": "编码输出用 . 和 -；解码时也可以用 · 和 —。",
+            "en": "Encoding outputs . and -; decoding accepts · and — too."
+          }
+        },
+        {
+          "q": {
+            "zh": "单词之间怎么分隔？",
+            "en": "How are words separated?"
+          },
+          "a": {
+            "zh": "用 / 或连续空格分隔单词。",
+            "en": "Use / or extra spaces."
+          }
+        }
+      ],
+      "sources": [
+        "International Morse Code"
+      ]
+    }
+  ]
+}

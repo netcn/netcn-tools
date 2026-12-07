@@ -1,0 +1,580 @@
+{
+  "sizes": [
+    {
+      "id": "shoes-men",
+      "slug": "sizes/shoes-men",
+      "zh": "男鞋尺码",
+      "en": "Men's Shoe Sizes",
+      "aliases": ["男鞋", "鞋码", "鞋号", "EU US UK JP CN", "men shoe size"],
+      "columns": [
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" },
+        { "zh": "日本/脚长 cm", "en": "JP / foot length (cm)" },
+        { "zh": "中国码 CN", "en": "CN" }
+      ],
+      "rows": [
+        [39, "6.5", "6", 24.5, 39],
+        [40, "7", "6.5", 25, 40],
+        [41, "8", "7.5", 25.5, 41],
+        [42, "8.5", "8", 26, 42],
+        [43, "9.5", "9", 26.5, 43],
+        [44, "10", "9.5", 27, 44],
+        [45, "11", "10.5", 27.5, 45],
+        [46, "12", "11.5", 28, 46],
+        [47, "12.5", "12", 28.5, 47],
+        [48, "13", "12.5", 29, 48]
+      ],
+      "intro": {
+        "zh": "男鞋尺码对照覆盖 EU、US、UK、JP 和 CN。最可靠的方法是量脚长：下午站立测量，取较长脚，脚长再加 0.5–1 cm 作为鞋内长参考。",
+        "en": "Men's shoe sizes across EU, US, UK, JP and CN. The most reliable method is foot length: measure while standing in the afternoon, use the longer foot, then add 0.5–1 cm for shoe inner length."
+      },
+      "notes": {
+        "zh": "尺码表只作参考。运动鞋、皮鞋、靴子和不同品牌的楦型差异很大；宽脚或高脚背建议选大半码。US 男码与 UK 码通常相差约 1 码。",
+        "en": "Charts are references only. Lasts differ across sneakers, dress shoes, boots and brands; wide feet or high insteps may need a half size up. US men's and UK sizes usually differ by about one size."
+      },
+      "faq": [
+        {
+          "q": { "zh": "男鞋 EU 42 对应 US 多少？", "en": "What US size is EU 42 in men's shoes?" },
+          "a": { "zh": "通常参考 US 8.5 / UK 8，脚长 26 cm 左右；不同品牌可能不同。", "en": "Usually US 8.5 / UK 8 for a foot length around 26 cm; brands vary." }
+        },
+        {
+          "q": { "zh": "脚长 26 cm 选多大？", "en": "What size for a 26 cm foot?" },
+          "a": { "zh": "建议从 EU 42 附近试起；运动鞋可按鞋内长 26.5–27 cm 选择。", "en": "Start around EU 42; for sneakers, look for an inner length of 26.5–27 cm." }
+        },
+        {
+          "q": { "zh": "为什么同一尺码不同品牌不一样？", "en": "Why do brands differ at the same size?" },
+          "a": { "zh": "楦型、鞋头空间和测量标准不同；以脚长和试穿为准。", "en": "Last shape, toe room and measurement standards differ; use foot length and try-on as the final check." }
+        }
+      ],
+      "sources": ["ISO 9407", "regional shoe sizing standards"]
+    },
+    {
+      "id": "shoes-women",
+      "slug": "sizes/shoes-women",
+      "zh": "女鞋尺码",
+      "en": "Women's Shoe Sizes",
+      "aliases": ["女鞋", "鞋码", "鞋号", "women shoe size"],
+      "columns": [
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" },
+        { "zh": "日本/脚长 cm", "en": "JP / foot length (cm)" },
+        { "zh": "中国码 CN", "en": "CN" }
+      ],
+      "rows": [
+        [35, "5", "2.5", 22, 35],
+        [36, "5.5", "3", 22.5, 36],
+        [37, "6.5", "4", 23, 37],
+        [38, "7.5", "5", 23.5, 38],
+        [39, "8", "5.5", 24, 39],
+        [40, "9", "6.5", 24.5, 40],
+        [41, "9.5", "7", 25, 41],
+        [42, "10.5", "8", 25.5, 42],
+        [43, "11", "8.5", 26, 43]
+      ],
+      "intro": {
+        "zh": "女鞋尺码对照覆盖 EU、US、UK、JP 和 CN。高跟鞋、尖头鞋和运动鞋的鞋内空间不同，脚长之外还要考虑脚宽和鞋型。",
+        "en": "Women's shoe sizes across EU, US, UK, JP and CN. Heels, pointed toes and sneakers fit differently, so consider width and shape in addition to foot length."
+      },
+      "notes": {
+        "zh": "尺码表只作参考。US 女码和 UK 女码通常相差约 2 码；不同品牌的偏码方向不同。宽脚建议按脚长选，必要时大半码。",
+        "en": "Charts are references only. US women's and UK sizes usually differ by about two sizes; brands may run small or large. For wide feet, start from foot length and consider a half size up."
+      },
+      "faq": [
+        {
+          "q": { "zh": "女鞋 EU 37 对应 US 多少？", "en": "What US size is EU 37 in women's shoes?" },
+          "a": { "zh": "通常参考 US 6.5 / UK 4，脚长约 23 cm。", "en": "Usually US 6.5 / UK 4 for a foot length around 23 cm." }
+        },
+        {
+          "q": { "zh": "高跟鞋要选大半码吗？", "en": "Should heels be a half size larger?" },
+          "a": { "zh": "不一定。尖头或窄楦可能需要大半码，但脚瘦或鞋面柔软时可能正常码更合适。", "en": "Not always. Pointed or narrow lasts may need a half size up, while soft uppers may fit true to size." }
+        }
+      ],
+      "sources": ["ISO 9407", "regional shoe sizing standards"]
+    },
+    {
+      "id": "shoes-kids",
+      "slug": "sizes/shoes-kids",
+      "zh": "儿童鞋码",
+      "en": "Kids' Shoe Sizes",
+      "aliases": ["儿童鞋", "童鞋", "小孩鞋码", "kids shoe size"],
+      "columns": [
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" },
+        { "zh": "日本/脚长 cm", "en": "JP / foot length (cm)" },
+        { "zh": "中国码 CN", "en": "CN" }
+      ],
+      "rows": [
+        [20, "4.5C", "3.5", 12, 20],
+        [22, "5.5C", "4.5", 13, 22],
+        [24, "7C", "6", 14, 24],
+        [26, "8C", "7.5", 15, 26],
+        [28, "10C", "9", 16, 28],
+        [30, "11.5C", "10.5", 17, 30],
+        [32, "13C", "12", 18, 32],
+        [34, "1.5Y", "1.5", 19, 34],
+        [36, "3.5Y", "3", 20, 36]
+      ],
+      "intro": {
+        "zh": "儿童鞋码不能只看年龄，应该量脚长。孩子脚长得快，建议鞋内长比脚长多 0.5–1 cm，并定期重新测量。",
+        "en": "Kids' shoe sizes should be based on foot length, not age. Children's feet grow quickly; allow 0.5–1 cm of extra inner length and re-measure regularly."
+      },
+      "notes": {
+        "zh": "尺码表只作参考。US 儿童码分 C（儿童）和 Y（大童）；不同品牌差异大。学步鞋和运动鞋的鞋头空间要求也不同。",
+        "en": "Charts are references only. US kids' sizes use C (children) and Y (youth); brands vary widely. First-walker shoes and sneakers also need different toe room."
+      },
+      "faq": [
+        {
+          "q": { "zh": "儿童鞋码按年龄选可以吗？", "en": "Can I choose kids' shoes by age?" },
+          "a": { "zh": "不建议。同龄孩子脚长差异很大，应按实际脚长选。", "en": "Not recommended. Foot length varies widely at the same age; measure the foot." }
+        },
+        {
+          "q": { "zh": "孩子脚长 15 cm 选多大？", "en": "What size for a 15 cm child's foot?" },
+          "a": { "zh": "可从 EU 26 / JP 15 cm 附近试起，鞋内长建议 15.5–16 cm。", "en": "Start around EU 26 / JP 15 cm; aim for an inner length of 15.5–16 cm." }
+        }
+      ],
+      "sources": ["ISO 9407", "regional children's shoe sizing standards"]
+    },
+    {
+      "id": "clothing-men",
+      "slug": "sizes/clothing-men",
+      "zh": "男装尺码",
+      "en": "Men's Clothing Sizes",
+      "aliases": ["男装", "衣服尺码", "上衣", "裤子", "men clothing size"],
+      "columns": [
+        { "zh": "中国码", "en": "CN" },
+        { "zh": "身高 cm", "en": "Height (cm)" },
+        { "zh": "胸围 cm", "en": "Chest (cm)" },
+        { "zh": "腰围 cm", "en": "Waist (cm)" },
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" }
+      ],
+      "rows": [
+        ["165/84A", 165, "84–88", "72–76", 44, "XS", 34],
+        ["170/88A", 170, "88–92", "76–80", 46, "S", 36],
+        ["175/92A", 175, "92–96", "80–84", 48, "M", 38],
+        ["180/96A", 180, "96–100", "84–88", 50, "L", 40],
+        ["185/100A", 185, "100–104", "88–92", 52, "XL", 42],
+        ["190/104A", 190, "104–108", "92–96", 54, "XXL", 44]
+      ],
+      "intro": {
+        "zh": "男装尺码应以胸围、腰围和肩宽等身体测量为准。中国码常见「身高/胸围+体型」标注，例如 175/92A；EU/US/UK 的字母码只作参考。",
+        "en": "Men's clothing sizes should be based on chest, waist and shoulder measurements. Chinese sizes often use height/chest plus body type, e.g. 175/92A; EU/US/UK letter sizes are references only."
+      },
+      "notes": {
+        "zh": "A 表示标准体型，B 偏胖，C 更胖，Y 偏瘦；不同品牌、版型（修身/常规/宽松）差异很大。裤装还要看裆深和裤长。",
+        "en": "A is standard, B is fuller, C fuller still, and Y is slim. Brands and fits (slim/regular/relaxed) vary widely. Trousers also depend on rise and inseam."
+      },
+      "faq": [
+        {
+          "q": { "zh": "175/92A 是什么意思？", "en": "What does 175/92A mean?" },
+          "a": { "zh": "适合身高约 175 cm、胸围约 92 cm、标准体型的男装尺码。", "en": "A men's size for about 175 cm height, 92 cm chest and a standard build." }
+        },
+        {
+          "q": { "zh": "男装 L 码对应什么？", "en": "What does men's L correspond to?" },
+          "a": { "zh": "通常对应中国码 180/96A 左右，但不同品牌差异很大。", "en": "Usually around CN 180/96A, but brands vary significantly." }
+        }
+      ],
+      "sources": ["ISO 8559", "regional clothing sizing standards"]
+    },
+    {
+      "id": "clothing-women",
+      "slug": "sizes/clothing-women",
+      "zh": "女装尺码",
+      "en": "Women's Clothing Sizes",
+      "aliases": ["女装", "衣服尺码", "连衣裙", "women clothing size"],
+      "columns": [
+        { "zh": "中国码", "en": "CN" },
+        { "zh": "身高 cm", "en": "Height (cm)" },
+        { "zh": "胸围 cm", "en": "Bust (cm)" },
+        { "zh": "腰围 cm", "en": "Waist (cm)" },
+        { "zh": "臀围 cm", "en": "Hip (cm)" },
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" }
+      ],
+      "rows": [
+        ["155/80A", 155, "80–84", "64–68", "88–92", 34, 2, 6],
+        ["160/84A", 160, "84–88", "68–72", "92–96", 36, 4, 8],
+        ["165/88A", 165, "88–92", "72–76", "96–100", 38, 6, 10],
+        ["170/92A", 170, "92–96", "76–80", "100–104", 40, 8, 12],
+        ["175/96A", 175, "96–100", "80–84", "104–108", 42, 10, 14]
+      ],
+      "intro": {
+        "zh": "女装尺码应以胸围、腰围、臀围和肩宽为准。中国码常见「身高/胸围+体型」，EU/US/UK 尺码换算并不完全线性，尤其是牛仔、礼服和运动服。",
+        "en": "Women's clothing sizes should be based on bust, waist, hip and shoulder measurements. Chinese sizes often use height/bust plus body type; EU/US/UK conversions are not perfectly linear, especially for denim, formalwear and activewear."
+      },
+      "notes": {
+        "zh": "A 表示标准体型，B/C 表示更丰满；不同品牌和版型差异很大。内衣、牛仔和礼服通常有独立尺码体系，不能只用本表。",
+        "en": "A is standard, B/C are fuller; brands and fits vary widely. Bras, denim and formalwear often use separate sizing systems and should not rely on this chart alone."
+      },
+      "faq": [
+        {
+          "q": { "zh": "160/84A 是什么意思？", "en": "What does 160/84A mean?" },
+          "a": { "zh": "适合身高约 160 cm、胸围约 84 cm、标准体型。", "en": "For about 160 cm height, 84 cm bust and a standard build." }
+        },
+        {
+          "q": { "zh": "女装 US 6 对应中国码多少？", "en": "What Chinese size is US 6?" },
+          "a": { "zh": "通常参考中国码 165/88A 左右，但品牌差异大。", "en": "Usually around CN 165/88A, but brands vary significantly." }
+        }
+      ],
+      "sources": ["ISO 8559", "regional clothing sizing standards"]
+    },
+    {
+      "id": "clothing-kids",
+      "slug": "sizes/clothing-kids",
+      "zh": "童装尺码",
+      "en": "Kids' Clothing Sizes",
+      "aliases": ["童装", "儿童衣服", "身高尺码", "kids clothing size"],
+      "columns": [
+        { "zh": "身高 cm", "en": "Height (cm)" },
+        { "zh": "中国码", "en": "CN" },
+        { "zh": "欧码 EU", "en": "EU" },
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" }
+      ],
+      "rows": [
+        [90, 90, 90, "2T", "2–3Y"],
+        [100, 100, 100, "3T", "3–4Y"],
+        [110, 110, 110, "4T", "4–5Y"],
+        [120, 120, 120, 5, "5–6Y"],
+        [130, 130, 130, "6–7", "6–7Y"],
+        [140, 140, 140, "7–8", "7–8Y"],
+        [150, 150, 150, "8–10", "8–9Y"]
+      ],
+      "intro": {
+        "zh": "童装尺码优先按身高和胸围选择，不要只看年龄。孩子生长速度快，外套和裤子可以适当留出活动空间。",
+        "en": "Choose kids' clothing by height and chest, not age alone. Children grow quickly; outerwear and trousers may need extra room for movement."
+      },
+      "notes": {
+        "zh": "不同国家的童装月龄/年龄标法不统一；连体衣、校服和运动服版型差异大。表内年龄只作粗略参考。",
+        "en": "Kids' age labels vary by country; onesies, uniforms and sportswear fit differently. Age ranges in this table are rough guides only."
+      },
+      "faq": [
+        {
+          "q": { "zh": "孩子身高 120 cm 选多大？", "en": "What size for a 120 cm child?" },
+          "a": { "zh": "通常从 120 码开始，冬装或宽松版型可考虑 130 码。", "en": "Start with size 120; for winter or loose fits, consider 130." }
+        },
+        {
+          "q": { "zh": "童装按年龄买可以吗？", "en": "Can I buy kids' clothes by age?" },
+          "a": { "zh": "不建议只看年龄，同龄孩子身高差异很大；以身高和胸围为准。", "en": "Not by age alone; heights vary widely at the same age. Use height and chest." }
+        }
+      ],
+      "sources": ["ISO 8559", "regional children's clothing standards"]
+    },
+    {
+      "id": "paper",
+      "slug": "sizes/paper",
+      "zh": "纸张尺寸",
+      "en": "Paper Sizes",
+      "aliases": ["纸张", "A4", "A3", "Letter", "Legal", "paper size"],
+      "columns": [
+        { "zh": "规格", "en": "Size" },
+        { "zh": "毫米 mm", "en": "Millimeters" },
+        { "zh": "英寸 in", "en": "Inches" }
+      ],
+      "rows": [
+        ["A0", "841 × 1189", "33.11 × 46.81"],
+        ["A1", "594 × 841", "23.39 × 33.11"],
+        ["A2", "420 × 594", "16.54 × 23.39"],
+        ["A3", "297 × 420", "11.69 × 16.54"],
+        ["A4", "210 × 297", "8.27 × 11.69"],
+        ["A5", "148 × 210", "5.83 × 8.27"],
+        ["A6", "105 × 148", "4.13 × 5.83"],
+        ["B0", "1000 × 1414", "39.37 × 55.67"],
+        ["B1", "707 × 1000", "27.83 × 39.37"],
+        ["B2", "500 × 707", "19.69 × 27.83"],
+        ["B3", "353 × 500", "13.90 × 19.69"],
+        ["B4", "250 × 353", "9.84 × 13.90"],
+        ["B5", "176 × 250", "6.93 × 9.84"],
+        ["C0", "917 × 1297", "36.10 × 51.06"],
+        ["C1", "648 × 917", "25.51 × 36.10"],
+        ["C2", "458 × 648", "18.03 × 25.51"],
+        ["C3", "324 × 458", "12.76 × 18.03"],
+        ["C4", "229 × 324", "9.02 × 12.76"],
+        ["Letter", "216 × 279", "8.5 × 11"],
+        ["Legal", "216 × 356", "8.5 × 14"],
+        ["Tabloid", "279 × 432", "11 × 17"],
+        ["4R", "102 × 152", "4 × 6"],
+        ["5R", "127 × 178", "5 × 7"],
+        ["8R", "203 × 254", "8 × 10"]
+      ],
+      "intro": {
+        "zh": "纸张尺寸常见 A/B/C 系列（ISO 216）、美国 Letter/Legal/Tabloid 和照片 4R/5R/8R。A4 是 210 × 297 mm，Letter 是 8.5 × 11 英寸，两者并不相同。",
+        "en": "Common paper sizes include ISO A/B/C series, US Letter/Legal/Tabloid, and photo sizes 4R/5R/8R. A4 is 210 × 297 mm; Letter is 8.5 × 11 inches—they are not the same."
+      },
+      "notes": {
+        "zh": "A 系列面积按 1:√2 递减；B 系列是 ISO B 系列，不等于中国旧「B5」；打印时还要考虑打印机边距。照片 R 尺寸是行业习惯，实际毫米数可能有小幅差异。",
+        "en": "A-series sizes halve by area with a 1:√2 ratio; ISO B is not the same as some older Chinese B5 definitions. Printers add margins. Photo R sizes are industry conventions and may vary slightly in millimeters."
+      },
+      "faq": [
+        {
+          "q": { "zh": "A4 和 Letter 差多少？", "en": "How do A4 and Letter differ?" },
+          "a": { "zh": "A4 = 210 × 297 mm；Letter = 216 × 279 mm。Letter 更宽但更短。", "en": "A4 = 210 × 297 mm; Letter = 216 × 279 mm. Letter is wider but shorter." }
+        },
+        {
+          "q": { "zh": "A4 是多少英寸？", "en": "What is A4 in inches?" },
+          "a": { "zh": "约 8.27 × 11.69 英寸。", "en": "About 8.27 × 11.69 inches." }
+        },
+        {
+          "q": { "zh": "4R 照片是多大？", "en": "What size is a 4R photo?" },
+          "a": { "zh": "常见 4 × 6 英寸，约 102 × 152 mm。", "en": "Commonly 4 × 6 inches, about 102 × 152 mm." }
+        }
+      ],
+      "sources": ["ISO 216", "ISO 269", "ANSI paper standards"]
+    },
+    {
+      "id": "tv",
+      "slug": "sizes/tv",
+      "zh": "电视尺寸",
+      "en": "TV Sizes",
+      "aliases": ["电视", "显示器", "屏幕尺寸", "55寸", "65寸", "TV size"],
+      "columns": [
+        { "zh": "对角线 in", "en": "Diagonal (in)" },
+        { "zh": "对角线 cm", "en": "Diagonal (cm)" },
+        { "zh": "16:9 宽 cm", "en": "16:9 width (cm)" },
+        { "zh": "16:9 高 cm", "en": "16:9 height (cm)" },
+        { "zh": "建议观看距离 m", "en": "Suggested distance (m)" }
+      ],
+      "rows": [
+        [32, "81.3", "70.8", "39.8", "0.8–1.0"],
+        [40, "101.6", "88.6", "49.8", "1.0–1.2"],
+        [43, "109.2", "95.2", "53.5", "1.1–1.3"],
+        [50, "127.0", "110.7", "62.3", "1.2–1.6"],
+        [55, "139.7", "121.8", "68.5", "1.4–1.7"],
+        [65, "165.1", "143.9", "80.9", "1.6–2.0"],
+        [75, "190.5", "166.0", "93.4", "1.9–2.3"],
+        [85, "215.9", "188.2", "105.8", "2.1–2.6"]
+      ],
+      "intro": {
+        "zh": "电视和显示器通常用屏幕对角线英寸标注。16:9 屏幕的宽高可由对角线算出：宽 = 对角线 × 16/√337，高 = 对角线 × 9/√337。实际机身还有边框。",
+        "en": "TVs and monitors are usually labeled by screen diagonal in inches. For a 16:9 screen, width = diagonal × 16/√337 and height = diagonal × 9/√337. The physical frame adds extra size."
+      },
+      "notes": {
+        "zh": "观看距离是通用建议（约 2–2.5 倍屏幕高度），实际取决于分辨率、内容和视力。表中宽高不含边框；32 英寸电视的实际机身通常比屏幕大 1–3 cm。",
+        "en": "Viewing distance is a general guide (about 2–2.5× screen height); actual choice depends on resolution, content and eyesight. Width/height exclude the bezel; a 32-inch TV's body is usually 1–3 cm larger than the screen."
+      },
+      "faq": [
+        {
+          "q": { "zh": "55 寸电视宽高是多少？", "en": "What are the width and height of a 55-inch TV?" },
+          "a": { "zh": "16:9 屏幕约 121.8 × 68.5 cm，不含边框。", "en": "A 16:9 screen is about 121.8 × 68.5 cm, excluding the bezel." }
+        },
+        {
+          "q": { "zh": "65 寸电视适合多大客厅？", "en": "What room size suits a 65-inch TV?" },
+          "a": { "zh": "按 2–2.5 倍屏高，建议观看距离约 1.6–2.0 m；个人偏好会不同。", "en": "At 2–2.5× screen height, about 1.6–2.0 m; personal preference varies." }
+        },
+        {
+          "q": { "zh": "电视寸是英寸还是市寸？", "en": "Are TV inches international inches or Chinese cun?" },
+          "a": { "zh": "电视、显示器用国际英寸（1 英寸 = 2.54 cm），不是市寸。", "en": "TVs and monitors use international inches (1 inch = 2.54 cm), not Chinese cun." }
+        }
+      ],
+      "sources": ["16:9 geometry", "display industry conventions"]
+    },
+    {
+      "id": "ring",
+      "slug": "sizes/ring",
+      "zh": "戒指尺寸",
+      "en": "Ring Sizes",
+      "aliases": ["戒指", "圈口", "戒指尺码", "港码", "手寸", "ring size", "ring chart"],
+      "columns": [
+        { "zh": "美码 US", "en": "US" },
+        { "zh": "英码 UK", "en": "UK" },
+        { "zh": "欧码 / ISO（周长 mm）", "en": "EU / ISO (circumference mm)" },
+        { "zh": "内径 mm", "en": "Inner diameter (mm)" },
+        { "zh": "港码 HK", "en": "HK" },
+        { "zh": "日码 JP", "en": "JP" }
+      ],
+      "rows": [
+        ["4", "H½", 47, "14.9", 8, 7],
+        ["5", "J½", 49, "15.7", 10, 9],
+        ["6", "L½", 52, "16.5", 12, 12],
+        ["7", "N½", 54, "17.3", 15, 14],
+        ["8", "P½", 57, "18.1", 17, 17],
+        ["9", "R½", 60, "18.9", 19, 19],
+        ["10", "T½", 62, "19.8", 22, 22],
+        ["11", "V½", 65, "20.6", 24, 25],
+        ["12", "X½", 67, "21.4", 26, 27]
+      ],
+      "intro": {
+        "zh": "戒指尺寸用内圈周长（mm）作锚点，再对照 US、UK、EU/ISO、港码和日码。最稳妥的方法是绕手指量周长：选在傍晚，手指偏暖时测量；关节较粗时以能通过关节的尺寸为准。",
+        "en": "Ring sizes are anchored on inner circumference in millimeters, then mapped to US, UK, EU/ISO, HK and JP sizes. The most reliable method is to measure finger circumference in the evening when fingers are warm; if the knuckle is wider, use a size that passes over the knuckle."
+      },
+      "notes": {
+        "zh": "戒指尺寸表只作参考。不同标准的字母/数字并不完全一一对应；戒指宽度、内弧形状和材质也会影响佩戴感。5 mm 以上的宽版戒指通常建议大半码到一码。手指尺寸会随温度、盐分和昼夜变化，两次测量取中间值更稳。",
+        "en": "Charts are references only. Letter and number conversions are not perfectly one-to-one across standards; band width, comfort fit and metal also affect fit. For bands wider than 5 mm, consider a half to full size up. Finger size changes with temperature, salt and time of day; averaging two measurements is safer."
+      },
+      "faq": [
+        {
+          "q": { "zh": "港码 18 对应美码多少？", "en": "What US size is HK 18?" },
+          "a": { "zh": "港码 18 约等于美码 8、内径约 18.1 mm、周长约 57 mm。不同品牌可能有半码差异。", "en": "HK 18 is about US 8, with an inner diameter of about 18.1 mm and a circumference of about 57 mm. Brands may differ by half a size." }
+        },
+        {
+          "q": { "zh": "戒指尺寸应该量周长还是直径？", "en": "Should I measure circumference or diameter?" },
+          "a": { "zh": "量手指周长更可靠；如果量旧戒指，量内径更准确，且要确保戒指是标准圆内圈。", "en": "Finger circumference is more reliable. If measuring an existing ring, measure the inner diameter, and make sure the band has a standard round interior." }
+        },
+        {
+          "q": { "zh": "夏天和冬天量出来不一样怎么办？", "en": "What if my finger measures differently in summer and winter?" },
+          "a": { "zh": "手指在冷天会偏细、热天偏粗。取两次测量的中间值；如果差异很大，考虑可调节戒圈或到店试戴。", "en": "Fingers are thinner in cold weather and fuller in heat. Use the midpoint; if the difference is large, consider an adjustable band or try rings in a store." }
+        }
+      ],
+      "sources": ["ISO 8653:2016", "Chow Sang Sang ring size guide", "regional ring sizing charts"]
+    },
+    {
+      "id": "mattress",
+      "slug": "sizes/mattress",
+      "zh": "床垫尺寸",
+      "en": "Mattress Sizes",
+      "aliases": ["床垫", "床尺寸", "双人床", "大床", "1.5米床", "1.8米床", "mattress size", "bed size"],
+      "columns": [
+        { "zh": "地区 / 标准", "en": "Region / standard" },
+        { "zh": "名称", "en": "Name" },
+        { "zh": "宽 × 长 cm", "en": "Width × length (cm)" },
+        { "zh": "英寸", "en": "Inches" }
+      ],
+      "rows": [
+        ["中国", "单人床", "90 × 190", "35 × 75"],
+        ["中国", "加宽单人床", "120 × 190", "47 × 75"],
+        ["中国", "标准双人床", "150 × 200", "59 × 79"],
+        ["中国", "大床", "180 × 200", "71 × 79"],
+        ["中国", "加大双人床", "200 × 200", "79 × 79"],
+        ["美国", "Twin", "96.5 × 190.5", "38 × 75"],
+        ["美国", "Twin XL", "96.5 × 203", "38 × 80"],
+        ["美国", "Full", "137 × 190.5", "54 × 75"],
+        ["美国", "Queen", "152 × 203", "60 × 80"],
+        ["美国", "King", "193 × 203", "76 × 80"],
+        ["美国", "California King", "183 × 213", "72 × 84"],
+        ["英国", "Single", "90 × 190", "35 × 75"],
+        ["英国", "Double", "135 × 190", "53 × 75"],
+        ["英国", "King", "150 × 200", "59 × 79"],
+        ["英国", "Super King", "180 × 200", "71 × 79"],
+        ["欧洲 / IKEA", "单人", "90 × 200", "35 × 79"],
+        ["欧洲 / IKEA", "双人", "140 × 200", "55 × 79"],
+        ["欧洲 / IKEA", "Queen", "160 × 200", "63 × 79"],
+        ["欧洲 / IKEA", "King", "180 × 200", "71 × 79"]
+      ],
+      "intro": {
+        "zh": "床垫尺寸按地区标准差异很大：中国常用 1.5 米和 1.8 米宽，美国用 Twin/Full/Queen/King，英国和欧洲又各自不同。买床垫前先量床架内径，并确认床垫厚度与床头、柜门不冲突。",
+        "en": "Mattress sizes vary widely by region: China commonly uses 1.5 m and 1.8 m widths, the US uses Twin/Full/Queen/King, and the UK and Europe have their own standards. Measure the bed frame's inner dimensions and check mattress thickness against headboards and doors before buying."
+      },
+      "notes": {
+        "zh": "表中是床垫标称尺寸，实际会有 ±1–2 cm 公差；床架内径通常需要略大于床垫。中国“1.5 米床”通常指 150 cm 宽，但长度可能是 190、195 或 200 cm，务必确认。美标尺寸用英寸定义，换算成 cm 后会有小数。",
+        "en": "These are nominal mattress sizes with tolerances of about ±1–2 cm; the bed frame's inner size usually needs to be slightly larger. A Chinese “1.5 m bed” usually means 150 cm wide, but the length may be 190, 195 or 200 cm—confirm it. US sizes are defined in inches, so centimeter conversions include decimals."
+      },
+      "faq": [
+        {
+          "q": { "zh": "1.8 米床是 Queen 还是 King？", "en": "Is a 1.8 m bed a Queen or King?" },
+          "a": { "zh": "都不是。中国 1.8 米床约 180×200 cm；美国 Queen 是 152×203 cm，King 是 193×203 cm。", "en": "Neither. A Chinese 1.8 m bed is about 180 × 200 cm; a US Queen is 152 × 203 cm and a King is 193 × 203 cm." }
+        },
+        {
+          "q": { "zh": "床垫厚度有标准吗？", "en": "Is there a standard mattress thickness?" },
+          "a": { "zh": "没有统一标准，常见 15–30 cm。厚床垫要确认床笠尺寸、床架护栏高度和上层床铺的爬梯安全。", "en": "There is no universal standard; common thickness is 15–30 cm. Check fitted sheet depth, bed frame rail height and ladder safety for bunk beds." }
+        },
+        {
+          "q": { "zh": "可以买大一号的床垫吗？", "en": "Can I buy a mattress one size larger?" },
+          "a": { "zh": "不建议。床垫必须落在床架支撑面内，过大可能悬空、滑动或损坏床架。", "en": "Not recommended. The mattress should sit within the frame's support area; an oversized mattress may overhang, slide or damage the frame." }
+        }
+      ],
+      "sources": ["regional mattress standards", "IKEA bed size chart", "US bedding industry conventions"]
+    },
+    {
+      "id": "photo",
+      "slug": "sizes/photo",
+      "zh": "照片尺寸",
+      "en": "Photo Sizes",
+      "aliases": ["照片尺寸", "证件照", "一寸", "二寸", "4R", "5R", "护照照片", "photo size", "passport photo"],
+      "columns": [
+        { "zh": "规格", "en": "Format" },
+        { "zh": "物理尺寸 mm", "en": "Physical size (mm)" },
+        { "zh": "300 dpi 像素（约）", "en": "Pixels at 300 dpi (approx.)" },
+        { "zh": "常见用途", "en": "Typical use" }
+      ],
+      "rows": [
+        ["一寸", "25 × 35", "295 × 413", "简历、考试报名"],
+        ["小一寸", "22 × 32", "260 × 378", "驾驶证、部分证件"],
+        ["大一寸", "33 × 48", "390 × 567", "护照、签证"],
+        ["二寸", "35 × 49", "413 × 579", "毕业证、档案"],
+        ["小二寸", "35 × 45", "413 × 531", "签证、部分护照"],
+        ["大二寸", "35 × 53", "413 × 626", "部分签证、资格证"],
+        ["美国护照 / 签证", "51 × 51", "600 × 600", "美国护照、签证"],
+        ["3R", "89 × 127", "1051 × 1500", "钱包照、小尺寸冲印"],
+        ["4R（6 寸）", "102 × 152", "1200 × 1800", "日常冲印、相册"],
+        ["5R（7 寸）", "127 × 178", "1500 × 2100", "相框、摆台"],
+        ["6R（8 寸）", "152 × 203", "1800 × 2400", "相框、赠礼"],
+        ["8R（10 寸）", "203 × 254", "2400 × 3000", "大相框、墙面装饰"]
+      ],
+      "intro": {
+        "zh": "照片尺寸分两类：证件照按毫米规定，冲印照片按 R 号（英寸）规定。300 dpi 是常见冲印分辨率，像素数按物理尺寸换算；上传或打印前先看受理机构的最新要求。",
+        "en": "Photo sizes fall into two groups: ID photos defined in millimeters and print photos defined by R numbers in inches. 300 dpi is a common print resolution; pixel dimensions follow from physical size. Check the accepting authority's latest requirements before uploading or printing."
+      },
+      "notes": {
+        "zh": "证件照要求不只看尺寸，还包括背景色、头部比例、是否露耳、是否戴眼镜和文件大小。中国不同证件、不同签证类型的要求会变化，务必以受理机构当次说明为准。冲印像素为按 300 dpi 计算的近似值，实际裁切会改变像素。",
+        "en": "ID photo requirements include more than size: background color, head proportion, ears, glasses and file size. Chinese documents and visa types change their rules, so follow the accepting authority's current instructions. Print pixel values are approximations at 300 dpi; cropping changes the final pixels."
+      },
+      "faq": [
+        {
+          "q": { "zh": "一寸和二寸照片哪个大？", "en": "Which is larger, 一寸 or 二寸?" },
+          "a": { "zh": "二寸更大。一寸是 25×35 mm；二寸是 35×49 mm。", "en": "二寸 is larger. 一寸 is 25 × 35 mm; 二寸 is 35 × 49 mm." }
+        },
+        {
+          "q": { "zh": "4R 是多少寸？", "en": "What size is 4R?" },
+          "a": { "zh": "4R 是 4×6 英寸，约 102×152 mm，国内常叫 6 寸照片。", "en": "4R is 4 × 6 inches, about 102 × 152 mm, commonly called a 6-inch print in China." }
+        },
+        {
+          "q": { "zh": "手机照片能直接打印 4R 吗？", "en": "Can I print a phone photo at 4R?" },
+          "a": { "zh": "多数手机原图足够。4R 在 300 dpi 下需要约 1200×1800 像素；经过聊天软件压缩的照片可能不够。", "en": "Most phone originals are sufficient. A 4R print at 300 dpi needs about 1,200 × 1,800 pixels; photos compressed by messaging apps may not be enough." }
+        }
+      ],
+      "sources": ["ISO 1008 photo print sizes", "US Department of State photo requirements", "common Chinese ID photo specifications"]
+    },
+    {
+      "id": "luggage",
+      "slug": "sizes/luggage",
+      "zh": "行李箱尺寸",
+      "en": "Luggage Sizes",
+      "aliases": ["行李箱", "拉杆箱", "登机箱", "20寸", "24寸", "28寸", "luggage size", "carry-on"],
+      "columns": [
+        { "zh": "尺寸（寸）", "en": "Size (in)" },
+        { "zh": "三边参考 cm", "en": "Approx. dimensions (cm)" },
+        { "zh": "容量参考 L", "en": "Approx. volume (L)" },
+        { "zh": "适合行程", "en": "Typical trip" },
+        { "zh": "登机参考", "en": "Carry-on" }
+      ],
+      "rows": [
+        ["16", "30 × 40 × 18", "约 20", "1–2 天", "多数可登机"],
+        ["18", "33 × 45 × 20", "约 28", "2–3 天", "多数可登机"],
+        ["20", "35 × 50 × 23", "约 38", "3–5 天", "多数可登机"],
+        ["22", "38 × 55 × 24", "约 48", "5–7 天", "部分可登机"],
+        ["24", "42 × 60 × 26", "约 60", "7–10 天", "需托运"],
+        ["26", "45 × 65 × 28", "约 72", "10–14 天", "需托运"],
+        ["28", "48 × 70 × 30", "约 85", "14 天以上", "需托运"],
+        ["32", "52 × 78 × 32", "约 110", "搬家 / 长途", "需托运"]
+      ],
+      "intro": {
+        "zh": "行李箱的“寸”通常指箱体高度（不含轮子），但不同品牌标注方式不同。登机限制看三边之和、单边尺寸和重量，各航司、舱位和航线政策会变化；买箱前先查你常坐航司的最新规定。",
+        "en": "Luggage “inches” usually refer to the case height excluding wheels, but brands label differently. Carry-on limits depend on the sum of dimensions, each side and weight, and airline, cabin and route rules change. Check your airline's current rules before buying."
+      },
+      "notes": {
+        "zh": "表中尺寸和容量是常见参考值，实际以商品标注为准；轮子、拉杆和扩展层会让外形尺寸变大。20 寸通常被当作登机箱，但廉航或小机型可能限制更严；硬箱和软箱的实际容量也不同。",
+        "en": "Dimensions and volumes are typical references; check the product label. Wheels, handles and expansion zips increase exterior size. 20-inch cases are commonly treated as carry-on, but budget airlines or small aircraft may be stricter; hard and soft cases also differ in usable volume."
+      },
+      "faq": [
+        {
+          "q": { "zh": "20 寸行李箱一定能登机吗？", "en": "Is a 20-inch case always allowed as carry-on?" },
+          "a": { "zh": "不一定。还要看三边尺寸、重量和航司规定；廉航可能要求更小或额外付费。", "en": "Not always. Dimension limits, weight and airline rules also apply; budget carriers may require a smaller bag or charge extra." }
+        },
+        {
+          "q": { "zh": "行李箱尺寸含轮子吗？", "en": "Do luggage dimensions include wheels?" },
+          "a": { "zh": "多数品牌标称含轮子，也有只标箱体的。航空公司按含轮子的外廓测量，购买时看商品的三边外尺寸。", "en": "Many brands include wheels, while some list case-only dimensions. Airlines measure the exterior including wheels, so check the product's exterior dimensions." }
+        },
+        {
+          "q": { "zh": "24 寸需要托运吗？", "en": "Does a 24-inch case need to be checked?" },
+          "a": { "zh": "通常需要。24 寸一般超过多数航司的登机箱限制，应办理托运。", "en": "Usually yes. A 24-inch case generally exceeds most airlines' carry-on limits and should be checked." }
+        }
+      ],
+      "sources": ["IATA cabin baggage guidance", "airline carry-on policies (check current rules)", "luggage industry size conventions"]
+    }
+  ]
+}

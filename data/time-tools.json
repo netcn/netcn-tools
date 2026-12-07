@@ -1,0 +1,621 @@
+{
+  "tools": [
+    {
+      "id": "date-diff",
+      "slug": "time/date-diff",
+      "zh": "日期间隔",
+      "en": "Date Difference",
+      "aliases": [
+        "日期差",
+        "两个日期相差多少天",
+        "天数计算",
+        "日期间隔",
+        "date difference",
+        "days between dates"
+      ],
+      "desc": {
+        "zh": "计算两个日期之间的天数、周数、月数和工作日。",
+        "en": "Days, weeks, months and workdays between two dates."
+      },
+      "intro": {
+        "zh": "输入开始和结束日期，计算两个日期之间相隔多少天、多少周、多少个月，以及只算周一到周五的工作日。默认不把结束日算进间隔，勾选“包含结束日”后会多一天。",
+        "en": "Enter a start and end date to see the gap in days, weeks and calendar months, plus workdays counted Monday to Friday. The end date is excluded by default; tick “Include end date” to add one day."
+      },
+      "notes": {
+        "zh": "日期差按日历日计算，不受夏令时影响。工作日只排除周六周日，不扣除法定节假日和调休；各国节假日不同，需要精确排期时请再核对当地日历。月数按完整月份计算，例如 1 月 31 日到 2 月 28 日算 0 个月 28 天。",
+        "en": "Differences are calendar days and are unaffected by daylight saving time. Workdays exclude weekends only, not public holidays or make-up days; holiday calendars vary by country, so verify local dates for scheduling. Months are whole calendar months, so Jan 31 to Feb 28 is 0 months 28 days."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "日期差算头算尾吗？",
+            "en": "Does the date difference include both ends?"
+          },
+          "a": {
+            "zh": "默认算头不算尾：1 月 1 日到 1 月 2 日是 1 天。勾选“包含结束日”后变为 2 天。",
+            "en": "By default the start is included and the end is excluded: Jan 1 to Jan 2 is 1 day. Tick “Include end date” to get 2 days."
+          }
+        },
+        {
+          "q": {
+            "zh": "工作日包含周末吗？",
+            "en": "Are weekends included in workdays?"
+          },
+          "a": {
+            "zh": "不包含。工作日只统计周一到周五，也不处理法定节假日和调休。",
+            "en": "No. Workdays count Monday to Friday only and do not account for public holidays or make-up workdays."
+          }
+        },
+        {
+          "q": {
+            "zh": "跨时区会影响天数吗？",
+            "en": "Do time zones affect the day count?"
+          },
+          "a": {
+            "zh": "不会。这里只比较日期本身，不涉及时刻和时区；如果需要精确到小时，请使用时间戳或时区工具。",
+            "en": "No. This compares dates only, not instants or time zones. Use the timestamp or time-zone tool for hour-level precision."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 8601 calendar dates",
+        "proleptic Gregorian calendar"
+      ]
+    },
+    {
+      "id": "age",
+      "slug": "time/age",
+      "zh": "年龄计算",
+      "en": "Age Calculator",
+      "aliases": [
+        "年龄",
+        "周岁",
+        "生日",
+        "几岁",
+        "age calculator",
+        "birthday",
+        "how old am I"
+      ],
+      "desc": {
+        "zh": "按出生日期计算周岁、总天数和下次生日。",
+        "en": "Calculate age in years, months and days, plus total days and the next birthday."
+      },
+      "intro": {
+        "zh": "按出生日期和指定日期计算周岁：满一年才算一岁，再细分到月和天。同时给出总天数、下次生日和距离下次生日的天数，适合填表、生日提醒和简单排期。",
+        "en": "Calculate age from a birth date to any reference date: full years first, then months and days. It also shows total days, the next birthday and the days remaining, useful for forms, reminders and scheduling."
+      },
+      "notes": {
+        "zh": "这里算的是国际通行的“周岁”，不是中国传统虚岁。2 月 29 日出生的人，在非闰年按 2 月 28 日计算下次生日。年龄结果只作日常参考，法律、医疗和保险场景应以证件和机构规则为准。",
+        "en": "This is the international full-year age, not the traditional Chinese nominal age. People born on Feb 29 are treated as Feb 28 in non-leap years for the next birthday. Use this as a daily reference; legal, medical and insurance contexts should follow official documents and rules."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "周岁是怎么算的？",
+            "en": "How is full-year age calculated?"
+          },
+          "a": {
+            "zh": "过完一个完整生日才算长一岁。例如 2000 年 5 月 10 日出生，到 2026 年 5 月 9 日仍是 25 周岁。",
+            "en": "You gain a year only after a complete birthday. Someone born May 10, 2000 is still 25 on May 9, 2026."
+          }
+        },
+        {
+          "q": {
+            "zh": "2 月 29 日出生怎么过生日？",
+            "en": "How does a Feb 29 birthday work?"
+          },
+          "a": {
+            "zh": "非闰年通常按 2 月 28 日或 3 月 1 日处理，不同机构规则不同；本工具在非闰年按 2 月 28 日计算。",
+            "en": "In non-leap years it is often treated as Feb 28 or Mar 1, depending on the organization; this tool uses Feb 28 in non-leap years."
+          }
+        },
+        {
+          "q": {
+            "zh": "虚岁和周岁差多少？",
+            "en": "How does nominal age differ from full-year age?"
+          },
+          "a": {
+            "zh": "虚岁出生即一岁，每逢农历新年加一岁，可能比周岁大 1–2 岁；本工具不计算虚岁。",
+            "en": "Nominal age starts at one at birth and increases at Lunar New Year, so it can be 1–2 years higher. This tool does not calculate nominal age."
+          }
+        }
+      ],
+      "sources": [
+        "Gregorian calendar",
+        "common age calculation conventions"
+      ]
+    },
+    {
+      "id": "timezone",
+      "slug": "time/timezone",
+      "zh": "时区换算",
+      "en": "Time Zone Converter",
+      "aliases": [
+        "时区",
+        "时差",
+        "世界时钟",
+        "北京时间",
+        "纽约时间",
+        "time zone converter",
+        "world clock"
+      ],
+      "desc": {
+        "zh": "在两个时区之间换算日期和时间，自动处理夏令时。",
+        "en": "Convert a date and time between two time zones with automatic daylight-saving handling."
+      },
+      "intro": {
+        "zh": "选择一个日期、时间和源时区，立即看到目标时区的当地时间、UTC 时刻和时差。时区数据来自浏览器内置的 IANA 数据库，夏令时切换会自动处理。",
+        "en": "Pick a date, time and source time zone to see the local time in the target zone, the UTC instant and the offset. Time-zone data comes from the browser's IANA database, and daylight-saving changes are handled automatically."
+      },
+      "notes": {
+        "zh": "时区缩写容易混淆：CST 可以指中国标准时间、美国中部时间或古巴时间。跨地区沟通时请写 IANA 名称（如 Asia/Shanghai）或直接写 UTC 偏移。少数地区的夏令时规则会临时调整，历史日期也可能与当前规则不同。",
+        "en": "Time-zone abbreviations are ambiguous: CST can mean China Standard Time, US Central Time or Cuba Standard Time. When scheduling across regions, use IANA names such as Asia/Shanghai or write the UTC offset. A few regions change daylight-saving rules, and historical dates may follow different rules."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "北京和纽约差几个小时？",
+            "en": "How many hours apart are Beijing and New York?"
+          },
+          "a": {
+            "zh": "北京固定 UTC+8；纽约在标准时间 UTC−5、夏令时 UTC−4，所以相差 12 或 13 小时。",
+            "en": "Beijing is always UTC+8; New York is UTC−5 in standard time and UTC−4 in daylight saving, so the difference is 12 or 13 hours."
+          }
+        },
+        {
+          "q": {
+            "zh": "夏令时自动处理吗？",
+            "en": "Is daylight saving handled automatically?"
+          },
+          "a": {
+            "zh": "会。换算使用 IANA 时区规则，按所选日期判断当时是否处于夏令时。",
+            "en": "Yes. The conversion uses IANA rules for the selected date, including whether daylight saving was in effect."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么不用时区缩写？",
+            "en": "Why not use time-zone abbreviations?"
+          },
+          "a": {
+            "zh": "缩写重复较多且不唯一，容易约错时间；IANA 名称和 UTC 偏移没有歧义。",
+            "en": "Abbreviations overlap and are not unique, which causes scheduling mistakes. IANA names and UTC offsets are unambiguous."
+          }
+        }
+      ],
+      "sources": [
+        "IANA Time Zone Database",
+        "ECMAScript Intl.DateTimeFormat"
+      ]
+    },
+    {
+      "id": "meeting",
+      "slug": "time/meeting",
+      "zh": "会议时间",
+      "en": "Meeting Planner",
+      "aliases": [
+        "跨时区会议",
+        "会议时间",
+        "时区会议",
+        "meeting planner",
+        "time zone meeting"
+      ],
+      "desc": {
+        "zh": "一次查看 10 个城市的当地时间，找出适合开会的小时。",
+        "en": "See local times in 10 cities at once and find workable meeting hours."
+      },
+      "intro": {
+        "zh": "选定日期、时间和基准时区，一次查看上海、香港、东京、新加坡、迪拜、伦敦、巴黎、纽约、洛杉矶和悉尼的当地时间。9:00–18:00 会高亮显示，方便快速判断哪些城市在工作时间。",
+        "en": "Choose a date, time and base zone to see local times in Shanghai, Hong Kong, Tokyo, Singapore, Dubai, London, Paris, New York, Los Angeles and Sydney at once. Hours from 9:00 to 18:00 are highlighted so you can see who is in working hours."
+      },
+      "notes": {
+        "zh": "高亮只代表 9:00–18:00 这个常用工作时段，不代表所有人都方便；午休、通勤和个人安排仍需确认。城市是否实行夏令时会影响结果，工具会按所选日期自动处理。跨日期时会在时间旁标出“次日”或“前一日”。",
+        "en": "The highlight only marks a common 9:00–18:00 working window, not everyone's availability; lunches, commutes and personal schedules still matter. Daylight saving affects the result and is handled for the chosen date. A “next day” or “previous day” badge appears when the date differs."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "怎么找跨时区的共同时间？",
+            "en": "How do I find a common meeting time?"
+          },
+          "a": {
+            "zh": "先选一个对多数人合理的基准时间，再看表格中哪些城市落在 9:00–18:00；必要时接受一个城市早一点或晚一点。",
+            "en": "Start with a base time that suits most participants, then check which cities fall within 9:00–18:00. Accept that one city may need an early or late slot."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么日期会变成前一天或后一天？",
+            "en": "Why does the date shift by a day?"
+          },
+          "a": {
+            "zh": "时差跨过午夜时，当地时间会进入相邻日期；表格会用“次日/前一日”标记。",
+            "en": "When the offset crosses midnight, the local time moves to an adjacent date; the table marks it as next or previous day."
+          }
+        },
+        {
+          "q": {
+            "zh": "印度、伊朗这类半小时时区支持吗？",
+            "en": "Are half-hour zones such as India or Iran supported?"
+          },
+          "a": {
+            "zh": "本页固定城市列表不含半小时时区，但时区换算页支持任意 IANA 时区，包括 UTC+5:30 和 UTC+3:30。",
+            "en": "This page's fixed city list does not include half-hour zones, but the time-zone converter supports any IANA zone, including UTC+5:30 and UTC+3:30."
+          }
+        }
+      ],
+      "sources": [
+        "IANA Time Zone Database",
+        "ECMAScript Intl.DateTimeFormat"
+      ]
+    },
+    {
+      "id": "countdown",
+      "slug": "time/countdown",
+      "zh": "倒计时",
+      "en": "Countdown",
+      "aliases": [
+        "倒计时",
+        "还有多少天",
+        "距离",
+        "countdown",
+        "days until"
+      ],
+      "desc": {
+        "zh": "实时倒计时到指定日期时间，也可以查看已经过去多久。",
+        "en": "Live countdown to a chosen date and time, or elapsed time after it."
+      },
+      "intro": {
+        "zh": "输入目标日期和时间，页面会实时显示剩余的天、小时、分钟和秒。目标过去后会切换为“已过去”，适合考试、旅行、发布和纪念日倒计时。",
+        "en": "Enter a target date and time to see a live countdown in days, hours, minutes and seconds. After the target passes it switches to elapsed time, useful for exams, trips, launches and anniversaries."
+      },
+      "notes": {
+        "zh": "目标时间按你设备的本地时区解释；跨时区安排请先用时区工具换算。倒计时依赖浏览器计时器，后台标签页或睡眠后可能暂停，重新打开页面会按当前时间重新计算。页面关闭后不会发送提醒。",
+        "en": "The target is interpreted in your device's local time zone; use the time-zone tool first for cross-zone events. The countdown relies on browser timers and may pause in background tabs or sleep; reopening recalculates from the current time. No notification is sent after you close the page."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "关闭页面后还会提醒吗？",
+            "en": "Will it remind me after closing the page?"
+          },
+          "a": {
+            "zh": "不会。这是页面内倒计时，不发通知；需要提醒请使用日历或闹钟。",
+            "en": "No. This is an in-page countdown with no notifications; use a calendar or alarm for reminders."
+          }
+        },
+        {
+          "q": {
+            "zh": "倒计时按哪个时区？",
+            "en": "Which time zone does it use?"
+          },
+          "a": {
+            "zh": "按你设备的本地时区。如果目标在其他时区，先用时区换算得到本地时间。",
+            "en": "Your device's local time zone. If the event is in another zone, convert it first."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以倒计时多少天？",
+            "en": "How far ahead can I count down?"
+          },
+          "a": {
+            "zh": "日期输入支持常规年份范围；实际显示以浏览器日期能力为准，几十年的跨度也可以计算。",
+            "en": "The date input supports normal calendar years; the browser's date capability sets the practical limit, and multi-decade spans work."
+          }
+        }
+      ],
+      "sources": [
+        "ECMAScript Date",
+        "local device time zone"
+      ]
+    },
+    {
+      "id": "timestamp",
+      "slug": "time/timestamp",
+      "zh": "Unix 时间戳",
+      "en": "Unix Timestamp",
+      "aliases": [
+        "时间戳",
+        "Unix 时间戳",
+        "timestamp",
+        "unix time",
+        "epoch"
+      ],
+      "desc": {
+        "zh": "Unix 秒/毫秒时间戳与本地、UTC 日期时间互转。",
+        "en": "Convert Unix seconds or milliseconds to local and UTC date-time, and back."
+      },
+      "intro": {
+        "zh": "Unix 时间戳是自 1970-01-01 00:00:00 UTC 起经过的秒数（或毫秒数）。本页显示当前时间戳，并支持时间戳与本地/UTC 日期时间双向转换。10 位通常是秒，13 位通常是毫秒。",
+        "en": "A Unix timestamp counts seconds (or milliseconds) since 1970-01-01 00:00:00 UTC. This page shows the current timestamp and converts both ways between timestamps and local/UTC date-time. 10 digits usually mean seconds; 13 digits usually mean milliseconds."
+      },
+      "notes": {
+        "zh": "Unix 时间不计算闰秒，和 UTC 的日常显示基本一致。JavaScript 的 Date 以毫秒为单位，所以秒级时间戳需要乘以 1000。时间戳本身没有时区，显示成本地时间时才会套用设备时区；服务器日志、数据库和 API 常同时使用 UTC。",
+        "en": "Unix time ignores leap seconds and otherwise matches UTC for everyday use. JavaScript Date uses milliseconds, so second timestamps must be multiplied by 1,000. A timestamp itself has no time zone; the device zone is applied only when displaying local time. Server logs, databases and APIs often use UTC."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "10 位和 13 位时间戳有什么区别？",
+            "en": "What is the difference between 10-digit and 13-digit timestamps?"
+          },
+          "a": {
+            "zh": "10 位是秒级，13 位是毫秒级；13 位除以 1000 就是秒级。",
+            "en": "10 digits are seconds; 13 digits are milliseconds. Divide a 13-digit value by 1,000 to get seconds."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么转换结果和 UTC 差 8 小时？",
+            "en": "Why is the result 8 hours off from UTC?"
+          },
+          "a": {
+            "zh": "本地时间套用了设备时区（如中国 UTC+8），UTC 行保持不变；两者表示同一时刻。",
+            "en": "Local time applies the device zone (for example UTC+8 in China), while the UTC row stays unchanged; both represent the same instant."
+          }
+        },
+        {
+          "q": {
+            "zh": "2038 年问题会影响这里吗？",
+            "en": "Does the 2038 problem affect this page?"
+          },
+          "a": {
+            "zh": "现代浏览器的 JavaScript 使用双精度毫秒数，可表示远超 2038 年的日期；旧系统或 32 位秒级存储才容易受影响。",
+            "en": "Modern browser JavaScript uses double-precision milliseconds and handles dates far beyond 2038; old systems or 32-bit second storage are the ones at risk."
+          }
+        }
+      ],
+      "sources": [
+        "Unix time convention",
+        "ECMAScript Date",
+        "RFC 3339"
+      ]
+    },
+    {
+      "id": "week-number",
+      "slug": "time/week",
+      "zh": "周数计算",
+      "en": "Week Number",
+      "aliases": [
+        "第几周",
+        "周数",
+        "ISO 周",
+        "week number",
+        "ISO week"
+      ],
+      "desc": {
+        "zh": "按 ISO 8601 计算日期属于第几周，以及周起止日期。",
+        "en": "Find the ISO 8601 week number and the week's start and end dates."
+      },
+      "intro": {
+        "zh": "按 ISO 8601 计算指定日期属于哪一周：周一为一周第一天，包含 1 月 4 日的那一周是第 1 周。同时显示 ISO 周年、周起止日期、季度和一年中的第几天。",
+        "en": "Calculate the ISO 8601 week for any date: weeks start on Monday, and the week containing January 4 is week 1. It also shows the ISO week-year, the week's start and end dates, the quarter and the day of the year."
+      },
+      "notes": {
+        "zh": "ISO 周和日常说的“第几周”可能不同。1 月 1 日可能属于上一年的第 52 或 53 周，12 月 31 日也可能属于下一年的第 1 周。美国和部分地区的周计数从周日开始，口径不同，跨系统对账时先确认规则。",
+        "en": "ISO weeks may differ from everyday week counts. January 1 can belong to week 52 or 53 of the previous year, and December 31 can belong to week 1 of the next year. The US and some regions start weeks on Sunday, so confirm the convention when reconciling systems."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "2026 年 12 月 7 日是第几周？",
+            "en": "What week is December 7, 2026?"
+          },
+          "a": {
+            "zh": "按 ISO 8601 是 2026 年第 50 周，周一到周日为 12 月 7 日至 12 月 13 日。",
+            "en": "Under ISO 8601 it is week 50 of 2026, running Monday December 7 to Sunday December 13."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么 1 月 1 日可能属于上一年？",
+            "en": "Why can January 1 belong to the previous year?"
+          },
+          "a": {
+            "zh": "ISO 周以包含 1 月 4 日的周为第 1 周，所以年初几天可能仍属于上一年的最后一周。",
+            "en": "ISO week 1 is the week containing January 4, so the first few days of January can still belong to the previous year's last week."
+          }
+        },
+        {
+          "q": {
+            "zh": "ISO 周和美国周数一样吗？",
+            "en": "Is the ISO week the same as US week numbering?"
+          },
+          "a": {
+            "zh": "不一样。ISO 从周一开始；美国常用周日开始，且第 1 周的定义不同。",
+            "en": "No. ISO starts on Monday; US conventions often start on Sunday and define week 1 differently."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 8601:2019",
+        "ECMAScript Date"
+      ]
+    },
+    {
+      "id": "day-of-year",
+      "slug": "time/day-of-year",
+      "zh": "一年第几天",
+      "en": "Day of Year",
+      "aliases": [
+        "一年第几天",
+        "日期序号",
+        "年进度",
+        "day of year",
+        "ordinal date"
+      ],
+      "desc": {
+        "zh": "查看日期是一年第几天、还剩多少天和全年进度。",
+        "en": "See the day number, days remaining and year progress."
+      },
+      "intro": {
+        "zh": "输入日期，查看它是一年中的第几天（1–365 或 366）、还剩多少天，以及全年时间进度。同时给出 ISO 周数和季度，适合项目排期、数据分析和年度复盘。",
+        "en": "Enter a date to see its ordinal day (1–365 or 366), the days remaining and the year's elapsed percentage. It also shows the ISO week and quarter, useful for planning, data analysis and annual reviews."
+      },
+      "notes": {
+        "zh": "闰年有 366 天，2 月 29 日也会让后续所有日期的序号加一。年进度按“已过天数 ÷ 全年天数”计算，12 月 31 日是 100%。这里的“一年”指公历年，不是农历年或财年。",
+        "en": "Leap years have 366 days, and February 29 shifts every later ordinal day by one. Progress is elapsed days divided by total days, reaching 100% on December 31. “Year” means the Gregorian calendar year, not the lunar year or a fiscal year."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "闰年有多少天？",
+            "en": "How many days are in a leap year?"
+          },
+          "a": {
+            "zh": "366 天。公历年份能被 4 整除且不能被 100 整除，或能被 400 整除时为闰年。",
+            "en": "366. A Gregorian year is a leap year if divisible by 4 but not by 100, or divisible by 400."
+          }
+        },
+        {
+          "q": {
+            "zh": "今天是一年第几天？",
+            "en": "What day of the year is today?"
+          },
+          "a": {
+            "zh": "页面默认填入今天并即时计算；更改日期会同步更新序号和进度。",
+            "en": "The page fills in today and calculates immediately; changing the date updates the ordinal and progress."
+          }
+        },
+        {
+          "q": {
+            "zh": "日期序号和 ISO 周数有什么区别？",
+            "en": "How is the day of year different from the ISO week?"
+          },
+          "a": {
+            "zh": "日期序号从 1 月 1 日起逐日累加；ISO 周按周一到周日分组，两者不是简单除以 7 的关系。",
+            "en": "The ordinal day counts every day from January 1; ISO weeks group Monday to Sunday, so one is not simply the other divided by seven."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 8601 ordinal dates",
+        "Gregorian calendar rules"
+      ]
+    },
+    {
+      "id": "date-add",
+      "slug": "time/date-add",
+      "zh": "日期加减",
+      "en": "Date Add / Subtract",
+      "aliases": [
+        "日期加",
+        "日期减",
+        "几天后",
+        "日期计算",
+        "date add",
+        "date calculator"
+      ],
+      "desc": {
+        "zh": "在指定日期上加减年、月、周、天。",
+        "en": "Add or subtract years, months, weeks and days from a date."
+      },
+      "intro": {
+        "zh": "选择起始日期，输入要加减的年、月、周、天，得到结果日期、星期和 ISO 周数。适合算截止日、纪念日、合同到期和项目排期；月末日期会自动按目标月份天数调整。",
+        "en": "Choose a start date and add or subtract years, months, weeks and days to get the resulting date, weekday and ISO week. Useful for deadlines, anniversaries, contract expiry and planning; end-of-month dates clamp to the target month."
+      },
+      "notes": {
+        "zh": "加减月份时，1 月 31 日加一个月会得到 2 月 28 日或 29 日，而不是 3 月 3 日。本工具按日历规则计算，不受时区和夏令时影响；负数表示往前减。",
+        "en": "Adding one month to January 31 gives February 28 or 29, not March 3. The tool uses calendar rules and is unaffected by time zones or daylight saving; negative values subtract."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "月末日期怎么处理？",
+            "en": "How are end-of-month dates handled?"
+          },
+          "a": {
+            "zh": "按目标月份的实际天数截断，例如 1 月 31 日加 1 个月是 2 月 28/29 日。",
+            "en": "They clamp to the target month, so Jan 31 plus one month is Feb 28/29."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以同时减年月日吗？",
+            "en": "Can I subtract several fields at once?"
+          },
+          "a": {
+            "zh": "可以，输入负数即可，例如 −1 年。",
+            "en": "Yes, use negative values such as −1 year."
+          }
+        },
+        {
+          "q": {
+            "zh": "结果包含时区吗？",
+            "en": "Does it include time zones?"
+          },
+          "a": {
+            "zh": "不包含，只做日历日期加减。",
+            "en": "No, it only adds calendar dates."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 8601 calendar arithmetic",
+        "proleptic Gregorian calendar"
+      ]
+    },
+    {
+      "id": "duration",
+      "slug": "time/duration",
+      "zh": "时间间隔",
+      "en": "Time Duration",
+      "aliases": [
+        "时间间隔",
+        "时长",
+        "几个小时",
+        "duration",
+        "time between"
+      ],
+      "desc": {
+        "zh": "计算两个日期时间之间的小时、分钟和天数。",
+        "en": "Calculate days, hours and minutes between two date-times."
+      },
+      "intro": {
+        "zh": "输入开始和结束日期时间，计算两者间隔的天数、小时、分钟和总分钟数。适合计算工作时间、航班时长、值班和项目耗时；结果按设备本地时区解释。",
+        "en": "Enter start and end date-times to calculate days, hours, minutes and total minutes between them. Useful for work hours, flight time, shifts and project duration; inputs use your device time zone."
+      },
+      "notes": {
+        "zh": "跨夏令时切换时，实际经过的小时数可能与日历显示不同；本工具按本地时间戳差计算，能反映真实经过时间。结束早于开始时结果为负。",
+        "en": "Across daylight-saving changes, elapsed hours may differ from the clock display; this tool uses local timestamps and reflects actual elapsed time. An end before the start gives a negative result."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "包含开始或结束时刻吗？",
+            "en": "Are endpoints included?"
+          },
+          "a": {
+            "zh": "不包含端点，只算两者之间的间隔。",
+            "en": "No, it measures the gap between them."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以跨天吗？",
+            "en": "Can it cross days?"
+          },
+          "a": {
+            "zh": "可以，自动换算成天、小时和分钟。",
+            "en": "Yes, it converts to days, hours and minutes."
+          }
+        },
+        {
+          "q": {
+            "zh": "和日期差有什么区别？",
+            "en": "How is it different from date difference?"
+          },
+          "a": {
+            "zh": "日期差只比日期，本工具精确到分钟并考虑时刻。",
+            "en": "Date difference compares dates only; this tool is minute-level."
+          }
+        }
+      ],
+      "sources": [
+        "ECMAScript Date",
+        "local time zone"
+      ]
+    }
+  ]
+}

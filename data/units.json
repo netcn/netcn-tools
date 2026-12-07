@@ -1,0 +1,4751 @@
+{
+  "categories": [
+    {
+      "id": "length",
+      "slug": "units/length",
+      "zh": "长度",
+      "en": "Length",
+      "type": "linear",
+      "base": "m",
+      "units": [
+        {
+          "id": "in",
+          "zh": "英寸",
+          "en": "inch",
+          "symbol": "in",
+          "factor": 0.0254,
+          "aliases": [
+            "inch",
+            "inches",
+            "英寸"
+          ]
+        },
+        {
+          "id": "cm",
+          "zh": "厘米",
+          "en": "centimeter",
+          "symbol": "cm",
+          "factor": 0.01,
+          "aliases": [
+            "cm",
+            "centimeter",
+            "厘米"
+          ]
+        },
+        {
+          "id": "mm",
+          "zh": "毫米",
+          "en": "millimeter",
+          "symbol": "mm",
+          "factor": 0.001,
+          "aliases": [
+            "mm",
+            "millimeter",
+            "毫米"
+          ]
+        },
+        {
+          "id": "m",
+          "zh": "米",
+          "en": "meter",
+          "symbol": "m",
+          "factor": 1,
+          "aliases": [
+            "meter",
+            "metre",
+            "米"
+          ]
+        },
+        {
+          "id": "km",
+          "zh": "千米",
+          "en": "kilometer",
+          "symbol": "km",
+          "factor": 1000,
+          "aliases": [
+            "km",
+            "kilometer",
+            "公里",
+            "千米"
+          ]
+        },
+        {
+          "id": "ft",
+          "zh": "英尺",
+          "en": "foot",
+          "symbol": "ft",
+          "factor": 0.3048,
+          "aliases": [
+            "foot",
+            "feet",
+            "英尺"
+          ]
+        },
+        {
+          "id": "yd",
+          "zh": "码",
+          "en": "yard",
+          "symbol": "yd",
+          "factor": 0.9144,
+          "aliases": [
+            "yard",
+            "码"
+          ]
+        },
+        {
+          "id": "mi",
+          "zh": "英里",
+          "en": "mile",
+          "symbol": "mi",
+          "factor": 1609.344,
+          "aliases": [
+            "mile",
+            "英里"
+          ]
+        },
+        {
+          "id": "nmi",
+          "zh": "海里",
+          "en": "nautical mile",
+          "symbol": "nmi",
+          "factor": 1852,
+          "aliases": [
+            "nautical mile",
+            "海里"
+          ]
+        },
+        {
+          "id": "chi_cn",
+          "zh": "市尺",
+          "en": "chi (CN)",
+          "symbol": "市尺",
+          "factor": 0.3333333333333333,
+          "aliases": [
+            "市尺",
+            "尺",
+            "chi"
+          ]
+        },
+        {
+          "id": "chi_hk",
+          "zh": "港尺",
+          "en": "chek (HK)",
+          "symbol": "港尺",
+          "factor": 0.371475,
+          "aliases": [
+            "港尺",
+            "chek"
+          ]
+        },
+        {
+          "id": "chi_tw",
+          "zh": "台尺",
+          "en": "chi (TW)",
+          "symbol": "台尺",
+          "factor": 0.303030303030303,
+          "aliases": [
+            "台尺",
+            "chi tw"
+          ]
+        },
+        {
+          "id": "shaku_jp",
+          "zh": "日本尺",
+          "en": "shaku (JP)",
+          "symbol": "尺",
+          "factor": 0.303030303030303,
+          "aliases": [
+            "日本尺",
+            "shaku"
+          ]
+        },
+        {
+          "id": "cun_cn",
+          "zh": "市寸",
+          "en": "cun (CN)",
+          "symbol": "市寸",
+          "factor": 0.0333333333333333,
+          "aliases": [
+            "市寸",
+            "寸",
+            "cun"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "inch-to-cm",
+          "slug": "units/length/inch-to-cm",
+          "from": "in",
+          "to": "cm",
+          "zh": "英寸到厘米",
+          "en": "Inches to Centimeters",
+          "aliases": [
+            "英寸",
+            "厘米",
+            "inch to cm",
+            "in to cm",
+            "1英寸等于多少厘米"
+          ],
+          "intro": {
+            "zh": "1 英寸精确等于 2.54 厘米。输入英寸或厘米，结果即时更新；也可以切换到英尺、米、市尺、港尺、台尺等长度单位。",
+            "en": "One inch is exactly 2.54 centimeters. Enter inches or centimeters for an instant result, or switch to feet, meters, chi and other length units."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英寸等于多少厘米？",
+                "en": "How many centimeters are in an inch?"
+              },
+              "a": {
+                "zh": "1 英寸 = 2.54 厘米，这是国际英寸的精确定义。",
+                "en": "1 inch = 2.54 centimeters, the exact definition of the international inch."
+              }
+            },
+            {
+              "q": {
+                "zh": "6 英寸是多少厘米？",
+                "en": "How many centimeters are in 6 inches?"
+              },
+              "a": {
+                "zh": "6 × 2.54 = 15.24 厘米。",
+                "en": "6 × 2.54 = 15.24 centimeters."
+              }
+            },
+            {
+              "q": {
+                "zh": "英寸和市寸一样吗？",
+                "en": "Is an inch the same as a Chinese cun?"
+              },
+              "a": {
+                "zh": "不一样。1 英寸 = 2.54 厘米；1 市寸 = 1/30 米 ≈ 3.333 厘米。",
+                "en": "No. 1 inch = 2.54 cm; 1 Chinese cun = 1/30 m ≈ 3.333 cm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feet-to-meters",
+          "slug": "units/length/feet-to-meters",
+          "from": "ft",
+          "to": "m",
+          "zh": "英尺到米",
+          "en": "Feet to Meters",
+          "aliases": [
+            "英尺",
+            "米",
+            "feet to meters",
+            "ft to m",
+            "1英尺等于多少米"
+          ],
+          "intro": {
+            "zh": "1 英尺 = 0.3048 米。英尺常用于身高、房间尺寸和英制长度；米是国际单位制的基本长度单位。",
+            "en": "One foot equals 0.3048 meters. Feet are common for height and room dimensions in the US/UK; meters are the SI base unit of length."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英尺等于多少米？",
+                "en": "How many meters are in a foot?"
+              },
+              "a": {
+                "zh": "1 英尺 = 0.3048 米。",
+                "en": "1 foot = 0.3048 meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "6 英尺是多少米？",
+                "en": "How many meters are in 6 feet?"
+              },
+              "a": {
+                "zh": "6 × 0.3048 = 1.8288 米。",
+                "en": "6 × 0.3048 = 1.8288 meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "英尺和市尺一样吗？",
+                "en": "Is a foot the same as a Chinese chi?"
+              },
+              "a": {
+                "zh": "不一样。1 英尺 = 0.3048 米；1 市尺 = 1/3 米 ≈ 0.3333 米。",
+                "en": "No. 1 foot = 0.3048 m; 1 Chinese chi = 1/3 m ≈ 0.3333 m."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mile-to-km",
+          "slug": "units/length/mile-to-km",
+          "from": "mi",
+          "to": "km",
+          "zh": "英里到公里",
+          "en": "Miles to Kilometers",
+          "aliases": [
+            "英里",
+            "公里",
+            "mile to km",
+            "1英里等于多少公里"
+          ],
+          "intro": {
+            "zh": "1 英里 = 1.609344 公里。英里用于美国、英国的道路距离和跑步距离；公里是国际单位制长度单位。注意“海里”（nautical mile）是另一个单位。",
+            "en": "One mile equals 1.609344 kilometers. Miles are used for road and running distances in the US and UK; kilometers are the SI unit. A nautical mile is a different unit."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英里等于多少公里？",
+                "en": "How many kilometers are in a mile?"
+              },
+              "a": {
+                "zh": "1 英里 = 1.609344 公里。",
+                "en": "1 mile = 1.609344 kilometers."
+              }
+            },
+            {
+              "q": {
+                "zh": "5 英里是多少公里？",
+                "en": "What is 5 miles in kilometers?"
+              },
+              "a": {
+                "zh": "5 × 1.609344 = 8.04672 公里。",
+                "en": "5 × 1.609344 = 8.04672 kilometers."
+              }
+            },
+            {
+              "q": {
+                "zh": "英里和海里一样吗？",
+                "en": "Are miles and nautical miles the same?"
+              },
+              "a": {
+                "zh": "不一样。1 英里 = 1.609344 公里；1 海里 = 1.852 公里。",
+                "en": "No. 1 mile = 1.609344 km; 1 nautical mile = 1.852 km."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chi-to-cm",
+          "slug": "units/length/chi-to-cm",
+          "from": "chi_cn",
+          "to": "cm",
+          "zh": "市尺到厘米",
+          "en": "Chi to Centimeters",
+          "aliases": [
+            "市尺",
+            "尺",
+            "厘米",
+            "chi to cm",
+            "1尺等于多少厘米"
+          ],
+          "intro": {
+            "zh": "1 市尺 = 1/3 米 ≈ 33.3333 厘米，3 市尺 = 1 米。市尺是中国传统长度单位；港尺、台尺和日本尺的长度不同，不能混用。",
+            "en": "One Chinese chi equals 1/3 meter, about 33.3333 centimeters; 3 chi make 1 meter. Chinese chi is a traditional unit; Hong Kong, Taiwan and Japanese chi differ and are not interchangeable."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 尺等于多少厘米？",
+                "en": "How many centimeters are in 1 chi?"
+              },
+              "a": {
+                "zh": "1 市尺 ≈ 33.3333 厘米。",
+                "en": "1 Chinese chi ≈ 33.3333 centimeters."
+              }
+            },
+            {
+              "q": {
+                "zh": "2 尺是多少厘米？",
+                "en": "What is 2 chi in centimeters?"
+              },
+              "a": {
+                "zh": "2 × 33.3333 ≈ 66.6667 厘米。",
+                "en": "2 × 33.3333 ≈ 66.6667 centimeters."
+              }
+            },
+            {
+              "q": {
+                "zh": "市尺和英尺一样吗？",
+                "en": "Is Chinese chi the same as a foot?"
+              },
+              "a": {
+                "zh": "不一样。1 市尺 ≈ 33.33 厘米；1 英尺 = 30.48 厘米。",
+                "en": "No. 1 chi ≈ 33.33 cm; 1 foot = 30.48 cm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "nautical-mile-to-km",
+          "slug": "units/length/nautical-mile-to-km",
+          "from": "nmi",
+          "to": "km",
+          "zh": "海里到公里",
+          "en": "Nautical Miles to Kilometers",
+          "aliases": [
+            "海里",
+            "公里",
+            "nautical mile to km",
+            "1海里等于多少公里"
+          ],
+          "intro": {
+            "zh": "1 海里 = 1.852 公里。海里用于航海和航空，历史上定义为纬度 1 分对应的距离；它比陆地上的英里长约 15%。",
+            "en": "One nautical mile equals 1.852 kilometers. It is used in marine and air navigation and was historically defined as one minute of latitude; it is about 15% longer than a statute mile."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 海里等于多少公里？",
+                "en": "How many kilometers are in a nautical mile?"
+              },
+              "a": {
+                "zh": "1 海里 = 1.852 公里。",
+                "en": "1 nautical mile = 1.852 kilometers."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 海里是多少公里？",
+                "en": "What is 10 nautical miles in kilometers?"
+              },
+              "a": {
+                "zh": "10 × 1.852 = 18.52 公里。",
+                "en": "10 × 1.852 = 18.52 kilometers."
+              }
+            },
+            {
+              "q": {
+                "zh": "海里和英里哪个长？",
+                "en": "Which is longer, a nautical mile or a mile?"
+              },
+              "a": {
+                "zh": "海里更长：1 海里 = 1.852 公里，1 英里 ≈ 1.609 公里。",
+                "en": "A nautical mile is longer: 1.852 km versus about 1.609 km."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feet-to-cm",
+          "slug": "units/length/feet-to-cm",
+          "from": "ft",
+          "to": "cm",
+          "zh": "英尺到厘米",
+          "en": "Feet to Centimeters",
+          "aliases": [
+            "英尺",
+            "厘米",
+            "feet to cm",
+            "1英尺等于多少厘米",
+            "身高换算"
+          ],
+          "intro": {
+            "zh": "1 英尺 = 30.48 厘米。身高常用“英尺+英寸”表示，例如 5 英尺 9 英寸；先换算成厘米再比较更直观。",
+            "en": "One foot equals 30.48 centimeters. Height is often written as feet and inches, such as 5 ft 9 in; converting to centimeters makes comparisons easier."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英尺等于多少厘米？",
+                "en": "How many centimeters are in a foot?"
+              },
+              "a": {
+                "zh": "1 英尺 = 30.48 厘米。",
+                "en": "1 foot = 30.48 centimeters."
+              }
+            },
+            {
+              "q": {
+                "zh": "6 英尺是多少厘米？",
+                "en": "What is 6 feet in centimeters?"
+              },
+              "a": {
+                "zh": "6 × 30.48 = 182.88 厘米。",
+                "en": "6 × 30.48 = 182.88 centimeters."
+              }
+            },
+            {
+              "q": {
+                "zh": "5 英尺 9 英寸是多少厘米？",
+                "en": "What is 5 ft 9 in in centimeters?"
+              },
+              "a": {
+                "zh": "5×30.48 + 9×2.54 = 175.26 厘米。",
+                "en": "5 × 30.48 + 9 × 2.54 = 175.26 cm."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "长度换算覆盖国际单位、英制单位和地区单位。国际英寸精确等于 2.54 厘米，英尺等于 0.3048 米；市尺、港尺、台尺和日本尺并不是同一个长度。",
+        "en": "Length conversion covers SI, imperial and regional units. The international inch is exactly 2.54 cm and the foot is 0.3048 m; Chinese, Hong Kong, Taiwan and Japanese chi are not the same length."
+      },
+      "notes": {
+        "zh": "市尺 = 1/3 米；港尺 = 0.371475 米；台尺 = 10/33 米 ≈ 0.30303 米；日本尺同为 10/33 米。电视、显示器通常用对角线英寸标注，实际宽高取决于屏幕比例。",
+        "en": "Chi (mainland) = 1/3 m; chek (Hong Kong) = 0.371475 m; chi (Taiwan) = 10/33 m ≈ 0.30303 m; shaku (Japan) is also 10/33 m. TVs and monitors are usually labeled by diagonal inches; actual width and height depend on the aspect ratio."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "为什么长度换算要区分地区单位？",
+            "en": "Why do length conversions need regional units?"
+          },
+          "a": {
+            "zh": "同名单位在不同地区可能有不同定义。例如市尺、港尺、台尺都叫「尺」，但长度不同。",
+            "en": "The same name can have different definitions by region. Mainland chi, Hong Kong chek and Taiwan chi share a name but not a length."
+          }
+        },
+        {
+          "q": {
+            "zh": "英寸和厘米哪个更精确？",
+            "en": "Are inches or centimeters more precise?"
+          },
+          "a": {
+            "zh": "两者都是精确定义；区别在单位体系和使用场景。换算时使用精确因子 2.54，不会损失精度。",
+            "en": "Both are exact definitions; the difference is the unit system and context. Conversion uses the exact factor 2.54 without precision loss."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-3"
+      ]
+    },
+    {
+      "id": "area",
+      "slug": "units/area",
+      "zh": "面积",
+      "en": "Area",
+      "type": "linear",
+      "base": "m2",
+      "units": [
+        {
+          "id": "m2",
+          "zh": "平方米",
+          "en": "square meter",
+          "symbol": "m²",
+          "factor": 1,
+          "aliases": [
+            "平方米",
+            "平米",
+            "square meter"
+          ]
+        },
+        {
+          "id": "cm2",
+          "zh": "平方厘米",
+          "en": "square centimeter",
+          "symbol": "cm²",
+          "factor": 0.0001,
+          "aliases": [
+            "平方厘米",
+            "square centimeter"
+          ]
+        },
+        {
+          "id": "km2",
+          "zh": "平方千米",
+          "en": "square kilometer",
+          "symbol": "km²",
+          "factor": 1000000,
+          "aliases": [
+            "平方千米",
+            "平方公里",
+            "square kilometer"
+          ]
+        },
+        {
+          "id": "ha",
+          "zh": "公顷",
+          "en": "hectare",
+          "symbol": "ha",
+          "factor": 10000,
+          "aliases": [
+            "公顷",
+            "hectare"
+          ]
+        },
+        {
+          "id": "acre",
+          "zh": "英亩",
+          "en": "acre",
+          "symbol": "ac",
+          "factor": 4046.8564224,
+          "aliases": [
+            "英亩",
+            "acre"
+          ]
+        },
+        {
+          "id": "ft2",
+          "zh": "平方英尺",
+          "en": "square foot",
+          "symbol": "ft²",
+          "factor": 0.09290304,
+          "aliases": [
+            "平方英尺",
+            "square foot",
+            "sq ft"
+          ]
+        },
+        {
+          "id": "yd2",
+          "zh": "平方码",
+          "en": "square yard",
+          "symbol": "yd²",
+          "factor": 0.83612736,
+          "aliases": [
+            "平方码",
+            "square yard"
+          ]
+        },
+        {
+          "id": "mi2",
+          "zh": "平方英里",
+          "en": "square mile",
+          "symbol": "mi²",
+          "factor": 2589988.110336,
+          "aliases": [
+            "平方英里",
+            "square mile"
+          ]
+        },
+        {
+          "id": "mu_cn",
+          "zh": "亩",
+          "en": "mu (CN)",
+          "symbol": "亩",
+          "factor": 666.666666666667,
+          "aliases": [
+            "亩",
+            "市亩",
+            "mu"
+          ]
+        },
+        {
+          "id": "ping_tw",
+          "zh": "坪",
+          "en": "ping (TW)",
+          "symbol": "坪",
+          "factor": 3.30578512396694,
+          "aliases": [
+            "坪",
+            "台湾坪",
+            "ping"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "acre-to-square-meters",
+          "slug": "units/area/acre-to-square-meters",
+          "from": "acre",
+          "to": "m2",
+          "zh": "英亩到平方米",
+          "en": "Acres to Square Meters",
+          "aliases": [
+            "英亩",
+            "平方米",
+            "acre to m2",
+            "1英亩等于多少平方米"
+          ],
+          "intro": {
+            "zh": "1 英亩 = 4046.8564224 平方米，约合 6.07 亩。英亩常用于美国、英国的土地面积；平方米是国际通用的面积单位。",
+            "en": "One acre equals 4,046.8564224 square meters, about 6.07 Chinese mu. Acres are common for land in the US and UK; square meters are used internationally."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英亩等于多少平方米？",
+                "en": "How many square meters are in an acre?"
+              },
+              "a": {
+                "zh": "1 英亩 = 4046.8564224 平方米。",
+                "en": "1 acre = 4,046.8564224 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "1 英亩等于多少亩？",
+                "en": "How many Chinese mu are in an acre?"
+              },
+              "a": {
+                "zh": "1 英亩 ≈ 6.07 亩（1 亩 = 666.6667 平方米）。",
+                "en": "1 acre ≈ 6.07 mu (1 mu = 666.6667 square meters)."
+              }
+            },
+            {
+              "q": {
+                "zh": "英亩和公顷一样吗？",
+                "en": "Is an acre the same as a hectare?"
+              },
+              "a": {
+                "zh": "不一样。1 公顷 = 10000 平方米 ≈ 2.471 英亩。",
+                "en": "No. 1 hectare = 10,000 square meters ≈ 2.471 acres."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ping-to-square-meters",
+          "slug": "units/area/ping-to-square-meters",
+          "from": "ping_tw",
+          "to": "m2",
+          "zh": "坪到平方米",
+          "en": "Ping to Square Meters",
+          "aliases": [
+            "坪",
+            "平方米",
+            "ping to m2",
+            "1坪等于多少平方米"
+          ],
+          "intro": {
+            "zh": "1 坪 = 3.30578512397 平方米，常用于台湾、日本的房产面积。中国大陆更常用平方米和亩。",
+            "en": "One ping equals 3.30578512397 square meters, commonly used for property in Taiwan and Japan. Mainland China more often uses square meters and mu."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 坪等于多少平方米？",
+                "en": "How many square meters are in a ping?"
+              },
+              "a": {
+                "zh": "1 坪 = 3.30578512397 平方米。",
+                "en": "1 ping = 3.30578512397 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "30 坪是多少平方米？",
+                "en": "How many square meters are in 30 ping?"
+              },
+              "a": {
+                "zh": "30 × 3.305785 = 99.1736 平方米。",
+                "en": "30 × 3.305785 = 99.1736 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "坪和平方米哪个大？",
+                "en": "Which is larger, a ping or a square meter?"
+              },
+              "a": {
+                "zh": "1 坪约等于 3.31 平方米，所以 1 坪比 1 平方米大。",
+                "en": "One ping is about 3.31 square meters, so one ping is larger than one square meter."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mu-to-m2",
+          "slug": "units/area/mu-to-square-meters",
+          "from": "mu_cn",
+          "to": "m2",
+          "zh": "亩到平方米",
+          "en": "Mu to Square Meters",
+          "aliases": [
+            "亩",
+            "平方米",
+            "mu to m2",
+            "1亩等于多少平方米"
+          ],
+          "intro": {
+            "zh": "1 亩 = 666.6667 平方米 = 1/15 公顷。亩是中国土地面积常用单位，在农业和地产语境中仍广泛使用；它是习惯单位，不是国际单位制单位。",
+            "en": "One mu equals 666.6667 square meters, or 1/15 hectare. Mu is commonly used for land area in China, especially in agriculture and real estate; it is a customary unit, not an SI unit."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 亩等于多少平方米？",
+                "en": "How many square meters are in 1 mu?"
+              },
+              "a": {
+                "zh": "1 亩 ≈ 666.67 平方米。",
+                "en": "1 mu ≈ 666.67 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 亩是多少平方米？",
+                "en": "What is 100 mu in square meters?"
+              },
+              "a": {
+                "zh": "100 × 666.67 ≈ 66,667 平方米，约 6.67 公顷。",
+                "en": "100 × 666.67 ≈ 66,667 m², about 6.67 hectares."
+              }
+            },
+            {
+              "q": {
+                "zh": "亩和坪一样吗？",
+                "en": "Are mu and ping the same?"
+              },
+              "a": {
+                "zh": "不一样。1 亩 ≈ 666.67 m²；1 坪 ≈ 3.3058 m²。",
+                "en": "No. 1 mu ≈ 666.67 m²; 1 ping ≈ 3.3058 m²."
+              }
+            }
+          ]
+        },
+        {
+          "id": "hectare-to-acres",
+          "slug": "units/area/hectare-to-acres",
+          "from": "ha",
+          "to": "acre",
+          "zh": "公顷到英亩",
+          "en": "Hectares to Acres",
+          "aliases": [
+            "公顷",
+            "英亩",
+            "hectare to acre",
+            "1公顷等于多少英亩"
+          ],
+          "intro": {
+            "zh": "1 公顷 = 2.4710538 英亩。公顷是国际通用的土地面积单位（10,000 m²），英亩主要用于美国和英国的土地交易。",
+            "en": "One hectare equals 2.4710538 acres. The hectare is an internationally used land-area unit (10,000 m²); acres are mainly used for land in the US and UK."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 公顷等于多少英亩？",
+                "en": "How many acres are in a hectare?"
+              },
+              "a": {
+                "zh": "1 公顷 ≈ 2.4711 英亩。",
+                "en": "1 hectare ≈ 2.4711 acres."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 公顷是多少英亩？",
+                "en": "What is 10 hectares in acres?"
+              },
+              "a": {
+                "zh": "10 × 2.4711 ≈ 24.71 英亩。",
+                "en": "10 × 2.4711 ≈ 24.71 acres."
+              }
+            },
+            {
+              "q": {
+                "zh": "公顷和亩怎么换算？",
+                "en": "How do hectares and mu convert?"
+              },
+              "a": {
+                "zh": "1 公顷 = 15 亩。",
+                "en": "1 hectare = 15 mu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "square-feet-to-square-meters",
+          "slug": "units/area/square-feet-to-square-meters",
+          "from": "ft2",
+          "to": "m2",
+          "zh": "平方英尺到平方米",
+          "en": "Square Feet to Square Meters",
+          "aliases": [
+            "平方英尺",
+            "平方米",
+            "sqft to m2",
+            "1平方英尺等于多少平方米"
+          ],
+          "intro": {
+            "zh": "1 平方英尺 = 0.09290304 平方米。美国、英国和香港的房产面积常用平方英尺；内地用平方米，换算时注意是“平方英尺”而不是“英尺”。",
+            "en": "One square foot equals 0.09290304 square meters. Real estate in the US, UK and Hong Kong often uses square feet; mainland China uses square meters. Make sure it is square feet, not feet."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 平方英尺等于多少平方米？",
+                "en": "How many square meters are in a square foot?"
+              },
+              "a": {
+                "zh": "1 平方英尺 ≈ 0.0929 平方米。",
+                "en": "1 square foot ≈ 0.0929 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "1000 平方英尺是多少平方米？",
+                "en": "What is 1,000 square feet in square meters?"
+              },
+              "a": {
+                "zh": "1000 × 0.0929 ≈ 92.9 平方米。",
+                "en": "1,000 × 0.0929 ≈ 92.9 square meters."
+              }
+            },
+            {
+              "q": {
+                "zh": "平方英尺和英尺有什么区别？",
+                "en": "How is a square foot different from a foot?"
+              },
+              "a": {
+                "zh": "英尺是长度，平方英尺是面积；面积不能只按长度比例换算。",
+                "en": "A foot is length; a square foot is area. Area does not scale linearly with length."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "面积换算覆盖平方米、公顷、英亩、平方英尺，以及中国亩和台湾坪。亩和坪都是地区单位，不能和国际单位混用。",
+        "en": "Area conversion covers square meters, hectares, acres and square feet, plus Chinese mu and Taiwanese ping. Mu and ping are regional units and should not be confused with SI units."
+      },
+      "notes": {
+        "zh": "1 亩 = 666.6667 平方米；1 坪 = 3.305785 平方米；1 英亩 = 4046.8564 平方米；1 公顷 = 10000 平方米。房产面积还可能涉及建筑面积、套内面积等口径，换算只处理单位，不判断口径。",
+        "en": "1 mu = 666.6667 m²; 1 ping = 3.305785 m²; 1 acre = 4,046.8564 m²; 1 hectare = 10,000 m². Property listings may use gross vs net floor area; this tool converts units, not area definitions."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "亩和平方米怎么换算？",
+            "en": "How do mu and square meters convert?"
+          },
+          "a": {
+            "zh": "1 亩 = 666.6667 平方米；15 亩 = 10000 平方米 = 1 公顷。",
+            "en": "1 mu = 666.6667 m²; 15 mu = 10,000 m² = 1 hectare."
+          }
+        },
+        {
+          "q": {
+            "zh": "坪和平方米怎么换算？",
+            "en": "How do ping and square meters convert?"
+          },
+          "a": {
+            "zh": "1 坪 = 3.305785 平方米；30 坪约 99.17 平方米。",
+            "en": "1 ping = 3.305785 m²; 30 ping is about 99.17 m²."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-3"
+      ]
+    },
+    {
+      "id": "volume",
+      "slug": "units/volume",
+      "zh": "体积",
+      "en": "Volume",
+      "type": "linear",
+      "base": "L",
+      "units": [
+        {
+          "id": "l",
+          "zh": "升",
+          "en": "liter",
+          "symbol": "L",
+          "factor": 1,
+          "aliases": [
+            "升",
+            "liter",
+            "litre"
+          ]
+        },
+        {
+          "id": "ml",
+          "zh": "毫升",
+          "en": "milliliter",
+          "symbol": "mL",
+          "factor": 0.001,
+          "aliases": [
+            "毫升",
+            "milliliter",
+            "ml"
+          ]
+        },
+        {
+          "id": "m3",
+          "zh": "立方米",
+          "en": "cubic meter",
+          "symbol": "m³",
+          "factor": 1000,
+          "aliases": [
+            "立方米",
+            "cubic meter"
+          ]
+        },
+        {
+          "id": "gal_us",
+          "zh": "美制加仑",
+          "en": "US gallon",
+          "symbol": "US gal",
+          "factor": 3.785411784,
+          "aliases": [
+            "美制加仑",
+            "美加仑",
+            "US gallon"
+          ]
+        },
+        {
+          "id": "gal_uk",
+          "zh": "英制加仑",
+          "en": "UK gallon",
+          "symbol": "UK gal",
+          "factor": 4.54609,
+          "aliases": [
+            "英制加仑",
+            "英加仑",
+            "UK gallon"
+          ]
+        },
+        {
+          "id": "qt_us",
+          "zh": "美制夸脱",
+          "en": "US quart",
+          "symbol": "US qt",
+          "factor": 0.946352946,
+          "aliases": [
+            "美制夸脱",
+            "US quart"
+          ]
+        },
+        {
+          "id": "pt_us",
+          "zh": "美制品脱",
+          "en": "US pint",
+          "symbol": "US pt",
+          "factor": 0.473176473,
+          "aliases": [
+            "美制品脱",
+            "US pint"
+          ]
+        },
+        {
+          "id": "floz_us",
+          "zh": "美制液盎司",
+          "en": "US fluid ounce",
+          "symbol": "US fl oz",
+          "factor": 0.0295735295625,
+          "aliases": [
+            "美制液盎司",
+            "US fl oz"
+          ]
+        },
+        {
+          "id": "floz_uk",
+          "zh": "英制液盎司",
+          "en": "UK fluid ounce",
+          "symbol": "UK fl oz",
+          "factor": 0.0284130625,
+          "aliases": [
+            "英制液盎司",
+            "UK fl oz"
+          ]
+        },
+        {
+          "id": "cup_us",
+          "zh": "美制杯",
+          "en": "US cup",
+          "symbol": "US cup",
+          "factor": 0.2365882365,
+          "aliases": [
+            "美制杯",
+            "US cup"
+          ]
+        },
+        {
+          "id": "cup_metric",
+          "zh": "公制杯",
+          "en": "metric cup",
+          "symbol": "metric cup",
+          "factor": 0.25,
+          "aliases": [
+            "公制杯",
+            "metric cup"
+          ]
+        },
+        {
+          "id": "tbsp_us",
+          "zh": "美制汤匙",
+          "en": "US tablespoon",
+          "symbol": "US tbsp",
+          "factor": 0.01478676478125,
+          "aliases": [
+            "汤匙",
+            "大匙",
+            "tablespoon",
+            "tbsp"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "us-gallon-to-liters",
+          "slug": "units/volume/us-gallon-to-liters",
+          "from": "gal_us",
+          "to": "l",
+          "zh": "美制加仑到升",
+          "en": "US Gallons to Liters",
+          "aliases": [
+            "美制加仑",
+            "加仑",
+            "升",
+            "US gallon to liters",
+            "1加仑等于多少升"
+          ],
+          "intro": {
+            "zh": "1 美制加仑 = 3.785411784 升。美国用美制加仑，英国用英制加仑，两者相差约 20%。",
+            "en": "One US gallon equals 3.785411784 liters. The US uses US gallons; the UK uses imperial gallons, which are about 20% larger."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 美制加仑等于多少升？",
+                "en": "How many liters are in a US gallon?"
+              },
+              "a": {
+                "zh": "1 美制加仑 = 3.785411784 升。",
+                "en": "1 US gallon = 3.785411784 liters."
+              }
+            },
+            {
+              "q": {
+                "zh": "美制加仑和英制加仑一样吗？",
+                "en": "Are US and UK gallons the same?"
+              },
+              "a": {
+                "zh": "不一样。1 英制加仑 = 4.54609 升，比美制加仑大约 20%。",
+                "en": "No. 1 UK gallon = 4.54609 liters, about 20% larger than a US gallon."
+              }
+            },
+            {
+              "q": {
+                "zh": "1 加仑水有多重？",
+                "en": "How much does a gallon of water weigh?"
+              },
+              "a": {
+                "zh": "按水密度约 1 kg/L，1 美制加仑约 3.79 公斤；实际重量随温度略有变化。",
+                "en": "At about 1 kg/L, a US gallon of water weighs about 3.79 kg; actual weight varies slightly with temperature."
+              }
+            }
+          ]
+        },
+        {
+          "id": "uk-gallon-to-liters",
+          "slug": "units/volume/uk-gallon-to-liters",
+          "from": "gal_uk",
+          "to": "l",
+          "zh": "英制加仑到升",
+          "en": "UK Gallons to Liters",
+          "aliases": [
+            "英制加仑",
+            "英加仑",
+            "升",
+            "UK gallon to liters",
+            "1英制加仑等于多少升"
+          ],
+          "intro": {
+            "zh": "1 英制加仑 = 4.54609 升，比美制加仑大约 20%。英国燃油经济性和部分饮料仍可能使用英制加仑。",
+            "en": "One UK gallon equals 4.54609 liters, about 20% larger than a US gallon. UK fuel economy and some drinks may still use imperial gallons."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英制加仑等于多少升？",
+                "en": "How many liters are in a UK gallon?"
+              },
+              "a": {
+                "zh": "1 英制加仑 = 4.54609 升。",
+                "en": "1 UK gallon = 4.54609 liters."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么英国和美国加仑不同？",
+                "en": "Why are UK and US gallons different?"
+              },
+              "a": {
+                "zh": "历史标准和定义不同。美国沿用美制液量单位，英国使用英制单位。",
+                "en": "They come from different historical standards. The US uses US customary liquid units; the UK uses imperial units."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cup-to-ml",
+          "slug": "units/volume/cup-to-ml",
+          "from": "cup_us",
+          "to": "ml",
+          "zh": "美制杯到毫升",
+          "en": "US Cups to Milliliters",
+          "aliases": [
+            "杯",
+            "毫升",
+            "cup to ml",
+            "1杯等于多少毫升",
+            "美制杯"
+          ],
+          "intro": {
+            "zh": "1 美制杯（US cup）= 236.5882365 毫升；美国营养标签的“法定杯”按 240 毫升计。烘焙食谱中的 cup 通常指美制杯，公制杯则是 250 毫升。",
+            "en": "One US cup equals 236.5882365 milliliters; US nutrition labeling uses a legal cup of 240 mL. Recipe cups usually mean US cups, while a metric cup is 250 mL."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 杯等于多少毫升？",
+                "en": "How many milliliters are in a cup?"
+              },
+              "a": {
+                "zh": "美制杯约 236.59 毫升；公制杯是 250 毫升。",
+                "en": "A US cup is about 236.59 mL; a metric cup is 250 mL."
+              }
+            },
+            {
+              "q": {
+                "zh": "半杯是多少毫升？",
+                "en": "What is half a cup in milliliters?"
+              },
+              "a": {
+                "zh": "美制半杯约 118.29 毫升。",
+                "en": "Half a US cup is about 118.29 mL."
+              }
+            },
+            {
+              "q": {
+                "zh": "食谱里的杯是哪种？",
+                "en": "Which cup does a recipe mean?"
+              },
+              "a": {
+                "zh": "美国食谱通常是美制杯；澳洲、加拿大和部分欧洲食谱可能用公制杯。",
+                "en": "US recipes usually mean US cups; Australian, Canadian and some European recipes may use metric cups."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tbsp-to-ml",
+          "slug": "units/volume/tbsp-to-ml",
+          "from": "tbsp_us",
+          "to": "ml",
+          "zh": "汤匙到毫升",
+          "en": "Tablespoons to Milliliters",
+          "aliases": [
+            "汤匙",
+            "大勺",
+            "毫升",
+            "tbsp to ml",
+            "1汤匙等于多少毫升"
+          ],
+          "intro": {
+            "zh": "1 美制汤匙（tablespoon）= 14.7867648 毫升，3 汤匙 = 1 美制杯的 1/16。量勺和餐具汤匙容量不同，做精确配方时建议用量勺。",
+            "en": "One US tablespoon equals 14.7867648 milliliters, and 3 teaspoons make 1 tablespoon. Measuring spoons and dining spoons differ, so use measuring spoons for precise recipes."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 汤匙等于多少毫升？",
+                "en": "How many milliliters are in a tablespoon?"
+              },
+              "a": {
+                "zh": "美制汤匙约 14.79 毫升。",
+                "en": "A US tablespoon is about 14.79 mL."
+              }
+            },
+            {
+              "q": {
+                "zh": "2 汤匙是多少毫升？",
+                "en": "What is 2 tablespoons in milliliters?"
+              },
+              "a": {
+                "zh": "2 × 14.7868 ≈ 29.57 毫升。",
+                "en": "2 × 14.7868 ≈ 29.57 mL."
+              }
+            },
+            {
+              "q": {
+                "zh": "汤匙和茶匙怎么换算？",
+                "en": "How do tablespoons and teaspoons convert?"
+              },
+              "a": {
+                "zh": "1 汤匙 = 3 茶匙。",
+                "en": "1 tablespoon = 3 teaspoons."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "体积换算覆盖升、毫升、立方米、美制/英制加仑、品脱、液盎司和杯。美制与英制单位名称相同但容量不同，烹饪杯也有美制杯和公制杯的差异。",
+        "en": "Volume conversion covers liters, milliliters, cubic meters, US/UK gallons, pints, fluid ounces and cups. US and UK units share names but differ in capacity; cooking cups also vary between US and metric."
+      },
+      "notes": {
+        "zh": "1 美制加仑 = 3.785411784 升；1 英制加仑 = 4.54609 升；1 美制杯 = 236.588 mL；1 公制杯 = 250 mL。食谱中的「杯」需要先确认地区标准。",
+        "en": "1 US gallon = 3.785411784 L; 1 UK gallon = 4.54609 L; 1 US cup = 236.588 mL; 1 metric cup = 250 mL. Always check which cup a recipe uses."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "美制杯和公制杯差多少？",
+            "en": "How much do US and metric cups differ?"
+          },
+          "a": {
+            "zh": "美制杯约 236.6 mL，公制杯 250 mL，相差约 5.7%。",
+            "en": "A US cup is about 236.6 mL; a metric cup is 250 mL, a difference of about 5.7%."
+          }
+        },
+        {
+          "q": {
+            "zh": "1 升等于多少毫升？",
+            "en": "How many milliliters are in a liter?"
+          },
+          "a": {
+            "zh": "1 升 = 1000 毫升。",
+            "en": "1 liter = 1,000 milliliters."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "UK Weights and Measures Act 1985",
+        "ISO 80000-3"
+      ]
+    },
+    {
+      "id": "weight",
+      "slug": "units/weight",
+      "zh": "重量",
+      "en": "Weight",
+      "type": "linear",
+      "base": "kg",
+      "units": [
+        {
+          "id": "kg",
+          "zh": "千克",
+          "en": "kilogram",
+          "symbol": "kg",
+          "factor": 1,
+          "aliases": [
+            "千克",
+            "公斤",
+            "kilogram",
+            "kg"
+          ]
+        },
+        {
+          "id": "g",
+          "zh": "克",
+          "en": "gram",
+          "symbol": "g",
+          "factor": 0.001,
+          "aliases": [
+            "克",
+            "gram",
+            "g"
+          ]
+        },
+        {
+          "id": "mg",
+          "zh": "毫克",
+          "en": "milligram",
+          "symbol": "mg",
+          "factor": 0.000001,
+          "aliases": [
+            "毫克",
+            "milligram",
+            "mg"
+          ]
+        },
+        {
+          "id": "t",
+          "zh": "吨",
+          "en": "tonne",
+          "symbol": "t",
+          "factor": 1000,
+          "aliases": [
+            "吨",
+            "公吨",
+            "tonne",
+            "metric ton"
+          ]
+        },
+        {
+          "id": "lb",
+          "zh": "磅",
+          "en": "pound",
+          "symbol": "lb",
+          "factor": 0.45359237,
+          "aliases": [
+            "磅",
+            "pound",
+            "lb"
+          ]
+        },
+        {
+          "id": "oz",
+          "zh": "盎司",
+          "en": "ounce",
+          "symbol": "oz",
+          "factor": 0.028349523125,
+          "aliases": [
+            "盎司",
+            "ounce",
+            "oz"
+          ]
+        },
+        {
+          "id": "st",
+          "zh": "英石",
+          "en": "stone",
+          "symbol": "st",
+          "factor": 6.35029318,
+          "aliases": [
+            "英石",
+            "stone",
+            "st"
+          ]
+        },
+        {
+          "id": "jin_cn",
+          "zh": "市斤",
+          "en": "jin (CN)",
+          "symbol": "市斤",
+          "factor": 0.5,
+          "aliases": [
+            "市斤",
+            "斤",
+            "jin"
+          ]
+        },
+        {
+          "id": "jin_tw",
+          "zh": "台斤",
+          "en": "jin (TW)",
+          "symbol": "台斤",
+          "factor": 0.6,
+          "aliases": [
+            "台斤",
+            "台湾斤",
+            "jin tw"
+          ]
+        },
+        {
+          "id": "jin_hk",
+          "zh": "港斤",
+          "en": "catty (HK)",
+          "symbol": "港斤",
+          "factor": 0.60478982,
+          "aliases": [
+            "港斤",
+            "香港斤",
+            "catty"
+          ]
+        },
+        {
+          "id": "liang_cn",
+          "zh": "市两",
+          "en": "liang (CN)",
+          "symbol": "市两",
+          "factor": 0.05,
+          "aliases": [
+            "市两",
+            "两",
+            "liang"
+          ]
+        },
+        {
+          "id": "ton_us",
+          "zh": "美吨",
+          "en": "US ton",
+          "symbol": "US ton",
+          "factor": 907.18474,
+          "aliases": [
+            "美吨",
+            "短吨",
+            "US ton",
+            "short ton"
+          ]
+        },
+        {
+          "id": "ton_uk",
+          "zh": "英吨",
+          "en": "UK ton",
+          "symbol": "UK ton",
+          "factor": 1016.0469088,
+          "aliases": [
+            "英吨",
+            "长吨",
+            "UK ton",
+            "long ton"
+          ]
+        },
+        {
+          "id": "ct",
+          "zh": "克拉",
+          "en": "carat",
+          "symbol": "ct",
+          "factor": 0.0002,
+          "aliases": [
+            "克拉",
+            "carat",
+            "ct"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "pounds-to-kilograms",
+          "slug": "units/weight/pounds-to-kilograms",
+          "from": "lb",
+          "to": "kg",
+          "zh": "磅到公斤",
+          "en": "Pounds to Kilograms",
+          "aliases": [
+            "磅",
+            "公斤",
+            "千克",
+            "pounds to kg",
+            "1磅等于多少公斤"
+          ],
+          "intro": {
+            "zh": "1 磅 = 0.45359237 公斤。磅常用于美国、英国的身体重量和食品包装；公斤是国际单位制的质量单位。",
+            "en": "One pound equals 0.45359237 kilograms. Pounds are common for body weight and food packaging in the US/UK; kilograms are the SI unit of mass."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 磅等于多少公斤？",
+                "en": "How many kilograms are in a pound?"
+              },
+              "a": {
+                "zh": "1 磅 = 0.45359237 公斤。",
+                "en": "1 pound = 0.45359237 kilograms."
+              }
+            },
+            {
+              "q": {
+                "zh": "150 磅是多少公斤？",
+                "en": "How many kilograms are in 150 pounds?"
+              },
+              "a": {
+                "zh": "150 × 0.45359237 = 68.0389 公斤。",
+                "en": "150 × 0.45359237 = 68.0389 kilograms."
+              }
+            },
+            {
+              "q": {
+                "zh": "磅和市斤一样吗？",
+                "en": "Is a pound the same as a Chinese jin?"
+              },
+              "a": {
+                "zh": "不一样。1 磅 ≈ 0.4536 公斤；1 市斤 = 0.5 公斤。",
+                "en": "No. 1 pound ≈ 0.4536 kg; 1 Chinese jin = 0.5 kg."
+              }
+            }
+          ]
+        },
+        {
+          "id": "jin-to-kilograms",
+          "slug": "units/weight/jin-to-kilograms",
+          "from": "jin_cn",
+          "to": "kg",
+          "zh": "市斤到公斤",
+          "en": "Jin to Kilograms",
+          "aliases": [
+            "市斤",
+            "斤",
+            "公斤",
+            "jin to kg",
+            "1斤等于多少公斤"
+          ],
+          "intro": {
+            "zh": "1 市斤 = 0.5 公斤。中国大陆的「斤」通常指市斤；台湾的台斤 = 0.6 公斤，香港的港斤 ≈ 0.6048 公斤，买干货和药材时要特别注意。",
+            "en": "One mainland Chinese jin equals 0.5 kg. Taiwan's jin is 0.6 kg and Hong Kong's catty is about 0.6048 kg, which matters when buying dry goods or herbs."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 斤等于多少公斤？",
+                "en": "How many kilograms are in a Chinese jin?"
+              },
+              "a": {
+                "zh": "中国大陆 1 市斤 = 0.5 公斤；台湾 1 台斤 = 0.6 公斤；香港 1 港斤 ≈ 0.6048 公斤。",
+                "en": "Mainland China: 1 jin = 0.5 kg; Taiwan: 1 jin = 0.6 kg; Hong Kong: 1 catty ≈ 0.6048 kg."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 斤是多少公斤？",
+                "en": "How many kilograms are in 10 jin?"
+              },
+              "a": {
+                "zh": "10 × 0.5 = 5 公斤（市斤）。",
+                "en": "10 × 0.5 = 5 kilograms (mainland jin)."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么台湾斤和大陆斤不一样？",
+                "en": "Why do Taiwan and mainland jin differ?"
+              },
+              "a": {
+                "zh": "历史度量衡标准不同。台斤沿用日治时期的斤，港斤沿用英制相关的司马斤。",
+                "en": "They come from different historical standards: Taiwan's jin follows the Japanese-era standard, while Hong Kong's catty follows the traditional avoirdupois-related standard."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ounces-to-grams",
+          "slug": "units/weight/ounces-to-grams",
+          "from": "oz",
+          "to": "g",
+          "zh": "盎司到克",
+          "en": "Ounces to Grams",
+          "aliases": [
+            "盎司",
+            "克",
+            "oz to g",
+            "1盎司等于多少克"
+          ],
+          "intro": {
+            "zh": "1 常衡盎司 = 28.349523125 克。盎司用于美国/英国的食品和包裹重量；注意液体盎司（fl oz）是体积单位，不能与重量盎司混淆。",
+            "en": "One avoirdupois ounce equals 28.349523125 grams. Ounces are used for food and parcel weights in the US and UK; fluid ounces (fl oz) measure volume, not weight."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 盎司等于多少克？",
+                "en": "How many grams are in an ounce?"
+              },
+              "a": {
+                "zh": "1 盎司 ≈ 28.3495 克。",
+                "en": "1 ounce ≈ 28.3495 grams."
+              }
+            },
+            {
+              "q": {
+                "zh": "8 盎司是多少克？",
+                "en": "What is 8 ounces in grams?"
+              },
+              "a": {
+                "zh": "8 × 28.3495 ≈ 226.80 克。",
+                "en": "8 × 28.3495 ≈ 226.80 grams."
+              }
+            },
+            {
+              "q": {
+                "zh": "盎司和液体盎司一样吗？",
+                "en": "Are ounces and fluid ounces the same?"
+              },
+              "a": {
+                "zh": "不一样。盎司是重量，液体盎司是体积；1 美制液体盎司 ≈ 29.57 毫升。",
+                "en": "No. Ounces measure weight; fluid ounces measure volume. 1 US fl oz ≈ 29.57 mL."
+              }
+            }
+          ]
+        },
+        {
+          "id": "stone-to-kg",
+          "slug": "units/weight/stone-to-kg",
+          "from": "st",
+          "to": "kg",
+          "zh": "英石到公斤",
+          "en": "Stones to Kilograms",
+          "aliases": [
+            "英石",
+            "公斤",
+            "stone to kg",
+            "1英石等于多少公斤"
+          ],
+          "intro": {
+            "zh": "1 英石（stone）= 6.35029318 公斤 = 14 磅。英石主要用于英国和爱尔兰的体重表达，例如“11 stone 4 pounds”。",
+            "en": "One stone equals 6.35029318 kilograms, or 14 pounds. Stones are mainly used for body weight in the UK and Ireland, often written as “11 stone 4 pounds”."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 英石等于多少公斤？",
+                "en": "How many kilograms are in a stone?"
+              },
+              "a": {
+                "zh": "1 英石 ≈ 6.3503 公斤。",
+                "en": "1 stone ≈ 6.3503 kilograms."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 英石是多少公斤？",
+                "en": "What is 10 stone in kilograms?"
+              },
+              "a": {
+                "zh": "10 × 6.3503 ≈ 63.50 公斤。",
+                "en": "10 × 6.3503 ≈ 63.50 kilograms."
+              }
+            },
+            {
+              "q": {
+                "zh": "英石和磅怎么换算？",
+                "en": "How do stones and pounds convert?"
+              },
+              "a": {
+                "zh": "1 英石 = 14 磅。",
+                "en": "1 stone = 14 pounds."
+              }
+            }
+          ]
+        },
+        {
+          "id": "carat-to-grams",
+          "slug": "units/weight/carat-to-grams",
+          "from": "ct",
+          "to": "g",
+          "zh": "克拉到克",
+          "en": "Carats to Grams",
+          "aliases": [
+            "克拉",
+            "克",
+            "carat to gram",
+            "1克拉等于多少克"
+          ],
+          "intro": {
+            "zh": "1 克拉 = 0.2 克 = 200 毫克。克拉是宝石和珍珠的重量单位；黄金的“K”是纯度（karat），两者拼写相近但含义不同。",
+            "en": "One carat equals 0.2 grams or 200 milligrams. Carat is a weight unit for gemstones and pearls; gold “karat” refers to purity, a different concept with a similar spelling."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 克拉等于多少克？",
+                "en": "How many grams are in a carat?"
+              },
+              "a": {
+                "zh": "1 克拉 = 0.2 克。",
+                "en": "1 carat = 0.2 grams."
+              }
+            },
+            {
+              "q": {
+                "zh": "5 克拉是多少克？",
+                "en": "What is 5 carats in grams?"
+              },
+              "a": {
+                "zh": "5 × 0.2 = 1 克。",
+                "en": "5 × 0.2 = 1 gram."
+              }
+            },
+            {
+              "q": {
+                "zh": "克拉和 K 金一样吗？",
+                "en": "Is carat the same as gold karat?"
+              },
+              "a": {
+                "zh": "不一样。克拉是重量；K 金（karat）是黄金纯度，例如 18K 表示 18/24 黄金。",
+                "en": "No. Carat is weight; karat is gold purity, e.g. 18K means 18/24 gold."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "重量换算覆盖公斤、克、吨、磅、盎司、英石，以及市斤、台斤、港斤、市两、美吨、英吨和克拉。地区「斤」差异很大，不能直接按 0.5 公斤通用。",
+        "en": "Weight conversion covers kilograms, grams, tonnes, pounds, ounces, stones, plus mainland jin, Taiwan jin, Hong Kong catty, liang, US/UK tons and carats. Regional jin units vary significantly."
+      },
+      "notes": {
+        "zh": "1 市斤 = 0.5 kg；1 台斤 = 0.6 kg；1 港斤 = 0.60478982 kg；1 磅 = 0.45359237 kg；1 英石 = 14 磅。贵金属和宝石可能使用金衡盎司/克拉，和常衡盎司不同。",
+        "en": "1 mainland jin = 0.5 kg; 1 Taiwan jin = 0.6 kg; 1 Hong Kong catty = 0.60478982 kg; 1 pound = 0.45359237 kg; 1 stone = 14 pounds. Precious metals and gems may use troy ounces/carats, which differ from avoirdupois ounces."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "公斤和斤怎么换算？",
+            "en": "How do kilograms and jin convert?"
+          },
+          "a": {
+            "zh": "市斤：1 斤 = 0.5 公斤；台斤：1 斤 = 0.6 公斤；港斤：1 斤 ≈ 0.6048 公斤。",
+            "en": "Mainland jin: 1 jin = 0.5 kg; Taiwan jin: 1 jin = 0.6 kg; Hong Kong catty: 1 catty ≈ 0.6048 kg."
+          }
+        },
+        {
+          "q": {
+            "zh": "盎司和液盎司一样吗？",
+            "en": "Is an ounce the same as a fluid ounce?"
+          },
+          "a": {
+            "zh": "不一样。盎司是质量单位，液盎司是体积单位；两者不能直接换算。",
+            "en": "No. An ounce is mass; a fluid ounce is volume. They cannot be converted directly."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-3"
+      ]
+    },
+    {
+      "id": "temperature",
+      "slug": "units/temperature",
+      "zh": "温度",
+      "en": "Temperature",
+      "type": "temperature",
+      "base": "C",
+      "units": [
+        {
+          "id": "c",
+          "zh": "摄氏度",
+          "en": "Celsius",
+          "symbol": "°C",
+          "aliases": [
+            "摄氏",
+            "摄氏度",
+            "celsius",
+            "c"
+          ]
+        },
+        {
+          "id": "f",
+          "zh": "华氏度",
+          "en": "Fahrenheit",
+          "symbol": "°F",
+          "aliases": [
+            "华氏",
+            "华氏度",
+            "fahrenheit",
+            "f"
+          ]
+        },
+        {
+          "id": "k",
+          "zh": "开尔文",
+          "en": "Kelvin",
+          "symbol": "K",
+          "aliases": [
+            "开尔文",
+            "kelvin",
+            "k"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "celsius-to-fahrenheit",
+          "slug": "units/temperature/celsius-to-fahrenheit",
+          "from": "c",
+          "to": "f",
+          "zh": "摄氏度到华氏度",
+          "en": "Celsius to Fahrenheit",
+          "aliases": [
+            "摄氏",
+            "华氏",
+            "celsius to fahrenheit",
+            "C to F",
+            "1摄氏度等于多少华氏度"
+          ],
+          "intro": {
+            "zh": "摄氏度转华氏度使用公式 °F = °C × 9/5 + 32。0°C = 32°F，100°C = 212°F；-40°C 和 -40°F 相等。",
+            "en": "Celsius to Fahrenheit uses °F = °C × 9/5 + 32. 0°C = 32°F, 100°C = 212°F, and -40°C equals -40°F."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "摄氏度转华氏度的公式是什么？",
+                "en": "What is the Celsius to Fahrenheit formula?"
+              },
+              "a": {
+                "zh": "°F = °C × 9/5 + 32。",
+                "en": "°F = °C × 9/5 + 32."
+              }
+            },
+            {
+              "q": {
+                "zh": "37°C 是多少华氏度？",
+                "en": "What is 37°C in Fahrenheit?"
+              },
+              "a": {
+                "zh": "37 × 9/5 + 32 = 98.6°F。",
+                "en": "37 × 9/5 + 32 = 98.6°F."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么 -40°C 等于 -40°F？",
+                "en": "Why does -40°C equal -40°F?"
+              },
+              "a": {
+                "zh": "两个标度在这个点相交；代入公式 -40 × 9/5 + 32 = -40。",
+                "en": "The two scales intersect at this point: -40 × 9/5 + 32 = -40."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fahrenheit-to-celsius",
+          "slug": "units/temperature/fahrenheit-to-celsius",
+          "from": "f",
+          "to": "c",
+          "zh": "华氏度到摄氏度",
+          "en": "Fahrenheit to Celsius",
+          "aliases": [
+            "华氏",
+            "摄氏",
+            "fahrenheit to celsius",
+            "F to C",
+            "1华氏度等于多少摄氏度"
+          ],
+          "intro": {
+            "zh": "华氏度转摄氏度使用公式 °C = (°F - 32) × 5/9。32°F = 0°C，212°F = 100°C；美国日常天气和烤箱温度常用华氏度。",
+            "en": "Fahrenheit to Celsius uses °C = (°F - 32) × 5/9. 32°F = 0°C, 212°F = 100°C; US weather and oven temperatures commonly use Fahrenheit."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "华氏度转摄氏度的公式是什么？",
+                "en": "What is the Fahrenheit to Celsius formula?"
+              },
+              "a": {
+                "zh": "°C = (°F - 32) × 5/9。",
+                "en": "°C = (°F - 32) × 5/9."
+              }
+            },
+            {
+              "q": {
+                "zh": "98.6°F 是多少摄氏度？",
+                "en": "What is 98.6°F in Celsius?"
+              },
+              "a": {
+                "zh": "(98.6 - 32) × 5/9 = 37°C。",
+                "en": "(98.6 - 32) × 5/9 = 37°C."
+              }
+            },
+            {
+              "q": {
+                "zh": "350°F 烤箱是多少度？",
+                "en": "What is 350°F in Celsius?"
+              },
+              "a": {
+                "zh": "(350 - 32) × 5/9 ≈ 176.7°C；烘焙中常按 175°C 使用。",
+                "en": "(350 - 32) × 5/9 ≈ 176.7°C; baking recipes often round to 175°C."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "温度换算使用线性公式，不是简单的乘法因子。摄氏度、华氏度和开尔文之间可以精确互换；开尔文没有「度」符号。",
+        "en": "Temperature conversion uses linear formulas, not a simple multiplier. Celsius, Fahrenheit and Kelvin convert exactly; Kelvin does not use a degree symbol."
+      },
+      "notes": {
+        "zh": "°F = °C × 9/5 + 32；K = °C + 273.15。绝对零度是 0 K = -273.15°C = -459.67°F。烤箱温度、体温和天气都可能使用不同标度。",
+        "en": "°F = °C × 9/5 + 32; K = °C + 273.15. Absolute zero is 0 K = -273.15°C = -459.67°F. Ovens, body temperature and weather may use different scales."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "摄氏度和开尔文怎么换算？",
+            "en": "How do Celsius and Kelvin convert?"
+          },
+          "a": {
+            "zh": "K = °C + 273.15；0°C = 273.15 K。",
+            "en": "K = °C + 273.15; 0°C = 273.15 K."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么温度不能用比例因子换算？",
+            "en": "Why can't temperature use a ratio factor?"
+          },
+          "a": {
+            "zh": "因为摄氏度和华氏度的零点不同，必须同时处理偏移和比例。",
+            "en": "Because Celsius and Fahrenheit have different zero points; both offset and scale must be handled."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "SI Brochure (BIPM)"
+      ]
+    },
+    {
+      "id": "speed",
+      "slug": "units/speed",
+      "zh": "速度",
+      "en": "Speed",
+      "type": "linear",
+      "base": "m/s",
+      "units": [
+        {
+          "id": "ms",
+          "zh": "米每秒",
+          "en": "meter per second",
+          "symbol": "m/s",
+          "factor": 1,
+          "aliases": [
+            "米每秒",
+            "m/s",
+            "meter per second"
+          ]
+        },
+        {
+          "id": "kmh",
+          "zh": "公里每小时",
+          "en": "kilometer per hour",
+          "symbol": "km/h",
+          "factor": 0.277777777777778,
+          "aliases": [
+            "公里每小时",
+            "千米每小时",
+            "km/h",
+            "kph"
+          ]
+        },
+        {
+          "id": "mph",
+          "zh": "英里每小时",
+          "en": "mile per hour",
+          "symbol": "mph",
+          "factor": 0.44704,
+          "aliases": [
+            "英里每小时",
+            "mph",
+            "mile per hour"
+          ]
+        },
+        {
+          "id": "knot",
+          "zh": "节",
+          "en": "knot",
+          "symbol": "kn",
+          "factor": 0.514444444444444,
+          "aliases": [
+            "节",
+            "knot",
+            "kn"
+          ]
+        },
+        {
+          "id": "fts",
+          "zh": "英尺每秒",
+          "en": "foot per second",
+          "symbol": "ft/s",
+          "factor": 0.3048,
+          "aliases": [
+            "英尺每秒",
+            "ft/s",
+            "foot per second"
+          ]
+        },
+        {
+          "id": "mach",
+          "zh": "马赫",
+          "en": "Mach",
+          "symbol": "Ma",
+          "factor": 340.29,
+          "aliases": [
+            "马赫",
+            "mach",
+            "Ma"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mph-to-kmh",
+          "slug": "units/speed/mph-to-kmh",
+          "from": "mph",
+          "to": "kmh",
+          "zh": "英里每小时到公里每小时",
+          "en": "Miles per Hour to Kilometers per Hour",
+          "aliases": [
+            "mph",
+            "km/h",
+            "英里每小时",
+            "公里每小时",
+            "mph to kmh",
+            "1mph等于多少kmh"
+          ],
+          "intro": {
+            "zh": "1 mph = 1.609344 km/h。美国、英国的道路限速常用 mph；中国和大多数国家用 km/h。",
+            "en": "1 mph = 1.609344 km/h. Road speed limits in the US and UK commonly use mph; China and most countries use km/h."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 mph 等于多少 km/h？",
+                "en": "How many km/h are in 1 mph?"
+              },
+              "a": {
+                "zh": "1 mph = 1.609344 km/h。",
+                "en": "1 mph = 1.609344 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "60 mph 是多少 km/h？",
+                "en": "What is 60 mph in km/h?"
+              },
+              "a": {
+                "zh": "60 × 1.609344 = 96.5606 km/h。",
+                "en": "60 × 1.609344 = 96.5606 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 km/h 是多少 mph？",
+                "en": "What is 100 km/h in mph?"
+              },
+              "a": {
+                "zh": "100 ÷ 1.609344 ≈ 62.137 mph。",
+                "en": "100 ÷ 1.609344 ≈ 62.137 mph."
+              }
+            }
+          ]
+        },
+        {
+          "id": "knot-to-kmh",
+          "slug": "units/speed/knot-to-kmh",
+          "from": "knot",
+          "to": "kmh",
+          "zh": "节到公里每小时",
+          "en": "Knots to Kilometers per Hour",
+          "aliases": [
+            "节",
+            "公里每小时",
+            "knot to kmh",
+            "1节等于多少公里"
+          ],
+          "intro": {
+            "zh": "1 节 = 1.852 km/h，等于每小时 1 海里。航海、航空和天气报告常用节。",
+            "en": "One knot equals 1.852 km/h, or one nautical mile per hour. Knots are common in marine, aviation and weather reports."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 节等于多少公里每小时？",
+                "en": "How many km/h are in a knot?"
+              },
+              "a": {
+                "zh": "1 节 = 1.852 km/h。",
+                "en": "1 knot = 1.852 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "20 节是多少 km/h？",
+                "en": "What is 20 knots in km/h?"
+              },
+              "a": {
+                "zh": "20 × 1.852 = 37.04 km/h。",
+                "en": "20 × 1.852 = 37.04 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "节和 mph 一样吗？",
+                "en": "Is a knot the same as mph?"
+              },
+              "a": {
+                "zh": "不一样。1 节 = 1.852 km/h；1 mph = 1.609344 km/h。",
+                "en": "No. 1 knot = 1.852 km/h; 1 mph = 1.609344 km/h."
+              }
+            }
+          ]
+        },
+        {
+          "id": "mps-to-kmh",
+          "slug": "units/speed/mps-to-kmh",
+          "from": "ms",
+          "to": "kmh",
+          "zh": "米每秒到公里每小时",
+          "en": "Meters per Second to km/h",
+          "aliases": [
+            "米每秒",
+            "公里每小时",
+            "m/s to km/h",
+            "1米每秒等于多少公里每小时"
+          ],
+          "intro": {
+            "zh": "1 米/秒 = 3.6 公里/小时。米/秒是国际单位制的速度单位，物理和工程常用；公里/小时用于车辆和日常速度。",
+            "en": "One meter per second equals 3.6 kilometers per hour. Meters per second is the SI speed unit used in physics and engineering; km/h is used for vehicles and everyday speeds."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 米每秒等于多少公里每小时？",
+                "en": "How many km/h are in 1 m/s?"
+              },
+              "a": {
+                "zh": "1 m/s = 3.6 km/h。",
+                "en": "1 m/s = 3.6 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 米每秒是多少公里每小时？",
+                "en": "What is 10 m/s in km/h?"
+              },
+              "a": {
+                "zh": "10 × 3.6 = 36 km/h。",
+                "en": "10 × 3.6 = 36 km/h."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么是 3.6 倍？",
+                "en": "Why multiply by 3.6?"
+              },
+              "a": {
+                "zh": "1 小时 = 3600 秒，1 公里 = 1000 米，所以 1 m/s = 3600/1000 km/h。",
+                "en": "There are 3,600 seconds in an hour and 1,000 meters in a kilometer, so 1 m/s = 3,600/1,000 km/h."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "速度换算覆盖 m/s、km/h、mph、节、ft/s 和马赫。马赫是相对声速的倍数，声速随温度/高度变化，340.29 m/s 是海平面标准近似值。",
+        "en": "Speed conversion covers m/s, km/h, mph, knots, ft/s and Mach. Mach is a multiple of the speed of sound, which varies with temperature/altitude; 340.29 m/s is a sea-level approximation."
+      },
+      "notes": {
+        "zh": "1 m/s = 3.6 km/h；1 mph = 1.609344 km/h；1 节 = 1.852 km/h。马赫数在航空中使用，实际声速随高度和温度变化，不能当作固定精确值。",
+        "en": "1 m/s = 3.6 km/h; 1 mph = 1.609344 km/h; 1 knot = 1.852 km/h. Mach is used in aviation; actual speed of sound varies with altitude and temperature, so it is not a fixed exact value."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "km/h 和 m/s 怎么换算？",
+            "en": "How do km/h and m/s convert?"
+          },
+          "a": {
+            "zh": "1 m/s = 3.6 km/h；1 km/h = 0.27778 m/s。",
+            "en": "1 m/s = 3.6 km/h; 1 km/h = 0.27778 m/s."
+          }
+        },
+        {
+          "q": {
+            "zh": "马赫是固定速度吗？",
+            "en": "Is Mach a fixed speed?"
+          },
+          "a": {
+            "zh": "不是。马赫是相对当地声速的倍数，声速随温度和高度变化。",
+            "en": "No. Mach is a multiple of the local speed of sound, which changes with temperature and altitude."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-3",
+        "ICAO terminology"
+      ]
+    },
+    {
+      "id": "pressure",
+      "slug": "units/pressure",
+      "zh": "压力",
+      "en": "Pressure",
+      "type": "linear",
+      "base": "pa",
+      "units": [
+        {
+          "id": "pa",
+          "zh": "帕斯卡",
+          "en": "pascal",
+          "symbol": "Pa",
+          "factor": 1,
+          "aliases": [
+            "帕斯卡",
+            "pascal",
+            "Pa"
+          ]
+        },
+        {
+          "id": "kpa",
+          "zh": "千帕",
+          "en": "kilopascal",
+          "symbol": "kPa",
+          "factor": 1000,
+          "aliases": [
+            "千帕",
+            "kPa"
+          ]
+        },
+        {
+          "id": "mpa",
+          "zh": "兆帕",
+          "en": "megapascal",
+          "symbol": "MPa",
+          "factor": 1000000,
+          "aliases": [
+            "兆帕",
+            "MPa"
+          ]
+        },
+        {
+          "id": "bar",
+          "zh": "巴",
+          "en": "bar",
+          "symbol": "bar",
+          "factor": 100000,
+          "aliases": [
+            "巴",
+            "bar"
+          ]
+        },
+        {
+          "id": "psi",
+          "zh": "磅每平方英寸",
+          "en": "pound per square inch",
+          "symbol": "psi",
+          "factor": 6894.757293168,
+          "aliases": [
+            "psi",
+            "磅每平方英寸"
+          ]
+        },
+        {
+          "id": "atm",
+          "zh": "标准大气压",
+          "en": "standard atmosphere",
+          "symbol": "atm",
+          "factor": 101325,
+          "aliases": [
+            "大气压",
+            "atm",
+            "atmosphere"
+          ]
+        },
+        {
+          "id": "mmhg",
+          "zh": "毫米汞柱",
+          "en": "millimeter of mercury",
+          "symbol": "mmHg",
+          "factor": 133.322387415,
+          "aliases": [
+            "毫米汞柱",
+            "mmHg",
+            "torr"
+          ]
+        },
+        {
+          "id": "kgfcm2",
+          "zh": "公斤力每平方厘米",
+          "en": "kilogram-force per square centimeter",
+          "symbol": "kgf/cm²",
+          "factor": 98066.5,
+          "aliases": [
+            "公斤力",
+            "kgf/cm2"
+          ]
+        },
+        {
+          "id": "inhg",
+          "zh": "英寸汞柱",
+          "en": "inch of mercury",
+          "symbol": "inHg",
+          "factor": 3386.389,
+          "aliases": [
+            "英寸汞柱",
+            "inHg"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "bar-to-psi",
+          "slug": "units/pressure/bar-to-psi",
+          "from": "bar",
+          "to": "psi",
+          "zh": "巴到磅每平方英寸",
+          "en": "Bar to PSI",
+          "aliases": [
+            "巴",
+            "psi",
+            "bar to psi",
+            "1bar等于多少psi"
+          ],
+          "intro": {
+            "zh": "1 巴 = 100000 帕斯卡 ≈ 14.5038 psi。轮胎、气压和设备规格常用 bar 或 psi，两者都不是国际单位制的基本单位。",
+            "en": "One bar equals 100,000 pascals, about 14.5038 psi. Tires, gas pressure and equipment specs often use bar or psi."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 bar 等于多少 psi？",
+                "en": "How many psi are in 1 bar?"
+              },
+              "a": {
+                "zh": "1 bar ≈ 14.5038 psi。",
+                "en": "1 bar ≈ 14.5038 psi."
+              }
+            },
+            {
+              "q": {
+                "zh": "汽车胎压 2.5 bar 是多少 psi？",
+                "en": "What is 2.5 bar in psi?"
+              },
+              "a": {
+                "zh": "2.5 × 14.5038 ≈ 36.26 psi。",
+                "en": "2.5 × 14.5038 ≈ 36.26 psi."
+              }
+            },
+            {
+              "q": {
+                "zh": "bar 和 atm 一样吗？",
+                "en": "Are bar and atm the same?"
+              },
+              "a": {
+                "zh": "不一样。1 atm = 1.01325 bar。",
+                "en": "No. 1 atm = 1.01325 bar."
+              }
+            }
+          ]
+        },
+        {
+          "id": "atm-to-kpa",
+          "slug": "units/pressure/atm-to-kpa",
+          "from": "atm",
+          "to": "kpa",
+          "zh": "标准大气压到千帕",
+          "en": "Atmospheres to Kilopascals",
+          "aliases": [
+            "大气压",
+            "千帕",
+            "atm to kpa",
+            "1大气压等于多少千帕"
+          ],
+          "intro": {
+            "zh": "1 标准大气压 = 101.325 千帕 = 101325 帕斯卡。天气预报、工程和物理实验常在不同压力单位之间换算。",
+            "en": "One standard atmosphere equals 101.325 kPa or 101,325 Pa. Weather, engineering and physics use different pressure units."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 atm 等于多少 kPa？",
+                "en": "How many kPa are in 1 atm?"
+              },
+              "a": {
+                "zh": "1 atm = 101.325 kPa。",
+                "en": "1 atm = 101.325 kPa."
+              }
+            },
+            {
+              "q": {
+                "zh": "1 atm 等于多少 bar？",
+                "en": "How many bar are in 1 atm?"
+              },
+              "a": {
+                "zh": "1 atm = 1.01325 bar。",
+                "en": "1 atm = 1.01325 bar."
+              }
+            },
+            {
+              "q": {
+                "zh": "kPa 和 hPa 怎么换算？",
+                "en": "How do kPa and hPa convert?"
+              },
+              "a": {
+                "zh": "1 kPa = 10 hPa；气象常用 hPa。",
+                "en": "1 kPa = 10 hPa; weather reports often use hPa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bar-to-kpa",
+          "slug": "units/pressure/bar-to-kpa",
+          "from": "bar",
+          "to": "kpa",
+          "zh": "巴到千帕",
+          "en": "Bar to Kilopascals",
+          "aliases": [
+            "巴",
+            "千帕",
+            "bar to kpa",
+            "1bar等于多少kpa"
+          ],
+          "intro": {
+            "zh": "1 巴 = 100 千帕 = 100,000 帕斯卡。巴和千帕都常用于气压、轮胎和工程；1 巴约等于 0.987 个标准大气压。",
+            "en": "One bar equals 100 kilopascals or 100,000 pascals. Bar and kPa are common for pressure, tires and engineering; 1 bar is about 0.987 standard atmospheres."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 bar 等于多少 kPa？",
+                "en": "How many kPa are in 1 bar?"
+              },
+              "a": {
+                "zh": "1 bar = 100 kPa。",
+                "en": "1 bar = 100 kPa."
+              }
+            },
+            {
+              "q": {
+                "zh": "2.5 bar 是多少 kPa？",
+                "en": "What is 2.5 bar in kPa?"
+              },
+              "a": {
+                "zh": "2.5 × 100 = 250 kPa。",
+                "en": "2.5 × 100 = 250 kPa."
+              }
+            },
+            {
+              "q": {
+                "zh": "bar 和 atm 一样吗？",
+                "en": "Are bar and atm the same?"
+              },
+              "a": {
+                "zh": "不一样。1 atm = 1.01325 bar。",
+                "en": "No. 1 atm = 1.01325 bar."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "压力换算覆盖帕斯卡、千帕、兆帕、巴、psi、标准大气压、毫米汞柱和英寸汞柱。轮胎、空调、气象和工程使用的单位不同，换算前先确认表压还是绝压。",
+        "en": "Pressure conversion covers pascals, kilopascals, megapascals, bar, psi, atmospheres, mmHg and inHg. Tires, HVAC, weather and engineering use different units; check gauge vs absolute pressure first."
+      },
+      "notes": {
+        "zh": "1 bar = 100000 Pa；1 psi ≈ 6894.76 Pa；1 atm = 101325 Pa。表压（gauge）和绝压（absolute）相差一个大气压，不能只换单位不换口径。",
+        "en": "1 bar = 100,000 Pa; 1 psi ≈ 6,894.76 Pa; 1 atm = 101,325 Pa. Gauge and absolute pressure differ by one atmosphere; do not convert units without checking the reference."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "psi 和 bar 怎么选？",
+            "en": "Should I use psi or bar?"
+          },
+          "a": {
+            "zh": "按设备说明书；轮胎常用 bar/psi，空调常用 MPa/bar。",
+            "en": "Follow the equipment manual; tires often use bar/psi and HVAC often uses MPa/bar."
+          }
+        },
+        {
+          "q": {
+            "zh": "毫米汞柱和托一样吗？",
+            "en": "Is mmHg the same as torr?"
+          },
+          "a": {
+            "zh": "1 mmHg = 1 torr（定义上非常接近；精确值有微小差异）。",
+            "en": "1 mmHg = 1 torr by definition for practical purposes; exact definitions differ slightly."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-4"
+      ]
+    },
+    {
+      "id": "energy",
+      "slug": "units/energy",
+      "zh": "能量",
+      "en": "Energy",
+      "type": "linear",
+      "base": "j",
+      "units": [
+        {
+          "id": "j",
+          "zh": "焦耳",
+          "en": "joule",
+          "symbol": "J",
+          "factor": 1,
+          "aliases": [
+            "焦耳",
+            "joule",
+            "J"
+          ]
+        },
+        {
+          "id": "kj",
+          "zh": "千焦",
+          "en": "kilojoule",
+          "symbol": "kJ",
+          "factor": 1000,
+          "aliases": [
+            "千焦",
+            "kJ"
+          ]
+        },
+        {
+          "id": "mj",
+          "zh": "兆焦",
+          "en": "megajoule",
+          "symbol": "MJ",
+          "factor": 1000000,
+          "aliases": [
+            "兆焦",
+            "MJ"
+          ]
+        },
+        {
+          "id": "cal",
+          "zh": "卡路里",
+          "en": "calorie",
+          "symbol": "cal",
+          "factor": 4.184,
+          "aliases": [
+            "卡",
+            "calorie",
+            "cal"
+          ]
+        },
+        {
+          "id": "kcal",
+          "zh": "千卡",
+          "en": "kilocalorie",
+          "symbol": "kcal",
+          "factor": 4184,
+          "aliases": [
+            "千卡",
+            "大卡",
+            "kcal",
+            "Cal"
+          ]
+        },
+        {
+          "id": "wh",
+          "zh": "瓦时",
+          "en": "watt-hour",
+          "symbol": "Wh",
+          "factor": 3600,
+          "aliases": [
+            "瓦时",
+            "Wh"
+          ]
+        },
+        {
+          "id": "kwh",
+          "zh": "千瓦时",
+          "en": "kilowatt-hour",
+          "symbol": "kWh",
+          "factor": 3600000,
+          "aliases": [
+            "千瓦时",
+            "度电",
+            "kWh"
+          ]
+        },
+        {
+          "id": "btu",
+          "zh": "英热单位",
+          "en": "British thermal unit",
+          "symbol": "BTU",
+          "factor": 1055.05585262,
+          "aliases": [
+            "英热单位",
+            "BTU"
+          ]
+        },
+        {
+          "id": "ftlbf",
+          "zh": "英尺磅力",
+          "en": "foot-pound",
+          "symbol": "ft·lbf",
+          "factor": 1.3558179483314,
+          "aliases": [
+            "英尺磅",
+            "ft lb"
+          ]
+        },
+        {
+          "id": "ev",
+          "zh": "电子伏特",
+          "en": "electronvolt",
+          "symbol": "eV",
+          "factor": 1.602176634e-19,
+          "aliases": [
+            "电子伏特",
+            "eV"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "kcal-to-kj",
+          "slug": "units/energy/kcal-to-kj",
+          "from": "kcal",
+          "to": "kj",
+          "zh": "千卡到千焦",
+          "en": "Kilocalories to Kilojoules",
+          "aliases": [
+            "千卡",
+            "大卡",
+            "千焦",
+            "kcal to kj",
+            "1大卡等于多少千焦"
+          ],
+          "intro": {
+            "zh": "1 千卡（大卡）= 4.184 千焦。食品标签在中国常用千焦，健身和饮食常用千卡；换算时注意「卡」和「千卡」不是同一个单位。",
+            "en": "One kilocalorie (food Calorie) equals 4.184 kilojoules. Chinese food labels often use kJ, while fitness and diet often use kcal; note that calorie and kilocalorie are not the same."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 大卡等于多少千焦？",
+                "en": "How many kJ are in 1 kcal?"
+              },
+              "a": {
+                "zh": "1 大卡 = 4.184 千焦。",
+                "en": "1 kcal = 4.184 kJ."
+              }
+            },
+            {
+              "q": {
+                "zh": "食品标签的 kJ 怎么换成大卡？",
+                "en": "How do I convert kJ on a label to kcal?"
+              },
+              "a": {
+                "zh": "kJ ÷ 4.184 = kcal。",
+                "en": "Divide kJ by 4.184."
+              }
+            },
+            {
+              "q": {
+                "zh": "卡和千卡一样吗？",
+                "en": "Are calorie and kilocalorie the same?"
+              },
+              "a": {
+                "zh": "不一样。1 千卡 = 1000 卡；食品里的「卡」通常指千卡。",
+                "en": "No. 1 kcal = 1,000 cal; food labels usually mean kcal."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kwh-to-mj",
+          "slug": "units/energy/kwh-to-mj",
+          "from": "kwh",
+          "to": "mj",
+          "zh": "千瓦时到兆焦",
+          "en": "Kilowatt-hours to Megajoules",
+          "aliases": [
+            "千瓦时",
+            "度电",
+            "兆焦",
+            "kwh to mj",
+            "1度电等于多少兆焦"
+          ],
+          "intro": {
+            "zh": "1 千瓦时（1 度电）= 3.6 兆焦。电费、储能和能源比较常用 kWh，工程和物理常用 MJ。",
+            "en": "One kilowatt-hour equals 3.6 megajoules. Electricity bills, storage and energy comparisons often use kWh; engineering and physics often use MJ."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 度电等于多少兆焦？",
+                "en": "How many MJ are in 1 kWh?"
+              },
+              "a": {
+                "zh": "1 kWh = 3.6 MJ。",
+                "en": "1 kWh = 3.6 MJ."
+              }
+            },
+            {
+              "q": {
+                "zh": "1 kWh 等于多少焦耳？",
+                "en": "How many joules are in 1 kWh?"
+              },
+              "a": {
+                "zh": "1 kWh = 3,600,000 J。",
+                "en": "1 kWh = 3,600,000 J."
+              }
+            },
+            {
+              "q": {
+                "zh": "kWh 和 kW 一样吗？",
+                "en": "Are kWh and kW the same?"
+              },
+              "a": {
+                "zh": "不一样。kW 是功率，kWh 是能量；功率乘时间才是能量。",
+                "en": "No. kW is power; kWh is energy. Power multiplied by time gives energy."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kwh-to-kcal",
+          "slug": "units/energy/kwh-to-kcal",
+          "from": "kwh",
+          "to": "kcal",
+          "zh": "千瓦时到千卡",
+          "en": "Kilowatt-hours to Kilocalories",
+          "aliases": [
+            "千瓦时",
+            "度电",
+            "千卡",
+            "大卡",
+            "kwh to kcal",
+            "1度电等于多少大卡"
+          ],
+          "intro": {
+            "zh": "1 千瓦时（1 度电）= 860.42065 千卡。电费按 kWh 计，食品和运动能量常按 kcal 计；两者换算可以比较电能和食物能量。",
+            "en": "One kilowatt-hour equals 860.42065 kilocalories. Electricity is billed in kWh, while food and exercise energy often use kcal; the conversion helps compare electrical and food energy."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 度电等于多少大卡？",
+                "en": "How many kcal are in 1 kWh?"
+              },
+              "a": {
+                "zh": "1 kWh ≈ 860.42 kcal。",
+                "en": "1 kWh ≈ 860.42 kcal."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 度电是多少大卡？",
+                "en": "What is 100 kWh in kcal?"
+              },
+              "a": {
+                "zh": "100 × 860.42 ≈ 86,042 kcal。",
+                "en": "100 × 860.42 ≈ 86,042 kcal."
+              }
+            },
+            {
+              "q": {
+                "zh": "kWh 和 kcal 能直接比吗？",
+                "en": "Can kWh and kcal be compared directly?"
+              },
+              "a": {
+                "zh": "能，但要注意一个是电能计量，一个是食物能量；换算只表示能量相等，不代表可利用程度相同。",
+                "en": "Yes, as energy quantities, but one measures electricity and the other food energy; equal energy does not mean equal usability."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "能量换算覆盖焦耳、千焦、兆焦、卡、千卡、瓦时、千瓦时、BTU、英尺磅力和电子伏特。食品、电力、暖通和物理使用的单位差异很大。",
+        "en": "Energy conversion covers joules, kilojoules, megajoules, calories, kilocalories, watt-hours, kWh, BTU, foot-pounds and electronvolts. Food, electricity, HVAC and physics use very different units."
+      },
+      "notes": {
+        "zh": "1 kcal = 4.184 kJ；1 kWh = 3.6 MJ；1 BTU ≈ 1055.06 J。食品标签的「卡」通常是千卡；电力「度」是千瓦时。",
+        "en": "1 kcal = 4.184 kJ; 1 kWh = 3.6 MJ; 1 BTU ≈ 1,055.06 J. Food “calories” usually mean kcal; a “unit” of electricity is kWh."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "为什么食品标签用千焦？",
+            "en": "Why do food labels use kJ?"
+          },
+          "a": {
+            "zh": "中国营养标签常用 kJ；千卡也常同时标注。",
+            "en": "Chinese nutrition labels often use kJ; kcal may also be shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "BTU 用在哪里？",
+            "en": "Where is BTU used?"
+          },
+          "a": {
+            "zh": "空调、暖通和燃气设备常用 BTU。",
+            "en": "Air conditioning, HVAC and gas appliances often use BTU."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-5"
+      ]
+    },
+    {
+      "id": "power",
+      "slug": "units/power",
+      "zh": "功率",
+      "en": "Power",
+      "type": "linear",
+      "base": "w",
+      "units": [
+        {
+          "id": "w",
+          "zh": "瓦特",
+          "en": "watt",
+          "symbol": "W",
+          "factor": 1,
+          "aliases": [
+            "瓦",
+            "瓦特",
+            "watt",
+            "W"
+          ]
+        },
+        {
+          "id": "kw",
+          "zh": "千瓦",
+          "en": "kilowatt",
+          "symbol": "kW",
+          "factor": 1000,
+          "aliases": [
+            "千瓦",
+            "kW"
+          ]
+        },
+        {
+          "id": "mw",
+          "zh": "兆瓦",
+          "en": "megawatt",
+          "symbol": "MW",
+          "factor": 1000000,
+          "aliases": [
+            "兆瓦",
+            "MW"
+          ]
+        },
+        {
+          "id": "ps",
+          "zh": "公制马力",
+          "en": "metric horsepower",
+          "symbol": "PS",
+          "factor": 735.49875,
+          "aliases": [
+            "公制马力",
+            "PS",
+            "马力"
+          ]
+        },
+        {
+          "id": "hp",
+          "zh": "机械马力",
+          "en": "mechanical horsepower",
+          "symbol": "hp",
+          "factor": 745.699871582,
+          "aliases": [
+            "机械马力",
+            "hp",
+            "horsepower"
+          ]
+        },
+        {
+          "id": "btuh",
+          "zh": "英热单位每小时",
+          "en": "BTU per hour",
+          "symbol": "BTU/h",
+          "factor": 0.29307107017,
+          "aliases": [
+            "BTU/h",
+            "btu hour"
+          ]
+        },
+        {
+          "id": "kcalh",
+          "zh": "千卡每小时",
+          "en": "kilocalorie per hour",
+          "symbol": "kcal/h",
+          "factor": 1.163,
+          "aliases": [
+            "千卡每小时",
+            "kcal/h"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "hp-to-kw",
+          "slug": "units/power/hp-to-kw",
+          "from": "hp",
+          "to": "kw",
+          "zh": "机械马力到千瓦",
+          "en": "Horsepower to Kilowatts",
+          "aliases": [
+            "马力",
+            "千瓦",
+            "hp to kw",
+            "1马力等于多少千瓦"
+          ],
+          "intro": {
+            "zh": "1 机械马力（hp）= 0.745699871582 千瓦。汽车发动机常用 hp 或 PS，电机和电器常用 kW；两种马力并不完全相同。",
+            "en": "One mechanical horsepower equals 0.745699871582 kW. Car engines often use hp or PS; motors and appliances use kW. The two horsepower definitions differ."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 hp 等于多少 kW？",
+                "en": "How many kW are in 1 hp?"
+              },
+              "a": {
+                "zh": "1 hp = 0.745699871582 kW。",
+                "en": "1 hp = 0.745699871582 kW."
+              }
+            },
+            {
+              "q": {
+                "zh": "hp 和 PS 一样吗？",
+                "en": "Are hp and PS the same?"
+              },
+              "a": {
+                "zh": "不一样。1 PS = 0.73549875 kW；1 hp ≈ 0.7457 kW。",
+                "en": "No. 1 PS = 0.73549875 kW; 1 hp ≈ 0.7457 kW."
+              }
+            },
+            {
+              "q": {
+                "zh": "150 hp 是多少 kW？",
+                "en": "What is 150 hp in kW?"
+              },
+              "a": {
+                "zh": "150 × 0.7457 ≈ 111.85 kW。",
+                "en": "150 × 0.7457 ≈ 111.85 kW."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ps-to-kw",
+          "slug": "units/power/ps-to-kw",
+          "from": "ps",
+          "to": "kw",
+          "zh": "公制马力到千瓦",
+          "en": "Metric Horsepower to Kilowatts",
+          "aliases": [
+            "公制马力",
+            "PS",
+            "千瓦",
+            "ps to kw",
+            "1PS等于多少千瓦"
+          ],
+          "intro": {
+            "zh": "1 公制马力（PS）= 0.73549875 千瓦。欧洲和亚洲汽车参数常用 PS，北美常用 hp；比较车型时先统一单位。",
+            "en": "One metric horsepower (PS) equals 0.73549875 kW. European and Asian car specs often use PS; North America often uses hp. Convert units before comparing."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 PS 等于多少 kW？",
+                "en": "How many kW are in 1 PS?"
+              },
+              "a": {
+                "zh": "1 PS = 0.73549875 kW。",
+                "en": "1 PS = 0.73549875 kW."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 PS 是多少 kW？",
+                "en": "What is 100 PS in kW?"
+              },
+              "a": {
+                "zh": "100 × 0.7355 ≈ 73.55 kW。",
+                "en": "100 × 0.7355 ≈ 73.55 kW."
+              }
+            },
+            {
+              "q": {
+                "zh": "汽车参数用 hp 还是 PS？",
+                "en": "Do cars use hp or PS?"
+              },
+              "a": {
+                "zh": "看地区；北美常用 hp，欧洲/亚洲常用 PS。",
+                "en": "It depends on the region: hp is common in North America, PS in Europe/Asia."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kw-to-ps",
+          "slug": "units/power/kw-to-ps",
+          "from": "kw",
+          "to": "ps",
+          "zh": "千瓦到公制马力",
+          "en": "Kilowatts to Metric Horsepower",
+          "aliases": [
+            "千瓦",
+            "公制马力",
+            "PS",
+            "kw to ps",
+            "1千瓦等于多少马力"
+          ],
+          "intro": {
+            "zh": "1 千瓦 = 1.35962 公制马力（PS）。欧洲和亚洲汽车参数常用 PS，电机和电器用 kW；北美常用的机械马力（hp）与 PS 略不同。",
+            "en": "One kilowatt equals 1.35962 metric horsepower (PS). European and Asian car specs often use PS, motors and appliances use kW, and North American mechanical horsepower (hp) differs slightly."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 kW 等于多少 PS？",
+                "en": "How many PS are in 1 kW?"
+              },
+              "a": {
+                "zh": "1 kW ≈ 1.3596 PS。",
+                "en": "1 kW ≈ 1.3596 PS."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 kW 是多少 PS？",
+                "en": "What is 100 kW in PS?"
+              },
+              "a": {
+                "zh": "100 × 1.3596 ≈ 135.96 PS。",
+                "en": "100 × 1.3596 ≈ 135.96 PS."
+              }
+            },
+            {
+              "q": {
+                "zh": "PS 和 hp 一样吗？",
+                "en": "Are PS and hp the same?"
+              },
+              "a": {
+                "zh": "不一样。1 PS = 0.7355 kW；1 hp ≈ 0.7457 kW。",
+                "en": "No. 1 PS = 0.7355 kW; 1 hp ≈ 0.7457 kW."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "功率换算覆盖瓦、千瓦、兆瓦、公制马力、机械马力、BTU/h 和 kcal/h。汽车、电机、空调和暖通使用不同单位，hp 与 PS 不可混用。",
+        "en": "Power conversion covers watts, kilowatts, megawatts, metric horsepower, mechanical horsepower, BTU/h and kcal/h. Cars, motors, air conditioning and HVAC use different units; hp and PS are not interchangeable."
+      },
+      "notes": {
+        "zh": "1 hp = 745.6999 W；1 PS = 735.49875 W；1 kW = 1000 W。空调的「匹」不是严格功率单位，实际制冷量还要看型号和工况。",
+        "en": "1 hp = 745.6999 W; 1 PS = 735.49875 W; 1 kW = 1,000 W. Air-conditioner “horsepower” is not a strict power unit; actual cooling capacity depends on the model and conditions."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "kW 和 kWh 怎么区分？",
+            "en": "How do kW and kWh differ?"
+          },
+          "a": {
+            "zh": "kW 是功率，kWh 是能量；功率乘时间得到能量。",
+            "en": "kW is power; kWh is energy. Power × time = energy."
+          }
+        },
+        {
+          "q": {
+            "zh": "空调一匹是多少瓦？",
+            "en": "How many watts is one air-conditioner horsepower?"
+          },
+          "a": {
+            "zh": "没有唯一精确值；约 0.735–0.8 kW 输入功率，制冷量另计。",
+            "en": "There is no single exact value; input power is about 0.735–0.8 kW, and cooling capacity is separate."
+          }
+        }
+      ],
+      "sources": [
+        "NIST SP 811",
+        "ISO 80000-5"
+      ]
+    },
+    {
+      "id": "fuel",
+      "slug": "units/fuel",
+      "zh": "油耗",
+      "en": "Fuel Economy",
+      "type": "fuel",
+      "base": "l100",
+      "units": [
+        {
+          "id": "l100",
+          "zh": "升每百公里",
+          "en": "liters per 100 km",
+          "symbol": "L/100km",
+          "aliases": [
+            "升每百公里",
+            "L/100km",
+            "油耗"
+          ]
+        },
+        {
+          "id": "kml",
+          "zh": "公里每升",
+          "en": "kilometers per liter",
+          "symbol": "km/L",
+          "aliases": [
+            "公里每升",
+            "km/L"
+          ]
+        },
+        {
+          "id": "mpg_us",
+          "zh": "美国 MPG",
+          "en": "US MPG",
+          "symbol": "MPG US",
+          "aliases": [
+            "MPG",
+            "美国MPG",
+            "mpg us"
+          ]
+        },
+        {
+          "id": "mpg_uk",
+          "zh": "英国 MPG",
+          "en": "UK MPG",
+          "symbol": "MPG UK",
+          "aliases": [
+            "英国MPG",
+            "mpg uk"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "l100-to-mpg-us",
+          "slug": "units/fuel/l100-to-mpg-us",
+          "from": "l100",
+          "to": "mpg_us",
+          "zh": "升每百公里到美国 MPG",
+          "en": "L/100km to US MPG",
+          "aliases": [
+            "油耗",
+            "MPG",
+            "L/100km to mpg",
+            "百公里油耗换算"
+          ],
+          "intro": {
+            "zh": "升/百公里和美国 MPG 是倒数关系：MPG US = 235.214583 ÷ (L/100km)。数值越小，油耗越低；MPG 数值越大，油耗越低。",
+            "en": "L/100km and US MPG are reciprocal: MPG US = 235.214583 ÷ (L/100km). Lower L/100km is better; higher MPG is better."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "8 L/100km 等于多少 MPG？",
+                "en": "What is 8 L/100km in US MPG?"
+              },
+              "a": {
+                "zh": "235.214583 ÷ 8 ≈ 29.40 MPG US。",
+                "en": "235.214583 ÷ 8 ≈ 29.40 US MPG."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么不能直接乘一个固定数？",
+                "en": "Why can’t I multiply by a fixed number?"
+              },
+              "a": {
+                "zh": "因为两个单位是倒数关系，不是线性比例。",
+                "en": "Because the units are reciprocal, not linear."
+              }
+            },
+            {
+              "q": {
+                "zh": "美国 MPG 和英国 MPG 一样吗？",
+                "en": "Are US and UK MPG the same?"
+              },
+              "a": {
+                "zh": "不一样。英国加仑更大，MPG UK 数值通常更高。",
+                "en": "No. The UK gallon is larger, so UK MPG is usually higher."
+              }
+            }
+          ]
+        },
+        {
+          "id": "l100-to-mpg-uk",
+          "slug": "units/fuel/l100-to-mpg-uk",
+          "from": "l100",
+          "to": "mpg_uk",
+          "zh": "升每百公里到英国 MPG",
+          "en": "L/100km to UK MPG",
+          "aliases": [
+            "英国MPG",
+            "油耗",
+            "L/100km to UK mpg",
+            "英国油耗换算"
+          ],
+          "intro": {
+            "zh": "英国 MPG 使用英制加仑：MPG UK = 282.480936 ÷ (L/100km)。英国 MPG 通常比美国 MPG 高约 20%。",
+            "en": "UK MPG uses the imperial gallon: MPG UK = 282.480936 ÷ (L/100km). UK MPG is usually about 20% higher than US MPG."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "8 L/100km 等于多少英国 MPG？",
+                "en": "What is 8 L/100km in UK MPG?"
+              },
+              "a": {
+                "zh": "282.480936 ÷ 8 ≈ 35.31 MPG UK。",
+                "en": "282.480936 ÷ 8 ≈ 35.31 UK MPG."
+              }
+            },
+            {
+              "q": {
+                "zh": "英国 MPG 为什么比美国高？",
+                "en": "Why is UK MPG higher?"
+              },
+              "a": {
+                "zh": "英制加仑约 4.546 L，比美制加仑大约 20%。",
+                "en": "An imperial gallon is about 4.546 L, roughly 20% larger than a US gallon."
+              }
+            },
+            {
+              "q": {
+                "zh": "哪个油耗指标更直观？",
+                "en": "Which metric is more intuitive?"
+              },
+              "a": {
+                "zh": "L/100km 越低越好；MPG 越高越好。",
+                "en": "Lower L/100km is better; higher MPG is better."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "油耗换算覆盖 L/100km、km/L、美国 MPG 和英国 MPG。它们不是线性比例，而是倒数关系；美国加仑和英国加仑也不同。",
+        "en": "Fuel economy conversion covers L/100km, km/L, US MPG and UK MPG. They are reciprocal, not linear; US and UK gallons also differ."
+      },
+      "notes": {
+        "zh": "MPG US = 235.214583 ÷ (L/100km)；MPG UK = 282.480936 ÷ (L/100km)；km/L = 100 ÷ (L/100km)。实际油耗受路况、车速、载重和驾驶习惯影响。",
+        "en": "MPG US = 235.214583 ÷ (L/100km); MPG UK = 282.480936 ÷ (L/100km); km/L = 100 ÷ (L/100km). Real fuel economy depends on roads, speed, load and driving style."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "L/100km 和 km/L 怎么换算？",
+            "en": "How do L/100km and km/L convert?"
+          },
+          "a": {
+            "zh": "km/L = 100 ÷ (L/100km)。",
+            "en": "km/L = 100 ÷ (L/100km)."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么 L/100km 和 MPG 是倒数？",
+            "en": "Why are L/100km and MPG reciprocal?"
+          },
+          "a": {
+            "zh": "一个用「每百公里耗多少升」，一个用「每加仑跑多少英里」，方向相反。",
+            "en": "One measures fuel per distance; the other measures distance per fuel."
+          }
+        }
+      ],
+      "sources": [
+        "US EPA fuel economy conventions",
+        "UK imperial gallon definition"
+      ]
+    },
+    {
+      "id": "time",
+      "slug": "units/time",
+      "zh": "时间",
+      "en": "Time",
+      "type": "linear",
+      "base": "s",
+      "units": [
+        {
+          "id": "s",
+          "zh": "秒",
+          "en": "second",
+          "symbol": "s",
+          "factor": 1,
+          "aliases": [
+            "秒",
+            "second",
+            "s"
+          ]
+        },
+        {
+          "id": "min",
+          "zh": "分钟",
+          "en": "minute",
+          "symbol": "min",
+          "factor": 60,
+          "aliases": [
+            "分钟",
+            "minute",
+            "min"
+          ]
+        },
+        {
+          "id": "h",
+          "zh": "小时",
+          "en": "hour",
+          "symbol": "h",
+          "factor": 3600,
+          "aliases": [
+            "小时",
+            "hour",
+            "h"
+          ]
+        },
+        {
+          "id": "d",
+          "zh": "天",
+          "en": "day",
+          "symbol": "d",
+          "factor": 86400,
+          "aliases": [
+            "天",
+            "日",
+            "day",
+            "d"
+          ]
+        },
+        {
+          "id": "wk",
+          "zh": "周",
+          "en": "week",
+          "symbol": "wk",
+          "factor": 604800,
+          "aliases": [
+            "周",
+            "星期",
+            "week"
+          ]
+        },
+        {
+          "id": "mo",
+          "zh": "月（平均）",
+          "en": "month (average)",
+          "symbol": "mo",
+          "factor": 2629746,
+          "aliases": [
+            "月",
+            "month"
+          ]
+        },
+        {
+          "id": "yr",
+          "zh": "年（平均）",
+          "en": "year (average)",
+          "symbol": "yr",
+          "factor": 31556952,
+          "aliases": [
+            "年",
+            "year"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "hours-to-minutes",
+          "slug": "units/time/hours-to-minutes",
+          "from": "h",
+          "to": "min",
+          "zh": "小时到分钟",
+          "en": "Hours to Minutes",
+          "aliases": [
+            "小时",
+            "分钟",
+            "hours to minutes",
+            "1小时等于多少分钟"
+          ],
+          "intro": {
+            "zh": "1 小时 = 60 分钟。时间换算是线性比例；月和年是平均长度，不能用于精确日期计算。",
+            "en": "One hour equals 60 minutes. Time conversion is linear; months and years are average lengths and should not be used for exact date arithmetic."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 小时等于多少分钟？",
+                "en": "How many minutes are in an hour?"
+              },
+              "a": {
+                "zh": "1 小时 = 60 分钟。",
+                "en": "1 hour = 60 minutes."
+              }
+            },
+            {
+              "q": {
+                "zh": "2.5 小时是多少分钟？",
+                "en": "What is 2.5 hours in minutes?"
+              },
+              "a": {
+                "zh": "2.5 × 60 = 150 分钟。",
+                "en": "2.5 × 60 = 150 minutes."
+              }
+            },
+            {
+              "q": {
+                "zh": "月和年为什么是平均？",
+                "en": "Why are months and years averages?"
+              },
+              "a": {
+                "zh": "不同月份天数不同，闰年也会变化；精确日期用日期计算器。",
+                "en": "Months have different lengths and leap years vary; use a date calculator for exact dates."
+              }
+            }
+          ]
+        },
+        {
+          "id": "days-to-hours",
+          "slug": "units/time/days-to-hours",
+          "from": "d",
+          "to": "h",
+          "zh": "天到小时",
+          "en": "Days to Hours",
+          "aliases": [
+            "天",
+            "小时",
+            "days to hours",
+            "1天等于多少小时"
+          ],
+          "intro": {
+            "zh": "1 天 = 24 小时。跨时区或夏令时切换可能让某一天不是 24 小时，时间单位换算不处理这些例外。",
+            "en": "One day equals 24 hours. Time-zone changes or daylight saving can make a calendar day not exactly 24 hours; unit conversion does not handle those exceptions."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 天等于多少小时？",
+                "en": "How many hours are in a day?"
+              },
+              "a": {
+                "zh": "1 天 = 24 小时。",
+                "en": "1 day = 24 hours."
+              }
+            },
+            {
+              "q": {
+                "zh": "3 天是多少小时？",
+                "en": "What is 3 days in hours?"
+              },
+              "a": {
+                "zh": "3 × 24 = 72 小时。",
+                "en": "3 × 24 = 72 hours."
+              }
+            },
+            {
+              "q": {
+                "zh": "夏令时那天是 24 小时吗？",
+                "en": "Is a daylight-saving day 24 hours?"
+              },
+              "a": {
+                "zh": "不一定；切换日可能 23 或 25 小时。",
+                "en": "Not always; it can be 23 or 25 hours."
+              }
+            }
+          ]
+        },
+        {
+          "id": "weeks-to-days",
+          "slug": "units/time/weeks-to-days",
+          "from": "wk",
+          "to": "d",
+          "zh": "周到天",
+          "en": "Weeks to Days",
+          "aliases": [
+            "周",
+            "星期",
+            "天",
+            "weeks to days",
+            "1周等于多少天"
+          ],
+          "intro": {
+            "zh": "1 周 = 7 天。周是人为划分的时间单位，不同地区一周的第一天可能不同；ISO 标准以周一为一周第一天。",
+            "en": "One week equals 7 days. Weeks are a human-defined unit, and the first day of the week varies by region; ISO standards start weeks on Monday."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 周等于多少天？",
+                "en": "How many days are in a week?"
+              },
+              "a": {
+                "zh": "1 周 = 7 天。",
+                "en": "1 week = 7 days."
+              }
+            },
+            {
+              "q": {
+                "zh": "52 周是多少天？",
+                "en": "What is 52 weeks in days?"
+              },
+              "a": {
+                "zh": "52 × 7 = 364 天，接近但不等于一整年。",
+                "en": "52 × 7 = 364 days, close to but not equal to a year."
+              }
+            },
+            {
+              "q": {
+                "zh": "一周从周几开始？",
+                "en": "Which day starts a week?"
+              },
+              "a": {
+                "zh": "中国习惯周一，美国常从周日；ISO 标准为周一。",
+                "en": "China commonly uses Monday, the US often Sunday, and ISO uses Monday."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "时间换算覆盖秒、分、时、天、周和平均月/年。月和年是平均长度，不适合精确日期加减。",
+        "en": "Time conversion covers seconds, minutes, hours, days, weeks and average months/years. Average months and years are not suitable for exact date arithmetic."
+      },
+      "notes": {
+        "zh": "1 天 = 24 小时；1 周 = 7 天；平均月约 30.436875 天；平均年 365.2425 天。精确日期差、工作日和时区请用日期工具。",
+        "en": "1 day = 24 hours; 1 week = 7 days; an average month is about 30.436875 days; an average year is 365.2425 days. Use date tools for exact differences, workdays and time zones."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 年等于多少天？",
+            "en": "How many days are in a year?"
+          },
+          "a": {
+            "zh": "平均 365.2425 天；平年 365 天，闰年 366 天。",
+            "en": "On average 365.2425; 365 in a common year and 366 in a leap year."
+          }
+        },
+        {
+          "q": {
+            "zh": "1 个月等于多少天？",
+            "en": "How many days are in a month?"
+          },
+          "a": {
+            "zh": "不固定，28–31 天；平均约 30.44 天。",
+            "en": "It varies from 28 to 31 days; the average is about 30.44."
+          }
+        }
+      ],
+      "sources": [
+        "SI Brochure (BIPM)",
+        "ISO 80000-3"
+      ]
+    },
+    {
+      "id": "data",
+      "slug": "units/data",
+      "zh": "数据存储",
+      "en": "Data Storage",
+      "type": "linear",
+      "base": "bit",
+      "units": [
+        {
+          "id": "bit",
+          "zh": "比特",
+          "en": "bit",
+          "symbol": "bit",
+          "factor": 1,
+          "aliases": [
+            "比特",
+            "bit",
+            "b"
+          ]
+        },
+        {
+          "id": "byte",
+          "zh": "字节",
+          "en": "byte",
+          "symbol": "B",
+          "factor": 8,
+          "aliases": [
+            "字节",
+            "byte",
+            "B"
+          ]
+        },
+        {
+          "id": "kb",
+          "zh": "千字节（SI）",
+          "en": "kilobyte (SI)",
+          "symbol": "KB",
+          "factor": 8000,
+          "aliases": [
+            "千字节",
+            "KB",
+            "kilobyte"
+          ]
+        },
+        {
+          "id": "kib",
+          "zh": "千二进制字节",
+          "en": "kibibyte",
+          "symbol": "KiB",
+          "factor": 8192,
+          "aliases": [
+            "KiB",
+            "kibibyte"
+          ]
+        },
+        {
+          "id": "mb",
+          "zh": "兆字节（SI）",
+          "en": "megabyte (SI)",
+          "symbol": "MB",
+          "factor": 8000000,
+          "aliases": [
+            "兆字节",
+            "MB",
+            "megabyte"
+          ]
+        },
+        {
+          "id": "mib",
+          "zh": "兆二进制字节",
+          "en": "mebibyte",
+          "symbol": "MiB",
+          "factor": 8388608,
+          "aliases": [
+            "MiB",
+            "mebibyte"
+          ]
+        },
+        {
+          "id": "gb",
+          "zh": "吉字节（SI）",
+          "en": "gigabyte (SI)",
+          "symbol": "GB",
+          "factor": 8000000000,
+          "aliases": [
+            "吉字节",
+            "GB",
+            "gigabyte"
+          ]
+        },
+        {
+          "id": "gib",
+          "zh": "吉二进制字节",
+          "en": "gibibyte",
+          "symbol": "GiB",
+          "factor": 8589934592,
+          "aliases": [
+            "GiB",
+            "gibibyte"
+          ]
+        },
+        {
+          "id": "tb",
+          "zh": "太字节（SI）",
+          "en": "terabyte (SI)",
+          "symbol": "TB",
+          "factor": 8000000000000,
+          "aliases": [
+            "太字节",
+            "TB",
+            "terabyte"
+          ]
+        },
+        {
+          "id": "tib",
+          "zh": "太二进制字节",
+          "en": "tebibyte",
+          "symbol": "TiB",
+          "factor": 8796093022208,
+          "aliases": [
+            "TiB",
+            "tebibyte"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "mb-to-mib",
+          "slug": "units/data/mb-to-mib",
+          "from": "mb",
+          "to": "mib",
+          "zh": "兆字节到兆二进制字节",
+          "en": "Megabytes to Mebibytes",
+          "aliases": [
+            "MB",
+            "MiB",
+            "mb to mib",
+            "MB和MiB区别"
+          ],
+          "intro": {
+            "zh": "1 MB（SI，10^6 字节）= 0.953674 MiB（2^20 字节）。硬盘厂商标 MB/GB，操作系统可能显示 MiB/GiB，所以「标称容量」和「实际显示」会有差异。",
+            "en": "1 MB (SI, 10^6 bytes) equals 0.953674 MiB (2^20 bytes). Drive makers use MB/GB; operating systems may show MiB/GiB, which explains the difference between advertised and displayed capacity."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 MB 等于多少 MiB？",
+                "en": "How many MiB are in 1 MB?"
+              },
+              "a": {
+                "zh": "1 MB = 0.953674 MiB。",
+                "en": "1 MB = 0.953674 MiB."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么硬盘容量变小了？",
+                "en": "Why does my drive show less capacity?"
+              },
+              "a": {
+                "zh": "厂商标称用十进制，系统可能用二进制显示，单位口径不同。",
+                "en": "Vendors use decimal units while systems may display binary units."
+              }
+            },
+            {
+              "q": {
+                "zh": "MB 和 Mb 一样吗？",
+                "en": "Are MB and Mb the same?"
+              },
+              "a": {
+                "zh": "不一样。B 是字节，b 是比特；1 字节 = 8 比特。",
+                "en": "No. B is byte and b is bit; 1 byte = 8 bits."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gb-to-gib",
+          "slug": "units/data/gb-to-gib",
+          "from": "gb",
+          "to": "gib",
+          "zh": "吉字节到吉二进制字节",
+          "en": "Gigabytes to Gibibytes",
+          "aliases": [
+            "GB",
+            "GiB",
+            "gb to gib",
+            "GB和GiB区别"
+          ],
+          "intro": {
+            "zh": "1 GB（SI）= 0.931323 GiB。内存和部分系统常用 GiB，网络和硬盘标称常用 GB；换算时先确认是 1000 还是 1024 进制。",
+            "en": "1 GB (SI) equals 0.931323 GiB. Memory and some systems use GiB; networks and drive labels use GB. Check whether the base is 1,000 or 1,024."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 GB 等于多少 GiB？",
+                "en": "How many GiB are in 1 GB?"
+              },
+              "a": {
+                "zh": "1 GB ≈ 0.9313 GiB。",
+                "en": "1 GB ≈ 0.9313 GiB."
+              }
+            },
+            {
+              "q": {
+                "zh": "1024 MB 是 1 GB 吗？",
+                "en": "Is 1,024 MB equal to 1 GB?"
+              },
+              "a": {
+                "zh": "按二进制约 1 GiB；按 SI 1 GB = 1000 MB。",
+                "en": "That is about 1 GiB in binary; in SI, 1 GB = 1,000 MB."
+              }
+            },
+            {
+              "q": {
+                "zh": "网速 Mbps 和 MB/s 怎么换算？",
+                "en": "How do Mbps and MB/s convert?"
+              },
+              "a": {
+                "zh": "1 MB/s = 8 Mbps；除以 8 即可。",
+                "en": "1 MB/s = 8 Mbps; divide or multiply by 8."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gb-to-mb",
+          "slug": "units/data/gb-to-mb",
+          "from": "gb",
+          "to": "mb",
+          "zh": "吉字节到兆字节",
+          "en": "Gigabytes to Megabytes",
+          "aliases": [
+            "GB",
+            "MB",
+            "gb to mb",
+            "1GB等于多少MB"
+          ],
+          "intro": {
+            "zh": "1 GB（SI）= 1000 MB。硬盘、手机流量和网络标称通常用十进制；操作系统可能按 1024 进制显示 GiB/MiB，所以“标称 128 GB”在系统里可能显示约 119 GiB。",
+            "en": "One GB (SI) equals 1,000 MB. Drive, data-plan and network labels usually use decimal units; operating systems may display binary GiB/MiB, so a “128 GB” device may show about 119 GiB."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 GB 等于多少 MB？",
+                "en": "How many MB are in 1 GB?"
+              },
+              "a": {
+                "zh": "1 GB = 1000 MB（SI）。",
+                "en": "1 GB = 1,000 MB (SI)."
+              }
+            },
+            {
+              "q": {
+                "zh": "128 GB 是多少 MB？",
+                "en": "What is 128 GB in MB?"
+              },
+              "a": {
+                "zh": "128 × 1000 = 128,000 MB。",
+                "en": "128 × 1,000 = 128,000 MB."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么系统显示的容量更小？",
+                "en": "Why does the system show less capacity?"
+              },
+              "a": {
+                "zh": "系统可能用 GiB（1024 进制）显示，128 GB ≈ 119.2 GiB。",
+                "en": "It may use GiB (base 1024); 128 GB ≈ 119.2 GiB."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "数据存储换算覆盖 bit、byte、KB/KiB、MB/MiB、GB/GiB、TB/TiB。SI 用 1000 进制，IEC 用 1024 进制；两者不能混用。",
+        "en": "Data storage conversion covers bit, byte, KB/KiB, MB/MiB, GB/GiB and TB/TiB. SI uses powers of 1,000; IEC uses powers of 1,024."
+      },
+      "notes": {
+        "zh": "1 byte = 8 bit；1 KB = 1000 B；1 KiB = 1024 B；1 MB = 1000 KB；1 MiB = 1024 KiB。网络速率常用 Mbps（兆比特每秒），文件大小常用 MB（兆字节）。",
+        "en": "1 byte = 8 bits; 1 KB = 1,000 B; 1 KiB = 1,024 B; 1 MB = 1,000 KB; 1 MiB = 1,024 KiB. Network speeds use Mbps (megabits per second); file sizes use MB (megabytes)."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "KB 和 KiB 哪个大？",
+            "en": "Which is larger, KB or KiB?"
+          },
+          "a": {
+            "zh": "1 KiB = 1024 B，比 1 KB（1000 B）大 2.4%。",
+            "en": "1 KiB = 1,024 B, 2.4% larger than 1 KB (1,000 B)."
+          }
+        },
+        {
+          "q": {
+            "zh": "Mbps 和 MB/s 怎么区分？",
+            "en": "How do Mbps and MB/s differ?"
+          },
+          "a": {
+            "zh": "小写 b 是比特，大写 B 是字节；1 MB/s = 8 Mbps。",
+            "en": "Lowercase b is bit; uppercase B is byte. 1 MB/s = 8 Mbps."
+          }
+        }
+      ],
+      "sources": [
+        "IEC 80000-13",
+        "SI Brochure (BIPM)"
+      ]
+    },
+    {
+      "id": "angle",
+      "slug": "units/angle",
+      "zh": "角度",
+      "en": "Angle",
+      "type": "linear",
+      "base": "rad",
+      "units": [
+        {
+          "id": "deg",
+          "zh": "度",
+          "en": "degree",
+          "symbol": "°",
+          "factor": 0.017453292519943295,
+          "aliases": [
+            "度",
+            "degree",
+            "deg",
+            "°"
+          ]
+        },
+        {
+          "id": "rad",
+          "zh": "弧度",
+          "en": "radian",
+          "symbol": "rad",
+          "factor": 1,
+          "aliases": [
+            "弧度",
+            "radian",
+            "rad"
+          ]
+        },
+        {
+          "id": "grad",
+          "zh": "百分度",
+          "en": "gradian",
+          "symbol": "grad",
+          "factor": 0.015707963267948967,
+          "aliases": [
+            "百分度",
+            "gradian",
+            "grad"
+          ]
+        },
+        {
+          "id": "arcmin",
+          "zh": "角分",
+          "en": "arcminute",
+          "symbol": "′",
+          "factor": 0.0002908882086657216,
+          "aliases": [
+            "角分",
+            "arcminute",
+            "arcmin"
+          ]
+        },
+        {
+          "id": "arcsec",
+          "zh": "角秒",
+          "en": "arcsecond",
+          "symbol": "″",
+          "factor": 0.00000484813681109536,
+          "aliases": [
+            "角秒",
+            "arcsecond",
+            "arcsec"
+          ]
+        },
+        {
+          "id": "turn",
+          "zh": "转",
+          "en": "turn",
+          "symbol": "turn",
+          "factor": 6.283185307179586,
+          "aliases": [
+            "转",
+            "圈",
+            "turn",
+            "revolution"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "degree-to-radian",
+          "slug": "units/angle/degree-to-radian",
+          "from": "deg",
+          "to": "rad",
+          "zh": "度到弧度",
+          "en": "Degrees to Radians",
+          "aliases": [
+            "度",
+            "弧度",
+            "degree to radian",
+            "1度等于多少弧度"
+          ],
+          "intro": {
+            "zh": "1 度 = π/180 ≈ 0.0174533 弧度。弧度和度都是角度单位，编程和物理常用弧度，日常和导航常用度。",
+            "en": "One degree equals π/180, about 0.0174533 radians. Radians are common in programming and physics, while degrees are used in daily life and navigation."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 度等于多少弧度？",
+                "en": "How many radians are in 1 degree?"
+              },
+              "a": {
+                "zh": "1° ≈ 0.0174533 rad。",
+                "en": "1° ≈ 0.0174533 rad."
+              }
+            },
+            {
+              "q": {
+                "zh": "180 度是多少弧度？",
+                "en": "What is 180 degrees in radians?"
+              },
+              "a": {
+                "zh": "180° = π ≈ 3.14159 rad。",
+                "en": "180° = π ≈ 3.14159 rad."
+              }
+            },
+            {
+              "q": {
+                "zh": "编程为什么要用弧度？",
+                "en": "Why use radians in programming?"
+              },
+              "a": {
+                "zh": "三角函数和微积分公式通常以弧度定义，直接用度需要先转换。",
+                "en": "Trigonometric and calculus formulas are usually defined in radians."
+              }
+            }
+          ]
+        },
+        {
+          "id": "turn-to-degree",
+          "slug": "units/angle/turn-to-degree",
+          "from": "turn",
+          "to": "deg",
+          "zh": "转到度",
+          "en": "Turns to Degrees",
+          "aliases": [
+            "转",
+            "圈",
+            "度",
+            "turn to degree",
+            "1圈等于多少度"
+          ],
+          "intro": {
+            "zh": "1 转（一整圈）= 360 度 = 2π 弧度。转常用于电机、车轮和旋转计数；导航和几何更常用度。",
+            "en": "One turn equals 360 degrees or 2π radians. Turns are common for motors, wheels and rotation counts; degrees are used in navigation and geometry."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 转等于多少度？",
+                "en": "How many degrees are in a turn?"
+              },
+              "a": {
+                "zh": "1 转 = 360°。",
+                "en": "1 turn = 360°."
+              }
+            },
+            {
+              "q": {
+                "zh": "1 转等于多少弧度？",
+                "en": "How many radians are in a turn?"
+              },
+              "a": {
+                "zh": "1 转 = 2π ≈ 6.28319 rad。",
+                "en": "1 turn = 2π ≈ 6.28319 rad."
+              }
+            },
+            {
+              "q": {
+                "zh": "半圈是多少度？",
+                "en": "What is half a turn in degrees?"
+              },
+              "a": {
+                "zh": "半圈 = 180°。",
+                "en": "Half a turn = 180°."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "角度换算覆盖度、弧度、百分度、角分、角秒和转。三角函数和编程常用弧度，导航和日常常用度，天文测量常用角分和角秒。",
+        "en": "Angle conversion covers degrees, radians, gradians, arcminutes, arcseconds and turns. Trigonometry and programming use radians, daily life and navigation use degrees, and astronomy uses arcminutes and arcseconds."
+      },
+      "notes": {
+        "zh": "180° = π rad；1° = 60 角分 = 3600 角秒；1 转 = 360°。百分度把一圈分为 400 份，工程测量中偶尔使用。不同单位不能直接相加，先换算成同一单位。",
+        "en": "180° = π rad; 1° = 60 arcminutes = 3,600 arcseconds; 1 turn = 360°. Gradians divide a circle into 400 parts and appear in some surveying. Convert to one unit before adding angles."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "角度和弧度怎么选？",
+            "en": "Should I use degrees or radians?"
+          },
+          "a": {
+            "zh": "数学公式和代码多用弧度，日常和导航多用度。",
+            "en": "Formulas and code often use radians; daily life and navigation use degrees."
+          }
+        },
+        {
+          "q": {
+            "zh": "角分和分钟一样吗？",
+            "en": "Is an arcminute the same as a minute?"
+          },
+          "a": {
+            "zh": "不一样。角分是 1/60 度，分钟是时间单位。",
+            "en": "No. An arcminute is 1/60 degree; a minute is time."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 80000-3",
+        "SI Brochure (BIPM)"
+      ]
+    },
+    {
+      "id": "density",
+      "slug": "units/density",
+      "zh": "密度",
+      "en": "Density",
+      "type": "linear",
+      "base": "kgm3",
+      "units": [
+        {
+          "id": "kgm3",
+          "zh": "千克每立方米",
+          "en": "kilogram per cubic meter",
+          "symbol": "kg/m³",
+          "factor": 1,
+          "aliases": [
+            "千克每立方米",
+            "kg/m3"
+          ]
+        },
+        {
+          "id": "gcm3",
+          "zh": "克每立方厘米",
+          "en": "gram per cubic centimeter",
+          "symbol": "g/cm³",
+          "factor": 1000,
+          "aliases": [
+            "克每立方厘米",
+            "g/cm3"
+          ]
+        },
+        {
+          "id": "gl",
+          "zh": "克每升",
+          "en": "gram per liter",
+          "symbol": "g/L",
+          "factor": 1,
+          "aliases": [
+            "克每升",
+            "g/L"
+          ]
+        },
+        {
+          "id": "kgl",
+          "zh": "千克每升",
+          "en": "kilogram per liter",
+          "symbol": "kg/L",
+          "factor": 1000,
+          "aliases": [
+            "千克每升",
+            "kg/L"
+          ]
+        },
+        {
+          "id": "lbft3",
+          "zh": "磅每立方英尺",
+          "en": "pound per cubic foot",
+          "symbol": "lb/ft³",
+          "factor": 16.01846337396,
+          "aliases": [
+            "磅每立方英尺",
+            "lb/ft3"
+          ]
+        },
+        {
+          "id": "lbin3",
+          "zh": "磅每立方英寸",
+          "en": "pound per cubic inch",
+          "symbol": "lb/in³",
+          "factor": 27679.9047102,
+          "aliases": [
+            "磅每立方英寸",
+            "lb/in3"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "gcm3-to-kgm3",
+          "slug": "units/density/gcm3-to-kgm3",
+          "from": "gcm3",
+          "to": "kgm3",
+          "zh": "克每立方厘米到千克每立方米",
+          "en": "g/cm³ to kg/m³",
+          "aliases": [
+            "密度",
+            "g/cm3",
+            "kg/m3",
+            "1g/cm3等于多少kg/m3"
+          ],
+          "intro": {
+            "zh": "1 g/cm³ = 1000 kg/m³。水的密度约为 1 g/cm³；金属、木材和液体常用不同密度单位表示。",
+            "en": "One g/cm³ equals 1,000 kg/m³. Water is about 1 g/cm³; metals, wood and liquids use different density units."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 g/cm³ 等于多少 kg/m³？",
+                "en": "How many kg/m³ are in 1 g/cm³?"
+              },
+              "a": {
+                "zh": "1 g/cm³ = 1000 kg/m³。",
+                "en": "1 g/cm³ = 1,000 kg/m³."
+              }
+            },
+            {
+              "q": {
+                "zh": "水的密度是多少？",
+                "en": "What is the density of water?"
+              },
+              "a": {
+                "zh": "约 1 g/cm³ = 1000 kg/m³（4°C 左右）。",
+                "en": "About 1 g/cm³ = 1,000 kg/m³ near 4°C."
+              }
+            },
+            {
+              "q": {
+                "zh": "密度和比重一样吗？",
+                "en": "Is density the same as specific gravity?"
+              },
+              "a": {
+                "zh": "不完全一样。比重是相对于参考物质（通常水）的无量纲比值。",
+                "en": "No. Specific gravity is a dimensionless ratio to a reference, usually water."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lbft3-to-kgm3",
+          "slug": "units/density/lbft3-to-kgm3",
+          "from": "lbft3",
+          "to": "kgm3",
+          "zh": "磅每立方英尺到千克每立方米",
+          "en": "lb/ft³ to kg/m³",
+          "aliases": [
+            "密度",
+            "lb/ft3",
+            "kg/m3",
+            "1lb/ft3等于多少kg/m3"
+          ],
+          "intro": {
+            "zh": "1 lb/ft³ ≈ 16.0185 kg/m³。英制密度常用于美国工程和材料规格；公制工程多用 kg/m³。",
+            "en": "One lb/ft³ is about 16.0185 kg/m³. Imperial density is common in US engineering and material specs; metric work uses kg/m³."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 lb/ft³ 等于多少 kg/m³？",
+                "en": "How many kg/m³ are in 1 lb/ft³?"
+              },
+              "a": {
+                "zh": "1 lb/ft³ ≈ 16.0185 kg/m³。",
+                "en": "1 lb/ft³ ≈ 16.0185 kg/m³."
+              }
+            },
+            {
+              "q": {
+                "zh": "水的密度用英制是多少？",
+                "en": "What is water density in imperial units?"
+              },
+              "a": {
+                "zh": "约 62.4 lb/ft³。",
+                "en": "About 62.4 lb/ft³."
+              }
+            },
+            {
+              "q": {
+                "zh": "为什么换算系数不是整数？",
+                "en": "Why is the factor not an integer?"
+              },
+              "a": {
+                "zh": "因为磅和英尺都不是十进制单位，换算系数是精确但非整数的值。",
+                "en": "Pounds and feet are not decimal units, so the factor is exact but not round."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "密度换算覆盖 kg/m³、g/cm³、g/L、kg/L、lb/ft³ 和 lb/in³。材料、液体和工程规格使用的单位不同，换算后再比较。",
+        "en": "Density conversion covers kg/m³, g/cm³, g/L, kg/L, lb/ft³ and lb/in³. Materials, liquids and engineering specs use different units, so convert before comparing."
+      },
+      "notes": {
+        "zh": "1 g/cm³ = 1000 kg/m³；1 kg/L = 1000 kg/m³；1 lb/ft³ ≈ 16.0185 kg/m³。密度随温度和压力变化，气体尤其明显；标签上的密度通常注明温度。",
+        "en": "1 g/cm³ = 1,000 kg/m³; 1 kg/L = 1,000 kg/m³; 1 lb/ft³ ≈ 16.0185 kg/m³. Density changes with temperature and pressure, especially for gases; labels usually state the temperature."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "密度和重量怎么换算？",
+            "en": "How do density and weight relate?"
+          },
+          "a": {
+            "zh": "质量 = 密度 × 体积；还需要体积单位一致。",
+            "en": "Mass = density × volume, with consistent units."
+          }
+        },
+        {
+          "q": {
+            "zh": "气体密度为什么变化大？",
+            "en": "Why does gas density vary?"
+          },
+          "a": {
+            "zh": "气体可压缩，温度和压力变化会显著改变密度。",
+            "en": "Gases are compressible, so temperature and pressure strongly affect density."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 80000-4",
+        "NIST SP 811"
+      ]
+    },
+    {
+      "id": "force",
+      "slug": "units/force",
+      "zh": "力",
+      "en": "Force",
+      "type": "linear",
+      "base": "n",
+      "units": [
+        {
+          "id": "n",
+          "zh": "牛顿",
+          "en": "newton",
+          "symbol": "N",
+          "factor": 1,
+          "aliases": [
+            "牛顿",
+            "newton",
+            "N"
+          ]
+        },
+        {
+          "id": "kn",
+          "zh": "千牛",
+          "en": "kilonewton",
+          "symbol": "kN",
+          "factor": 1000,
+          "aliases": [
+            "千牛",
+            "kilonewton",
+            "kN"
+          ]
+        },
+        {
+          "id": "kgf",
+          "zh": "公斤力",
+          "en": "kilogram-force",
+          "symbol": "kgf",
+          "factor": 9.80665,
+          "aliases": [
+            "公斤力",
+            "千克力",
+            "kgf"
+          ]
+        },
+        {
+          "id": "lbf",
+          "zh": "磅力",
+          "en": "pound-force",
+          "symbol": "lbf",
+          "factor": 4.4482216152605,
+          "aliases": [
+            "磅力",
+            "lbf",
+            "pound force"
+          ]
+        },
+        {
+          "id": "dyn",
+          "zh": "达因",
+          "en": "dyne",
+          "symbol": "dyn",
+          "factor": 0.00001,
+          "aliases": [
+            "达因",
+            "dyne",
+            "dyn"
+          ]
+        },
+        {
+          "id": "tonf",
+          "zh": "公吨力",
+          "en": "tonne-force",
+          "symbol": "tf",
+          "factor": 9806.65,
+          "aliases": [
+            "公吨力",
+            "tonne force",
+            "tf"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "kgf-to-newton",
+          "slug": "units/force/kgf-to-newton",
+          "from": "kgf",
+          "to": "n",
+          "zh": "公斤力到牛顿",
+          "en": "Kilogram-force to Newtons",
+          "aliases": [
+            "公斤力",
+            "牛顿",
+            "kgf to newton",
+            "1公斤力等于多少牛顿"
+          ],
+          "intro": {
+            "zh": "1 公斤力 = 9.80665 牛顿，即 1 kg 质量在标准重力下的重量。公斤力是工程习惯单位，牛顿是国际单位制力的单位。",
+            "en": "One kilogram-force equals 9.80665 newtons, the weight of 1 kg under standard gravity. Kilogram-force is an engineering customary unit; the newton is the SI unit of force."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 kgf 等于多少 N？",
+                "en": "How many newtons are in 1 kgf?"
+              },
+              "a": {
+                "zh": "1 kgf = 9.80665 N。",
+                "en": "1 kgf = 9.80665 N."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 kgf 是多少 N？",
+                "en": "What is 10 kgf in newtons?"
+              },
+              "a": {
+                "zh": "10 × 9.80665 = 98.0665 N。",
+                "en": "10 × 9.80665 = 98.0665 N."
+              }
+            },
+            {
+              "q": {
+                "zh": "kgf 和 kg 一样吗？",
+                "en": "Are kgf and kg the same?"
+              },
+              "a": {
+                "zh": "不一样。kg 是质量，kgf 是力；在地球表面 1 kgf 约等于 9.8 N。",
+                "en": "No. kg is mass and kgf is force; 1 kgf is about 9.8 N on Earth."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lbf-to-newton",
+          "slug": "units/force/lbf-to-newton",
+          "from": "lbf",
+          "to": "n",
+          "zh": "磅力到牛顿",
+          "en": "Pound-force to Newtons",
+          "aliases": [
+            "磅力",
+            "牛顿",
+            "lbf to newton",
+            "1磅力等于多少牛顿"
+          ],
+          "intro": {
+            "zh": "1 磅力 ≈ 4.44822 牛顿。磅力用于美国和部分英制工程规格，牛顿用于国际单位制。注意磅（lb）是质量，磅力（lbf）是力。",
+            "en": "One pound-force is about 4.44822 newtons. Pound-force appears in US and some imperial engineering specs; newtons are SI. Note that pound (lb) is mass and pound-force (lbf) is force."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 lbf 等于多少 N？",
+                "en": "How many newtons are in 1 lbf?"
+              },
+              "a": {
+                "zh": "1 lbf ≈ 4.44822 N。",
+                "en": "1 lbf ≈ 4.44822 N."
+              }
+            },
+            {
+              "q": {
+                "zh": "lbf 和 lb 一样吗？",
+                "en": "Are lbf and lb the same?"
+              },
+              "a": {
+                "zh": "不一样。lb 是质量单位，lbf 是力单位。",
+                "en": "No. lb is mass; lbf is force."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 lbf 是多少 N？",
+                "en": "What is 100 lbf in newtons?"
+              },
+              "a": {
+                "zh": "100 × 4.44822 ≈ 444.82 N。",
+                "en": "100 × 4.44822 ≈ 444.82 N."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "力换算覆盖牛顿、千牛、公斤力、磅力、达因和公吨力。机械、结构和材料规格可能使用不同单位，计算前先统一。",
+        "en": "Force conversion covers newtons, kilonewtons, kilogram-force, pound-force, dynes and tonne-force. Mechanical, structural and material specs may use different units, so convert first."
+      },
+      "notes": {
+        "zh": "1 kgf = 9.80665 N；1 lbf ≈ 4.44822 N；1 dyn = 10⁻⁵ N；1 tf = 9806.65 N。公斤力和公吨力依赖标准重力，离开地球表面后不再等同于质量。",
+        "en": "1 kgf = 9.80665 N; 1 lbf ≈ 4.44822 N; 1 dyn = 10⁻⁵ N; 1 tf = 9806.65 N. Kilogram-force and tonne-force rely on standard gravity and are not equivalent to mass away from Earth."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "力和重量有什么区别？",
+            "en": "How are force and weight different?"
+          },
+          "a": {
+            "zh": "重量是重力作用在质量上的力，单位是牛顿；质量单位是千克。",
+            "en": "Weight is the force of gravity on mass, measured in newtons; mass is in kilograms."
+          }
+        },
+        {
+          "q": {
+            "zh": "结构计算常用什么单位？",
+            "en": "Which units are used in structures?"
+          },
+          "a": {
+            "zh": "国际项目常用 kN 和 N，美国项目可能用 lbf 和 kip。",
+            "en": "International projects use kN and N; US projects may use lbf and kip."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 80000-4",
+        "NIST SP 811"
+      ]
+    },
+    {
+      "id": "torque",
+      "slug": "units/torque",
+      "zh": "力矩",
+      "en": "Torque",
+      "type": "linear",
+      "base": "nm",
+      "units": [
+        {
+          "id": "nm",
+          "zh": "牛顿米",
+          "en": "newton-meter",
+          "symbol": "N·m",
+          "factor": 1,
+          "aliases": [
+            "牛顿米",
+            "牛米",
+            "N·m",
+            "Nm"
+          ]
+        },
+        {
+          "id": "kgfm",
+          "zh": "公斤力米",
+          "en": "kilogram-force meter",
+          "symbol": "kgf·m",
+          "factor": 9.80665,
+          "aliases": [
+            "公斤力米",
+            "kgf·m"
+          ]
+        },
+        {
+          "id": "lbfft",
+          "zh": "磅力英尺",
+          "en": "pound-force foot",
+          "symbol": "lbf·ft",
+          "factor": 1.3558179483314,
+          "aliases": [
+            "磅力英尺",
+            "lbf·ft",
+            "lb-ft"
+          ]
+        },
+        {
+          "id": "lbfin",
+          "zh": "磅力英寸",
+          "en": "pound-force inch",
+          "symbol": "lbf·in",
+          "factor": 0.112984829027,
+          "aliases": [
+            "磅力英寸",
+            "lbf·in",
+            "lb-in"
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "id": "newton-meter-to-kgf-meter",
+          "slug": "units/torque/newton-meter-to-kgf-meter",
+          "from": "nm",
+          "to": "kgfm",
+          "zh": "牛顿米到公斤力米",
+          "en": "Newton-meters to kgf·m",
+          "aliases": [
+            "力矩",
+            "牛米",
+            "公斤力米",
+            "Nm to kgf m",
+            "1牛米等于多少公斤力米"
+          ],
+          "intro": {
+            "zh": "1 牛顿米 ≈ 0.101972 公斤力米。公斤力米是工程习惯单位，牛顿米是国际单位制力矩单位。",
+            "en": "One newton-meter is about 0.101972 kgf·m. Kilogram-force meter is an engineering customary unit; the newton-meter is SI torque."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 N·m 等于多少 kgf·m？",
+                "en": "How many kgf·m are in 1 N·m?"
+              },
+              "a": {
+                "zh": "1 N·m ≈ 0.101972 kgf·m。",
+                "en": "1 N·m ≈ 0.101972 kgf·m."
+              }
+            },
+            {
+              "q": {
+                "zh": "10 N·m 是多少 kgf·m？",
+                "en": "What is 10 N·m in kgf·m?"
+              },
+              "a": {
+                "zh": "10 × 0.101972 ≈ 1.01972 kgf·m。",
+                "en": "10 × 0.101972 ≈ 1.01972 kgf·m."
+              }
+            },
+            {
+              "q": {
+                "zh": "力矩和功一样吗？",
+                "en": "Are torque and work the same?"
+              },
+              "a": {
+                "zh": "单位量纲相似，但力矩是力×力臂，功是力×位移，物理意义不同。",
+                "en": "They share dimensions, but torque is force × lever arm and work is force × displacement."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pound-foot-to-newton-meter",
+          "slug": "units/torque/pound-foot-to-newton-meter",
+          "from": "lbfft",
+          "to": "nm",
+          "zh": "磅力英尺到牛顿米",
+          "en": "lbf·ft to Newton-meters",
+          "aliases": [
+            "力矩",
+            "磅力英尺",
+            "牛顿米",
+            "lb ft to Nm",
+            "1磅英尺等于多少牛米"
+          ],
+          "intro": {
+            "zh": "1 磅力英尺 ≈ 1.35582 牛顿米。汽车扭矩参数在美国常用 lb·ft，在欧洲常用 N·m，比较车型时需要换算。",
+            "en": "One lbf·ft is about 1.35582 N·m. US car specs often use lb·ft, while European specs use N·m; convert before comparing."
+          },
+          "faq": [
+            {
+              "q": {
+                "zh": "1 lb·ft 等于多少 N·m？",
+                "en": "How many N·m are in 1 lb·ft?"
+              },
+              "a": {
+                "zh": "1 lb·ft ≈ 1.35582 N·m。",
+                "en": "1 lb·ft ≈ 1.35582 N·m."
+              }
+            },
+            {
+              "q": {
+                "zh": "100 lb·ft 是多少 N·m？",
+                "en": "What is 100 lb·ft in N·m?"
+              },
+              "a": {
+                "zh": "100 × 1.35582 ≈ 135.58 N·m。",
+                "en": "100 × 1.35582 ≈ 135.58 N·m."
+              }
+            },
+            {
+              "q": {
+                "zh": "lb·ft 和 lb·in 怎么换算？",
+                "en": "How do lb·ft and lb·in convert?"
+              },
+              "a": {
+                "zh": "1 lb·ft = 12 lb·in。",
+                "en": "1 lb·ft = 12 lb·in."
+              }
+            }
+          ]
+        }
+      ],
+      "intro": {
+        "zh": "力矩换算覆盖牛顿米、公斤力米、磅力英尺和磅力英寸。汽车、机械装配和工程规格常用不同单位，拧紧螺栓前务必统一。",
+        "en": "Torque conversion covers newton-meters, kgf·m, lbf·ft and lbf·in. Cars, mechanical assembly and engineering specs use different units; unify them before tightening bolts."
+      },
+      "notes": {
+        "zh": "1 kgf·m = 9.80665 N·m；1 lbf·ft ≈ 1.35582 N·m；1 lbf·in ≈ 0.112985 N·m。力矩单位不是能量单位，不能与焦耳直接互换。",
+        "en": "1 kgf·m = 9.80665 N·m; 1 lbf·ft ≈ 1.35582 N·m; 1 lbf·in ≈ 0.112985 N·m. Torque units are not energy units and are not directly interchangeable with joules."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "汽车扭矩用哪个单位？",
+            "en": "Which torque unit do cars use?"
+          },
+          "a": {
+            "zh": "欧洲常用 N·m，美国常用 lb·ft。",
+            "en": "Europe uses N·m; the US uses lb·ft."
+          }
+        },
+        {
+          "q": {
+            "zh": "拧紧螺栓看扭矩还是角度？",
+            "en": "Should I use torque or angle for bolts?"
+          },
+          "a": {
+            "zh": "看厂家规范，有些螺栓要求扭矩+角度。",
+            "en": "Follow the manufacturer; some bolts require torque plus angle."
+          }
+        }
+      ],
+      "sources": [
+        "ISO 80000-4",
+        "NIST SP 811"
+      ]
+    }
+  ]
+}

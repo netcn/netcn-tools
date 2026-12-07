@@ -1,0 +1,430 @@
+{
+  "tools": [
+    {
+      "id": "pdf-merge",
+      "slug": "files/pdf-merge",
+      "zh": "PDF 合并",
+      "en": "PDF Merge",
+      "aliases": [
+        "PDF合并",
+        "合并PDF",
+        "拼接PDF",
+        "merge PDF",
+        "combine PDF"
+      ],
+      "desc": {
+        "zh": "在浏览器本地按顺序合并多个 PDF，文件不上传。",
+        "en": "Merge multiple PDFs in order locally in your browser; files are never uploaded."
+      },
+      "intro": {
+        "zh": "选择多个 PDF，调整顺序后合并成一个文件并下载。合并由浏览器本地完成，文件不会上传；适合整理合同、发票、扫描件和报告。",
+        "en": "Choose multiple PDFs, reorder them and merge into one downloadable file. Merging runs locally in the browser with no uploads; useful for contracts, invoices, scans and reports."
+      },
+      "notes": {
+        "zh": "加密或带权限限制的 PDF 可能无法读取；合并会保留页面内容，但原文件的书签、表单字段和部分注释可能丢失。文件越大，处理越慢，建议在桌面浏览器处理超过 100 MB 的文件。",
+        "en": "Encrypted or permission-restricted PDFs may not load; page content is preserved, but bookmarks, form fields and some annotations from the source files may be lost. Larger files take longer; use a desktop browser for files over 100 MB."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "PDF 会上传吗？",
+            "en": "Are PDFs uploaded?"
+          },
+          "a": {
+            "zh": "不会。读取、合并和下载都在浏览器本地完成。",
+            "en": "No. Reading, merging and downloading all happen locally in the browser."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以调整合并顺序吗？",
+            "en": "Can I change the merge order?"
+          },
+          "a": {
+            "zh": "可以，用上移/下移调整列表顺序，列表顺序就是合并顺序。",
+            "en": "Yes, use the up/down buttons; the list order is the merge order."
+          }
+        },
+        {
+          "q": {
+            "zh": "加密 PDF 能合并吗？",
+            "en": "Can encrypted PDFs be merged?"
+          },
+          "a": {
+            "zh": "通常不能。请先用拥有权限的工具解密或另存为无密码副本。",
+            "en": "Usually not. Decrypt it or save a password-free copy with a tool you are authorized to use."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF file structure"
+      ]
+    },
+    {
+      "id": "pdf-split",
+      "slug": "files/pdf-split",
+      "zh": "PDF 拆分 / 提取",
+      "en": "PDF Split / Extract",
+      "aliases": [
+        "PDF拆分",
+        "PDF提取",
+        "提取页面",
+        "split PDF",
+        "extract pages"
+      ],
+      "desc": {
+        "zh": "按页码范围提取 PDF 页面，生成新的 PDF。",
+        "en": "Extract a page range from a PDF into a new file."
+      },
+      "intro": {
+        "zh": "选择一个 PDF，输入页码范围（例如 2-5 或 1,3,7），提取成新的 PDF 并下载。适合从大文件中拆出章节、发票或签字页；文件在浏览器本地处理。",
+        "en": "Choose a PDF and enter a page range such as 2-5 or 1,3,7 to extract a new PDF and download it. Useful for pulling chapters, invoices or signature pages out of a large file; processing is local."
+      },
+      "notes": {
+        "zh": "页码从 1 开始，不是从 0。范围外的页码会被忽略；如果所有页码都无效，工具会提示错误。拆分不会修改原文件，加密 PDF 可能无法读取。",
+        "en": "Page numbers start at 1, not 0. Out-of-range pages are ignored; if no valid pages remain, the tool reports an error. Splitting does not modify the original, and encrypted PDFs may not load."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "怎么提取第 3 到第 5 页？",
+            "en": "How do I extract pages 3 to 5?"
+          },
+          "a": {
+            "zh": "在页码范围输入 3-5，点击提取即可得到包含这三页的新 PDF。",
+            "en": "Enter 3-5 and click extract to get a new PDF with those three pages."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以提取不连续的页吗？",
+            "en": "Can I extract non-consecutive pages?"
+          },
+          "a": {
+            "zh": "可以，用逗号分隔，例如 1,3,7；也可以用 2-5,9 这样的组合。",
+            "en": "Yes, separate with commas, such as 1,3,7, or combine ranges like 2-5,9."
+          }
+        },
+        {
+          "q": {
+            "zh": "原文件会被修改吗？",
+            "en": "Is the original modified?"
+          },
+          "a": {
+            "zh": "不会。工具只生成新的 PDF 文件，原文件保持不变。",
+            "en": "No. The tool only creates a new PDF; the original stays unchanged."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF page indexing"
+      ]
+    },
+    {
+      "id": "pdf-rotate",
+      "slug": "files/pdf-rotate",
+      "zh": "PDF 旋转",
+      "en": "PDF Rotate",
+      "aliases": [
+        "PDF旋转",
+        "旋转页面",
+        "倒转PDF",
+        "rotate PDF",
+        "rotate pages"
+      ],
+      "desc": {
+        "zh": "将 PDF 所有页面旋转 90°、180° 或 270° 并下载。",
+        "en": "Rotate every page of a PDF by 90°, 180° or 270° and download."
+      },
+      "intro": {
+        "zh": "选择 PDF，指定顺时针旋转角度，生成一个所有页面都旋转后的新文件。适合修正扫描件方向、横竖屏混排和手机拍照生成的 PDF；处理在本地完成。",
+        "en": "Choose a PDF and a clockwise rotation angle to create a new file with every page rotated. Useful for fixing scans, mixed orientation and phone-generated PDFs; processing is local."
+      },
+      "notes": {
+        "zh": "旋转会写入 PDF 页面方向，不重新渲染内容，所以文字和矢量图不会变模糊。加密 PDF 可能无法读取；旋转后的页面尺寸宽高会按角度交换。原文件不会被修改。",
+        "en": "Rotation is written to page orientation without re-rendering content, so text and vectors stay sharp. Encrypted PDFs may not load; page width and height swap according to the angle. The original is not modified."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "旋转会降低清晰度吗？",
+            "en": "Does rotation reduce quality?"
+          },
+          "a": {
+            "zh": "不会。这里修改的是页面方向属性，不重新压缩内容。",
+            "en": "No. The page orientation is changed without recompressing content."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以只旋转部分页面吗？",
+            "en": "Can I rotate only some pages?"
+          },
+          "a": {
+            "zh": "本页旋转所有页面；需要单独处理时，可先用拆分工具提取页面。",
+            "en": "This page rotates all pages; extract pages first if you need to rotate only some."
+          }
+        },
+        {
+          "q": {
+            "zh": "顺时针还是逆时针？",
+            "en": "Clockwise or counter-clockwise?"
+          },
+          "a": {
+            "zh": "角度按顺时针计算；逆时针 90° 等于顺时针 270°。",
+            "en": "Angles are clockwise; counter-clockwise 90° equals clockwise 270°."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF page rotation"
+      ]
+    },
+    {
+      "id": "pdf-remove-pages",
+      "slug": "files/pdf-remove-pages",
+      "zh": "PDF 删除页面",
+      "en": "Remove PDF Pages",
+      "aliases": [
+        "PDF删除页面",
+        "移除页面",
+        "删除PDF页",
+        "remove PDF pages",
+        "delete pages"
+      ],
+      "desc": {
+        "zh": "按页码删除 PDF 页面，生成新的 PDF 文件。",
+        "en": "Delete selected pages from a PDF and create a new file."
+      },
+      "intro": {
+        "zh": "输入要删除的页码或范围（例如 2,5-7），生成一个删除了这些页面的新 PDF。适合去掉空白页、广告页和重复扫描页；处理完全在浏览器本地完成。",
+        "en": "Enter pages or ranges to delete, such as 2,5-7, and create a new PDF without them. Useful for removing blank, advertising or duplicate scanned pages; all processing is local."
+      },
+      "notes": {
+        "zh": "页码从 1 开始；不能删除全部页面，至少会保留一页。删除不会修改原文件；加密 PDF 可能无法读取。删除页面后，原页码会重新连续编号。",
+        "en": "Page numbers start at 1; you cannot delete every page, at least one remains. Deletion does not modify the original; encrypted PDFs may not load. Remaining pages are renumbered consecutively."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "怎么删除第 2 页和第 5–7 页？",
+            "en": "How do I delete pages 2 and 5–7?"
+          },
+          "a": {
+            "zh": "输入 2,5-7，点击删除即可生成新 PDF。",
+            "en": "Enter 2,5-7 and click delete to create the new PDF."
+          }
+        },
+        {
+          "q": {
+            "zh": "能删除所有页面吗？",
+            "en": "Can I delete all pages?"
+          },
+          "a": {
+            "zh": "不能。工具要求至少保留一页，否则 PDF 没有意义。",
+            "en": "No. At least one page must remain, otherwise the PDF would be empty."
+          }
+        },
+        {
+          "q": {
+            "zh": "删除后页码会变吗？",
+            "en": "Are page numbers renumbered?"
+          },
+          "a": {
+            "zh": "会。剩余页面按原顺序重新组成 PDF，页码从 1 开始连续编号。",
+            "en": "Yes. Remaining pages keep their order and are renumbered from 1."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF page indexing"
+      ]
+    },
+    {
+      "id": "image-to-pdf",
+      "slug": "files/image-to-pdf",
+      "zh": "图片转 PDF",
+      "en": "Images to PDF",
+      "aliases": [
+        "图片转PDF",
+        "照片转PDF",
+        "JPG转PDF",
+        "image to PDF",
+        "jpg to pdf"
+      ],
+      "desc": {
+        "zh": "把多张 JPG、PNG、WebP 图片按顺序合成一个 PDF。",
+        "en": "Combine multiple JPG, PNG and WebP images into one PDF in order."
+      },
+      "intro": {
+        "zh": "选择多张图片，调整顺序和页面尺寸（A4、Letter 或按图片原尺寸），生成一个多页 PDF 并下载。适合把扫描照片、收据和作品整理成 PDF；全部在浏览器本地完成。",
+        "en": "Choose multiple images, reorder them and pick a page size (A4, Letter or fit to image) to create a multi-page PDF for download. Useful for turning scans, receipts and artwork into a PDF; everything runs locally."
+      },
+      "notes": {
+        "zh": "图片会按页面比例缩放并居中，可能留有白边；页面尺寸为 A4/Letter 时，低分辨率图片打印会模糊。透明 PNG 会放在白色背景上。图片顺序就是页面顺序，生成前请确认。",
+        "en": "Images are scaled to fit and centered, which may leave white margins; with A4 or Letter, low-resolution images print soft. Transparent PNGs are placed on a white background. The image order is the page order, so check it before generating."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "支持哪些图片格式？",
+            "en": "Which image formats are supported?"
+          },
+          "a": {
+            "zh": "浏览器能解码的 JPG、PNG、WebP 都可以；HEIC 通常需要先转成 JPG。",
+            "en": "Any JPG, PNG or WebP the browser can decode; HEIC usually needs conversion to JPG first."
+          }
+        },
+        {
+          "q": {
+            "zh": "图片顺序怎么调整？",
+            "en": "How do I reorder images?"
+          },
+          "a": {
+            "zh": "用列表中的上移/下移按钮调整，列表顺序就是 PDF 页面顺序。",
+            "en": "Use the up/down buttons in the list; the list order becomes the PDF page order."
+          }
+        },
+        {
+          "q": {
+            "zh": "会压缩图片吗？",
+            "en": "Are images compressed?"
+          },
+          "a": {
+            "zh": "工具会按页面尺寸缩放并嵌入图片，可能重新编码；需要保留原始画质时可选“按图片原尺寸”。",
+            "en": "Images are scaled to the page and embedded, which may re-encode them; choose “fit to image” to keep the original size."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "HTML Canvas API",
+        "PDF image embedding"
+      ]
+    },
+    {
+      "id": "pdf-page-numbers",
+      "slug": "files/pdf-page-numbers",
+      "zh": "PDF 页码",
+      "en": "PDF Page Numbers",
+      "aliases": [
+        "PDF页码",
+        "添加页码",
+        "PDF page numbers",
+        "number PDF"
+      ],
+      "desc": {
+        "zh": "给 PDF 每页添加页码，可设起始页和位置。",
+        "en": "Add page numbers to a PDF with a start number and position."
+      },
+      "intro": {
+        "zh": "选择 PDF，设置起始页码和位置，为每页添加“当前页 / 总页数”页码并下载。适合整理报告、合同和扫描件；处理在浏览器本地完成。",
+        "en": "Choose a PDF, set the starting number and position, and add “current / total” page numbers to every page. Useful for reports, contracts and scans; processing runs locally."
+      },
+      "notes": {
+        "zh": "页码是绘制在页面上的文字，不会改变 PDF 的内部页面标签；加密 PDF 可能无法读取。页码位置以页面边缘为基准，不同页面尺寸可能略有差异。",
+        "en": "Numbers are drawn as page content and do not change internal page labels; encrypted PDFs may not load. Positions are relative to each page edge and may vary with page size."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "可以从第 3 页开始编号吗？",
+            "en": "Can numbering start at page 3?"
+          },
+          "a": {
+            "zh": "可以，把起始页码设为 3。",
+            "en": "Yes, set the start number to 3."
+          }
+        },
+        {
+          "q": {
+            "zh": "会修改原文件吗？",
+            "en": "Is the original modified?"
+          },
+          "a": {
+            "zh": "不会，生成新的 PDF 供下载。",
+            "en": "No, a new PDF is created."
+          }
+        },
+        {
+          "q": {
+            "zh": "支持中文页码吗？",
+            "en": "Does it support Chinese page numbers?"
+          },
+          "a": {
+            "zh": "页码是数字和斜杠，不涉及中文字体。",
+            "en": "Page numbers use digits and a slash, so no Chinese font is needed."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF content streams"
+      ]
+    },
+    {
+      "id": "pdf-watermark",
+      "slug": "files/pdf-watermark",
+      "zh": "PDF 水印",
+      "en": "PDF Watermark",
+      "aliases": [
+        "PDF水印",
+        "加水印",
+        "PDF watermark",
+        "watermark PDF"
+      ],
+      "desc": {
+        "zh": "给 PDF 每页添加斜向文字水印。",
+        "en": "Add a diagonal text watermark to every page of a PDF."
+      },
+      "intro": {
+        "zh": "输入水印文字，调整透明度和字号，为 PDF 每页添加斜向文字水印并下载。适合内部传阅、样稿和版权提示；文件不上传，处理在本地完成。",
+        "en": "Enter watermark text, adjust opacity and size, and add a diagonal text watermark to every PDF page. Useful for internal drafts, proofs and copyright notices; files are not uploaded."
+      },
+      "notes": {
+        "zh": "水印会写入页面内容，但不是安全防篡改措施；有权限的软件仍可移除。加密 PDF 可能无法读取，水印文字使用标准字体，中文支持有限。",
+        "en": "The watermark becomes page content but is not tamper-proof; capable software can still remove it. Encrypted PDFs may not load, and the standard font has limited Chinese support."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "水印能盖住所有页吗？",
+            "en": "Does it cover every page?"
+          },
+          "a": {
+            "zh": "会应用到每一页。",
+            "en": "Yes, every page gets the watermark."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以用中文水印吗？",
+            "en": "Can I use Chinese text?"
+          },
+          "a": {
+            "zh": "标准字体对中文支持有限，建议用英文或数字。",
+            "en": "The standard font has limited Chinese support; prefer English or digits."
+          }
+        },
+        {
+          "q": {
+            "zh": "水印能撤销吗？",
+            "en": "Can the watermark be removed?"
+          },
+          "a": {
+            "zh": "导出后已写入文件，请保留原 PDF。",
+            "en": "It is baked into the export; keep the original PDF."
+          }
+        }
+      ],
+      "sources": [
+        "pdf-lib (MIT)",
+        "PDF content streams"
+      ]
+    }
+  ]
+}

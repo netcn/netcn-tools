@@ -1,0 +1,66 @@
+{
+  "tools": [
+    {
+      "id": "currency-rates",
+      "slug": "currency/rates",
+      "zh": "汇率表",
+      "en": "Exchange Rate Table",
+      "aliases": ["汇率表", "全部汇率", "币种汇率", "exchange rate table", "all currencies"],
+      "desc": { "zh": "以任一币种为基准，一次查看 10 个常用币种的参考汇率。", "en": "See reference rates for 10 common currencies against any base currency." },
+      "intro": {
+        "zh": "选择基准币种，一次查看 10 个常用币种兑它的参考汇率，并显示数据源和日期。所有汇率都在线获取；所有在线源失败时表格全部显示“—”，不给任何估算值。",
+        "en": "Choose a base currency to see reference rates for 10 common currencies, along with the source and date. All rates are fetched online; if every online source fails, the table shows “—” everywhere and no estimate is given."
+      },
+      "notes": {
+        "zh": "这是参考汇率，不是银行买入/卖出价，也不含手续费。ECB 参考价通常每个工作日更新一次；周末和节假日可能沿用上一个工作日。交叉汇率由美元基准价推导，显示精度有限，金额较大时请以实际成交价为准。本页不使用本地快照或旧汇率。",
+        "en": "These are reference rates, not bank buy/sell rates, and they exclude fees. ECB reference rates usually update once per business day; weekends and holidays may reuse the last business day. Cross rates are derived from USD-based quotes and rounded for display, so large amounts should use the actual transaction rate. No local snapshot or old rate is used."
+      },
+      "faq": [
+        {
+          "q": { "zh": "汇率表多久更新一次？", "en": "How often does the table update?" },
+          "a": { "zh": "ECB 参考价通常每个工作日更新；页面每次打开会重新请求在线数据，也可以点刷新。", "en": "ECB reference rates usually update each business day; the page requests live data on load, and you can refresh manually." }
+        },
+        {
+          "q": { "zh": "为什么没有台币、韩元等币种？", "en": "Why are TWD, KRW and some other currencies missing?" },
+          "a": { "zh": "首批只收录 10 个常用币种，且要求数据源稳定提供。后续会按数据可用性增加。", "en": "The first release covers 10 common currencies that the data sources provide reliably. More will be added as data availability allows." }
+        },
+        {
+          "q": { "zh": "为什么失败时全部是横线？", "en": "Why is everything a dash when it fails?" },
+          "a": { "zh": "汇率是重要数据。所有在线源都失败时，本页不显示旧汇率或估算值，只明确提示数据获取失败。", "en": "Exchange rates are important data. If every online source fails, the page shows no old or estimated rate and reports the failure explicitly." }
+        }
+      ],
+      "sources": ["ECB reference rates", "Frankfurter API (primary)", "currency-api (online backup)", "No local snapshot"]
+    },
+    {
+      "id": "travel-budget",
+      "slug": "currency/travel-budget",
+      "zh": "旅行预算",
+      "en": "Travel Budget",
+      "aliases": ["旅行预算", "旅游预算", "出行预算", "旅行费用", "travel budget", "trip cost"],
+      "desc": { "zh": "把每日预算、天数和固定费用换算成出发地货币。", "en": "Convert a daily budget, days and fixed costs into your home currency." },
+      "intro": {
+        "zh": "输入目的地每日预算、旅行天数和已经支付的机票/酒店等固定费用，按在线参考汇率算出总预算和日均花费。汇率失败时全部结果显示“—”，不会用旧汇率估算。",
+        "en": "Enter a daily budget in the destination currency, the number of days and any fixed costs already paid in your home currency. The tool converts the total and daily average with live reference rates. If rates fail, every result shows “—” with no old-rate estimate."
+      },
+      "notes": {
+        "zh": "预算不包含购物、保险、签证、小费和汇率手续费；实际刷卡或换汇价格可能高于参考价。固定费用按出发地货币输入，只加总一次；每日预算按目的地货币输入，乘以天数。汇率只作规划参考，不构成财务建议。",
+        "en": "The budget excludes shopping, insurance, visas, tips and exchange fees; actual card or cash rates may be worse than the reference. Fixed costs are entered in the home currency and counted once; the daily budget is in the destination currency and multiplied by days. Rates are for planning only, not financial advice."
+      },
+      "faq": [
+        {
+          "q": { "zh": "每日预算应该填什么币种？", "en": "Which currency should the daily budget use?" },
+          "a": { "zh": "填目的地货币，例如去日本填日元、去欧洲填欧元；工具会换算成你选择的出发地货币。", "en": "Use the destination currency—yen for Japan, euros for Europe—and the tool converts it into your chosen home currency." }
+        },
+        {
+          "q": { "zh": "固定费用包含哪些？", "en": "What counts as fixed costs?" },
+          "a": { "zh": "已经用出发地货币支付的机票、酒店、门票等。它只加总一次，不会乘以天数。", "en": "Flights, hotels, tickets and similar costs already paid in your home currency. They are added once, not multiplied by days." }
+        },
+        {
+          "q": { "zh": "汇率失败还能用吗？", "en": "Can I still use it if rates fail?" },
+          "a": { "zh": "不能给出换算结果。页面会明确提示数据获取失败，所有金额显示“—”，不会使用旧汇率。", "en": "No conversion result is given. The page reports the failure, shows “—” for all amounts, and never uses an old rate." }
+        }
+      ],
+      "sources": ["ECB reference rates", "Frankfurter API (primary)", "currency-api (online backup)", "No local snapshot"]
+    }
+  ]
+}

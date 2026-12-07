@@ -1,0 +1,3468 @@
+{
+  "site": {
+    "name": {
+      "zh": "netcn 工具",
+      "en": "netcn Tools"
+    },
+    "tagline": {
+      "zh": "算得准，比得清。",
+      "en": "Measure. Compare. Convert."
+    },
+    "description": {
+      "zh": "度量衡、尺寸、汇率与日常工具；计算在浏览器完成，文件不上传，重要网络数据失败即报错。",
+      "en": "Units, sizes, exchange rates and everyday tools. Calculations happen in your browser, files are never uploaded, and network data fails visibly."
+    }
+  },
+  "hubs": [
+    {
+      "id": "money",
+      "slug": "money",
+      "icon": "money",
+      "zh": "算钱",
+      "en": "Money",
+      "status": "live",
+      "desc": {
+        "zh": "汇率、汇率表、旅行预算、贷款、复利、折扣、单位价格、通胀、ROI、APR、首付与还款。",
+        "en": "Exchange rates, rate tables, travel budgets, loans, compound interest, discounts, unit prices, inflation, ROI, APR, down payments and debt payoff."
+      },
+      "plannedCount": 15
+    },
+    {
+      "id": "time",
+      "slug": "time",
+      "icon": "time",
+      "zh": "算时间",
+      "en": "Time",
+      "status": "live",
+      "desc": {
+        "zh": "日期差、年龄、倒计时、时区、会议、时间戳和工作日。",
+        "en": "Date differences, age, countdowns, time zones, meetings, timestamps and workdays."
+      },
+      "plannedCount": 12
+    },
+    {
+      "id": "body",
+      "slug": "body",
+      "icon": "body",
+      "zh": "算身体",
+      "en": "Body",
+      "status": "live",
+      "desc": {
+        "zh": "BMI、基础代谢、体脂、孕期、配速、饮水、睡眠、宏量营养、1RM、理想体重和腰臀比。",
+        "en": "BMI, metabolism, body fat, pregnancy, pace, water, sleep, macros, 1RM, ideal weight and waist-to-hip ratio."
+      },
+      "plannedCount": 12
+    },
+    {
+      "id": "measure",
+      "slug": "units",
+      "icon": "measure",
+      "zh": "算尺寸 / 单位",
+      "en": "Measure",
+      "status": "live",
+      "desc": {
+        "zh": "长度、面积、体积、重量、温度、速度、压力、能量、功率、油耗、时间和数据存储，以及鞋码、服装、纸张、电视、戒指、床垫、照片和行李箱尺寸。",
+        "en": "Length, area, volume, weight, temperature, speed, pressure, energy, power, fuel economy, time and data storage, plus shoes, clothing, paper, TV, ring, mattress, photo and luggage sizes."
+      },
+      "plannedCount": 25
+    },
+    {
+      "id": "text",
+      "slug": "text",
+      "icon": "text",
+      "zh": "处理文字",
+      "en": "Text",
+      "status": "live",
+      "desc": {
+        "zh": "字数、大小写、JSON/CSV、Base64、URL、哈希、UUID、正则和文本对比。",
+        "en": "Word counts, case, JSON/CSV, Base64, URLs, hashes, UUIDs, regex and text diff."
+      },
+      "plannedCount": 20
+    },
+    {
+      "id": "files",
+      "slug": "files",
+      "icon": "files",
+      "zh": "处理图片 / PDF / 文件",
+      "en": "Files",
+      "status": "live",
+      "desc": {
+        "zh": "图片压缩、格式转换、缩放、旋转、滤镜，以及 PDF 合并、拆分、旋转、删除页面和图片转 PDF。",
+        "en": "Image compression, conversion, resize, rotate and filters, plus PDF merge, split, rotate, page removal and images to PDF."
+      },
+      "plannedCount": 18
+    },
+    {
+      "id": "life",
+      "slug": "life",
+      "icon": "life",
+      "zh": "生活 / 家居 / 烹饪",
+      "en": "Life",
+      "status": "live",
+      "desc": {
+        "zh": "涂料、瓷砖、壁纸、地板、电费、油耗、食谱缩放、烤箱温度、咖啡比例、空调、窗帘、地毯、泳池和混凝土。",
+        "en": "Paint, tiles, wallpaper, flooring, electricity, fuel, recipe scaling, oven temperatures, coffee ratios, AC sizing, curtains, rugs, pools and concrete."
+      },
+      "plannedCount": 18
+    },
+    {
+      "id": "study",
+      "slug": "study",
+      "icon": "study",
+      "zh": "学习 / 办公 / 开发",
+      "en": "Study",
+      "status": "live",
+      "desc": {
+        "zh": "百分比、分数、统计、GPA、进制、科学计数法、二次方程、公约数、排列组合、屏幕/PPI、下载时间、颜色和开发工具。",
+        "en": "Percentages, fractions, statistics, GPA, number bases, scientific notation, quadratics, GCD/LCM, combinatorics, screen/PPI, download time, colors and developer tools."
+      },
+      "plannedCount": 20
+    },
+    {
+      "id": "fun",
+      "slug": "fun",
+      "icon": "fun",
+      "zh": "趣味 / 随机",
+      "en": "Fun",
+      "status": "live",
+      "desc": {
+        "zh": "骰子、硬币、随机数、抽签、转盘、星座、生肖、猜拳、魔术八球、彩票概率和生日倒计时。",
+        "en": "Dice, coins, random numbers, pickers, wheels, zodiac, Chinese zodiac, rock-paper-scissors, Magic 8 Ball, lottery odds and birthday countdowns."
+      },
+      "plannedCount": 6
+    }
+  ],
+  "tools": [
+    {
+      "id": "unit-length",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/length",
+      "engine": "unit",
+      "zh": "长度换算",
+      "en": "Length Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "长度",
+        "英寸",
+        "厘米",
+        "米",
+        "英尺",
+        "市尺",
+        "港尺",
+        "台尺",
+        "inch",
+        "cm",
+        "length converter"
+      ],
+      "desc": {
+        "zh": "英寸、厘米、米、英尺、市尺、港尺、台尺等互换。",
+        "en": "Convert inches, centimeters, meters, feet and regional chi units."
+      }
+    },
+    {
+      "id": "unit-area",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/area",
+      "engine": "unit",
+      "zh": "面积换算",
+      "en": "Area Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "面积",
+        "平方米",
+        "亩",
+        "坪",
+        "英亩",
+        "公顷",
+        "square meter",
+        "acre",
+        "ping"
+      ],
+      "desc": {
+        "zh": "平方米、亩、坪、英亩、公顷、平方英尺互换。",
+        "en": "Convert square meters, mu, ping, acres, hectares and square feet."
+      }
+    },
+    {
+      "id": "unit-volume",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/volume",
+      "engine": "unit",
+      "zh": "体积换算",
+      "en": "Volume Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "体积",
+        "容量",
+        "升",
+        "毫升",
+        "加仑",
+        "品脱",
+        "杯",
+        "liter",
+        "gallon",
+        "cup"
+      ],
+      "desc": {
+        "zh": "升、毫升、美制/英制加仑、品脱、杯、液盎司互换。",
+        "en": "Convert liters, milliliters, US/UK gallons, pints, cups and fluid ounces."
+      }
+    },
+    {
+      "id": "unit-weight",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/weight",
+      "engine": "unit",
+      "zh": "重量换算",
+      "en": "Weight Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "重量",
+        "千克",
+        "公斤",
+        "斤",
+        "市斤",
+        "台斤",
+        "港斤",
+        "磅",
+        "盎司",
+        "kg",
+        "lb",
+        "jin"
+      ],
+      "desc": {
+        "zh": "公斤、市斤、台斤、港斤、磅、盎司、英石、吨、克拉互换。",
+        "en": "Convert kilograms, jin, pounds, ounces, stones, tons and carats."
+      }
+    },
+    {
+      "id": "unit-temperature",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/temperature",
+      "engine": "unit",
+      "zh": "温度换算",
+      "en": "Temperature Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "温度",
+        "摄氏",
+        "华氏",
+        "开尔文",
+        "celsius",
+        "fahrenheit",
+        "kelvin"
+      ],
+      "desc": {
+        "zh": "摄氏度、华氏度、开尔文互换，使用精确公式。",
+        "en": "Convert Celsius, Fahrenheit and Kelvin with exact formulas."
+      }
+    },
+    {
+      "id": "unit-speed",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/speed",
+      "engine": "unit",
+      "zh": "速度换算",
+      "en": "Speed Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "速度",
+        "公里每小时",
+        "英里每小时",
+        "节",
+        "km/h",
+        "mph",
+        "knot"
+      ],
+      "desc": {
+        "zh": "km/h、mph、m/s、节、ft/s 互换。",
+        "en": "Convert km/h, mph, m/s, knots and ft/s."
+      }
+    },
+    {
+      "id": "unit-pressure",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/pressure",
+      "engine": "unit",
+      "zh": "压力换算",
+      "en": "Pressure Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "压力",
+        "压强",
+        "帕斯卡",
+        "巴",
+        "psi",
+        "大气压",
+        "毫米汞柱",
+        "pressure",
+        "bar",
+        "kPa"
+      ],
+      "desc": {
+        "zh": "帕、千帕、兆帕、巴、psi、大气压、毫米汞柱互换。",
+        "en": "Convert pascals, bar, psi, atmospheres, mmHg and inHg."
+      }
+    },
+    {
+      "id": "unit-energy",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/energy",
+      "engine": "unit",
+      "zh": "能量换算",
+      "en": "Energy Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "能量",
+        "焦耳",
+        "千卡",
+        "大卡",
+        "千瓦时",
+        "度电",
+        "BTU",
+        "energy",
+        "joule",
+        "kcal",
+        "kWh"
+      ],
+      "desc": {
+        "zh": "焦耳、卡、千卡、瓦时、千瓦时、BTU、电子伏特互换。",
+        "en": "Convert joules, calories, kWh, BTU and electronvolts."
+      }
+    },
+    {
+      "id": "unit-power",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/power",
+      "engine": "unit",
+      "zh": "功率换算",
+      "en": "Power Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "功率",
+        "瓦",
+        "千瓦",
+        "马力",
+        "PS",
+        "hp",
+        "power",
+        "watt",
+        "horsepower"
+      ],
+      "desc": {
+        "zh": "瓦、千瓦、兆瓦、公制马力、机械马力、BTU/h 互换。",
+        "en": "Convert watts, kilowatts, PS, hp and BTU/h."
+      }
+    },
+    {
+      "id": "unit-fuel",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/fuel",
+      "engine": "unit",
+      "zh": "油耗换算",
+      "en": "Fuel Economy Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "油耗",
+        "百公里油耗",
+        "MPG",
+        "km/L",
+        "L/100km",
+        "fuel economy",
+        "mpg"
+      ],
+      "desc": {
+        "zh": "L/100km、km/L、美国 MPG、英国 MPG 互换（倒数关系）。",
+        "en": "Convert L/100km, km/L, US MPG and UK MPG (reciprocal)."
+      }
+    },
+    {
+      "id": "unit-time",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/time",
+      "engine": "unit",
+      "zh": "时间单位换算",
+      "en": "Time Unit Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "时间",
+        "秒",
+        "分钟",
+        "小时",
+        "天",
+        "周",
+        "time",
+        "seconds",
+        "minutes",
+        "hours"
+      ],
+      "desc": {
+        "zh": "秒、分、时、天、周、平均月/年互换。",
+        "en": "Convert seconds, minutes, hours, days, weeks and average months/years."
+      }
+    },
+    {
+      "id": "unit-data",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/data",
+      "engine": "unit",
+      "zh": "数据存储换算",
+      "en": "Data Storage Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "数据存储",
+        "字节",
+        "KB",
+        "MB",
+        "GB",
+        "TB",
+        "KiB",
+        "MiB",
+        "data size",
+        "byte"
+      ],
+      "desc": {
+        "zh": "bit、byte、KB/KiB、MB/MiB、GB/GiB、TB/TiB 互换。",
+        "en": "Convert bits, bytes, KB/KiB, MB/MiB, GB/GiB and TB/TiB."
+      }
+    },
+    {
+      "id": "unit-angle",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/angle",
+      "engine": "unit",
+      "zh": "角度换算",
+      "en": "Angle Converter",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "角度",
+        "度",
+        "弧度",
+        "角分",
+        "角秒",
+        "angle",
+        "degree",
+        "radian"
+      ],
+      "desc": {
+        "zh": "度、弧度、百分度、角分、角秒和转互换。",
+        "en": "Convert degrees, radians, gradians, arcminutes, arcseconds and turns."
+      }
+    },
+    {
+      "id": "unit-density",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/density",
+      "engine": "unit",
+      "zh": "密度换算",
+      "en": "Density Converter",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "密度",
+        "kg/m3",
+        "g/cm3",
+        "lb/ft3",
+        "density"
+      ],
+      "desc": {
+        "zh": "kg/m³、g/cm³、g/L、kg/L、lb/ft³ 和 lb/in³ 互换。",
+        "en": "Convert kg/m³, g/cm³, g/L, kg/L, lb/ft³ and lb/in³."
+      }
+    },
+    {
+      "id": "unit-force",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/force",
+      "engine": "unit",
+      "zh": "力换算",
+      "en": "Force Converter",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "力",
+        "牛顿",
+        "公斤力",
+        "磅力",
+        "force",
+        "newton",
+        "kgf",
+        "lbf"
+      ],
+      "desc": {
+        "zh": "牛顿、千牛、公斤力、磅力、达因和公吨力互换。",
+        "en": "Convert newtons, kilonewtons, kgf, lbf, dynes and tonne-force."
+      }
+    },
+    {
+      "id": "unit-torque",
+      "hub": "measure",
+      "subhub": "units",
+      "slug": "units/torque",
+      "engine": "unit",
+      "zh": "力矩换算",
+      "en": "Torque Converter",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "力矩",
+        "扭矩",
+        "牛米",
+        "磅英尺",
+        "torque",
+        "Nm",
+        "lb-ft"
+      ],
+      "desc": {
+        "zh": "牛顿米、公斤力米、磅力英尺和磅力英寸互换。",
+        "en": "Convert N·m, kgf·m, lbf·ft and lbf·in."
+      }
+    },
+    {
+      "id": "size-shoes-men",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/shoes-men",
+      "engine": "size",
+      "zh": "男鞋尺码",
+      "en": "Men's Shoe Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "男鞋",
+        "鞋码",
+        "鞋号",
+        "EU",
+        "US",
+        "UK",
+        "JP",
+        "men shoe size"
+      ],
+      "desc": {
+        "zh": "EU、US、UK、JP、CN 男鞋尺码对照。",
+        "en": "Men's shoe size chart for EU, US, UK, JP and CN."
+      }
+    },
+    {
+      "id": "size-shoes-women",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/shoes-women",
+      "engine": "size",
+      "zh": "女鞋尺码",
+      "en": "Women's Shoe Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "女鞋",
+        "鞋码",
+        "鞋号",
+        "women shoe size"
+      ],
+      "desc": {
+        "zh": "EU、US、UK、JP、CN 女鞋尺码对照。",
+        "en": "Women's shoe size chart for EU, US, UK, JP and CN."
+      }
+    },
+    {
+      "id": "size-shoes-kids",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/shoes-kids",
+      "engine": "size",
+      "zh": "儿童鞋码",
+      "en": "Kids' Shoe Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "儿童鞋",
+        "童鞋",
+        "小孩鞋码",
+        "kids shoe size"
+      ],
+      "desc": {
+        "zh": "EU、US、UK、JP、CN 儿童鞋码对照。",
+        "en": "Kids' shoe size chart for EU, US, UK, JP and CN."
+      }
+    },
+    {
+      "id": "size-clothing-men",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/clothing-men",
+      "engine": "size",
+      "zh": "男装尺码",
+      "en": "Men's Clothing Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "男装",
+        "衣服尺码",
+        "上衣",
+        "裤子",
+        "men clothing size"
+      ],
+      "desc": {
+        "zh": "中国、EU、US、UK 男装尺码与身体测量参考。",
+        "en": "Men's clothing size chart for CN, EU, US and UK."
+      }
+    },
+    {
+      "id": "size-clothing-women",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/clothing-women",
+      "engine": "size",
+      "zh": "女装尺码",
+      "en": "Women's Clothing Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "女装",
+        "衣服尺码",
+        "连衣裙",
+        "women clothing size"
+      ],
+      "desc": {
+        "zh": "中国、EU、US、UK 女装尺码与身体测量参考。",
+        "en": "Women's clothing size chart for CN, EU, US and UK."
+      }
+    },
+    {
+      "id": "size-clothing-kids",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/clothing-kids",
+      "engine": "size",
+      "zh": "童装尺码",
+      "en": "Kids' Clothing Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "童装",
+        "儿童衣服",
+        "身高尺码",
+        "kids clothing size"
+      ],
+      "desc": {
+        "zh": "按身高、胸围、腰围参考的童装尺码。",
+        "en": "Kids' clothing sizes by height, chest and waist."
+      }
+    },
+    {
+      "id": "size-paper",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/paper",
+      "engine": "size",
+      "zh": "纸张尺寸",
+      "en": "Paper Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "纸张",
+        "A4",
+        "A3",
+        "Letter",
+        "Legal",
+        "paper size"
+      ],
+      "desc": {
+        "zh": "A/B/C 系列、Letter、Legal、照片尺寸对照。",
+        "en": "A/B/C series, Letter, Legal and photo print sizes."
+      }
+    },
+    {
+      "id": "size-tv",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/tv",
+      "engine": "size",
+      "zh": "电视尺寸",
+      "en": "TV Sizes",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "电视",
+        "显示器",
+        "屏幕尺寸",
+        "55寸",
+        "65寸",
+        "TV size"
+      ],
+      "desc": {
+        "zh": "电视/显示器对角线、宽高和观看距离参考。",
+        "en": "TV/monitor diagonal, width, height and viewing distance."
+      }
+    },
+    {
+      "id": "size-ring",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/ring",
+      "engine": "size",
+      "zh": "戒指尺寸",
+      "en": "Ring Sizes",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "戒指",
+        "圈口",
+        "手寸",
+        "港码",
+        "ring size",
+        "ring chart"
+      ],
+      "desc": {
+        "zh": "美码、英码、欧码、港码和日码戒指尺寸对照。",
+        "en": "Ring size chart for US, UK, EU/ISO, HK and JP."
+      }
+    },
+    {
+      "id": "size-mattress",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/mattress",
+      "engine": "size",
+      "zh": "床垫尺寸",
+      "en": "Mattress Sizes",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "床垫",
+        "床尺寸",
+        "双人床",
+        "1.5米床",
+        "1.8米床",
+        "mattress size",
+        "bed size"
+      ],
+      "desc": {
+        "zh": "中国、美国、英国和欧洲床垫尺寸对照。",
+        "en": "Mattress sizes for China, the US, the UK and Europe."
+      }
+    },
+    {
+      "id": "size-photo",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/photo",
+      "engine": "size",
+      "zh": "照片尺寸",
+      "en": "Photo Sizes",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "照片尺寸",
+        "证件照",
+        "一寸",
+        "二寸",
+        "4R",
+        "5R",
+        "photo size",
+        "passport photo"
+      ],
+      "desc": {
+        "zh": "证件照、一寸/二寸、3R–8R 尺寸与 300 dpi 像素参考。",
+        "en": "ID photo, 1-inch/2-inch and 3R–8R sizes with 300 dpi pixel references."
+      }
+    },
+    {
+      "id": "size-luggage",
+      "hub": "measure",
+      "subhub": "sizes",
+      "slug": "sizes/luggage",
+      "engine": "size",
+      "zh": "行李箱尺寸",
+      "en": "Luggage Sizes",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "行李箱",
+        "拉杆箱",
+        "登机箱",
+        "20寸",
+        "24寸",
+        "28寸",
+        "luggage size",
+        "carry-on"
+      ],
+      "desc": {
+        "zh": "16–32 寸行李箱三边、容量和登机参考。",
+        "en": "16–32 inch luggage dimensions, volume and carry-on guidance."
+      }
+    },
+    {
+      "id": "currency-converter",
+      "hub": "money",
+      "subhub": "currency",
+      "slug": "currency",
+      "engine": "currency",
+      "zh": "汇率换算",
+      "en": "Currency Converter",
+      "status": "live",
+      "phase": "P0",
+      "indexable": true,
+      "aliases": [
+        "汇率",
+        "货币",
+        "美元",
+        "人民币",
+        "欧元",
+        "日元",
+        "currency",
+        "exchange rate",
+        "USD",
+        "CNY"
+      ],
+      "desc": {
+        "zh": "10 个常用币种互换，在线参考价，失败即报错。",
+        "en": "Convert 10 common currencies with live reference rates; failures are shown, never faked."
+      }
+    },
+    {
+      "id": "currency-rates",
+      "hub": "money",
+      "subhub": "currency",
+      "slug": "currency/rates",
+      "engine": "currency",
+      "zh": "汇率表",
+      "en": "Exchange Rate Table",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "汇率表",
+        "全部汇率",
+        "币种汇率",
+        "exchange rate table",
+        "all currencies"
+      ],
+      "desc": {
+        "zh": "以任一币种为基准，一次查看 10 个常用币种的参考汇率。",
+        "en": "See reference rates for 10 common currencies against any base currency."
+      }
+    },
+    {
+      "id": "travel-budget",
+      "hub": "money",
+      "subhub": "currency",
+      "slug": "currency/travel-budget",
+      "engine": "currency",
+      "zh": "旅行预算",
+      "en": "Travel Budget",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "旅行预算",
+        "旅游预算",
+        "出行预算",
+        "旅行费用",
+        "travel budget",
+        "trip cost"
+      ],
+      "desc": {
+        "zh": "把每日预算、天数和固定费用换算成出发地货币。",
+        "en": "Convert a daily budget, days and fixed costs into your home currency."
+      }
+    },
+    {
+      "id": "loan",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/loan",
+      "engine": "calc",
+      "zh": "贷款 / 房贷",
+      "en": "Loan Calculator",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "房贷",
+        "贷款",
+        "月供",
+        "等额本息",
+        "等额本金",
+        "mortgage",
+        "loan calculator"
+      ],
+      "desc": {
+        "zh": "计算月供、总利息和还款计划，支持等额本息与等额本金。",
+        "en": "Monthly payment, total interest and amortization for two loan types."
+      }
+    },
+    {
+      "id": "compound",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/compound",
+      "engine": "calc",
+      "zh": "复利 / 存款",
+      "en": "Compound Interest",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "复利",
+        "存款",
+        "定投",
+        "利息",
+        "compound interest",
+        "savings calculator"
+      ],
+      "desc": {
+        "zh": "计算初始存款、每月定投的复利终值和利息。",
+        "en": "Future value and interest for a deposit with monthly contributions."
+      }
+    },
+    {
+      "id": "discount",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/discount",
+      "engine": "calc",
+      "zh": "折扣 / 满减 / AA",
+      "en": "Discount & Split Bill",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "折扣",
+        "打折",
+        "满减",
+        "优惠券",
+        "AA",
+        "discount calculator",
+        "split bill"
+      ],
+      "desc": {
+        "zh": "计算折扣、优惠券后的实付、节省金额和人均分摊。",
+        "en": "Final price after discount and coupon, savings and per-person split."
+      }
+    },
+    {
+      "id": "unit-price",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/unit-price",
+      "engine": "calc",
+      "zh": "单位价格比较",
+      "en": "Unit Price Compare",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "单价",
+        "单位价格",
+        "比价",
+        "每克价格",
+        "unit price",
+        "price comparison"
+      ],
+      "desc": {
+        "zh": "比较两个商品的单位价格，找出更便宜的一个。",
+        "en": "Compare the unit price of two products and find the cheaper one."
+      }
+    },
+    {
+      "id": "date-diff",
+      "hub": "time",
+      "subhub": "date",
+      "slug": "time/date-diff",
+      "engine": "time",
+      "zh": "日期间隔",
+      "en": "Date Difference",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "日期差",
+        "两个日期相差多少天",
+        "天数计算",
+        "日期间隔",
+        "date difference",
+        "days between dates"
+      ],
+      "desc": {
+        "zh": "计算两个日期之间的天数、周数、月数和工作日。",
+        "en": "Days, weeks, months and workdays between two dates."
+      }
+    },
+    {
+      "id": "age",
+      "hub": "time",
+      "subhub": "date",
+      "slug": "time/age",
+      "engine": "time",
+      "zh": "年龄计算",
+      "en": "Age Calculator",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "年龄",
+        "周岁",
+        "生日",
+        "几岁",
+        "age calculator",
+        "birthday",
+        "how old am I"
+      ],
+      "desc": {
+        "zh": "按出生日期计算周岁、总天数和下次生日。",
+        "en": "Age in years, months and days, plus total days and next birthday."
+      }
+    },
+    {
+      "id": "timezone",
+      "hub": "time",
+      "subhub": "timezone",
+      "slug": "time/timezone",
+      "engine": "time",
+      "zh": "时区换算",
+      "en": "Time Zone Converter",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "时区",
+        "时差",
+        "世界时钟",
+        "北京时间",
+        "纽约时间",
+        "time zone converter",
+        "world clock"
+      ],
+      "desc": {
+        "zh": "在两个时区之间换算日期和时间，自动处理夏令时。",
+        "en": "Convert date and time between zones with automatic daylight saving."
+      }
+    },
+    {
+      "id": "meeting",
+      "hub": "time",
+      "subhub": "meeting",
+      "slug": "time/meeting",
+      "engine": "time",
+      "zh": "会议时间",
+      "en": "Meeting Planner",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "跨时区会议",
+        "会议时间",
+        "时区会议",
+        "meeting planner",
+        "time zone meeting"
+      ],
+      "desc": {
+        "zh": "一次查看 10 个城市的当地时间，找出适合开会的小时。",
+        "en": "See local times in 10 cities at once and find workable meeting hours."
+      }
+    },
+    {
+      "id": "countdown",
+      "hub": "time",
+      "subhub": "countdown",
+      "slug": "time/countdown",
+      "engine": "time",
+      "zh": "倒计时",
+      "en": "Countdown",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "倒计时",
+        "还有多少天",
+        "距离",
+        "countdown",
+        "days until"
+      ],
+      "desc": {
+        "zh": "实时倒计时到指定日期时间，也可以查看已经过去多久。",
+        "en": "Live countdown to a chosen date and time, or elapsed time after it."
+      }
+    },
+    {
+      "id": "timestamp",
+      "hub": "time",
+      "subhub": "timestamp",
+      "slug": "time/timestamp",
+      "engine": "time",
+      "zh": "Unix 时间戳",
+      "en": "Unix Timestamp",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "时间戳",
+        "Unix 时间戳",
+        "timestamp",
+        "unix time",
+        "epoch"
+      ],
+      "desc": {
+        "zh": "Unix 秒/毫秒时间戳与本地、UTC 日期时间互转。",
+        "en": "Convert Unix seconds or milliseconds to local and UTC date-time, and back."
+      }
+    },
+    {
+      "id": "week-number",
+      "hub": "time",
+      "subhub": "week",
+      "slug": "time/week",
+      "engine": "time",
+      "zh": "周数计算",
+      "en": "Week Number",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "第几周",
+        "周数",
+        "ISO 周",
+        "week number",
+        "ISO week"
+      ],
+      "desc": {
+        "zh": "按 ISO 8601 计算日期属于第几周，以及周起止日期。",
+        "en": "Find the ISO 8601 week number and the week's start and end dates."
+      }
+    },
+    {
+      "id": "day-of-year",
+      "hub": "time",
+      "subhub": "day-of-year",
+      "slug": "time/day-of-year",
+      "engine": "time",
+      "zh": "一年第几天",
+      "en": "Day of Year",
+      "status": "live",
+      "phase": "P1",
+      "indexable": true,
+      "aliases": [
+        "一年第几天",
+        "日期序号",
+        "年进度",
+        "day of year",
+        "ordinal date"
+      ],
+      "desc": {
+        "zh": "查看日期是一年第几天、还剩多少天和全年进度。",
+        "en": "See the day number, days remaining and year progress."
+      }
+    },
+    {
+      "id": "bmi",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/bmi",
+      "engine": "calc",
+      "zh": "BMI 体重指数",
+      "en": "BMI Calculator",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "BMI",
+        "体重指数",
+        "胖瘦",
+        "body mass index",
+        "bmi calculator"
+      ],
+      "desc": {
+        "zh": "按身高体重计算 BMI，并给出中国成人参考范围。",
+        "en": "BMI from height and weight with Chinese adult reference ranges."
+      }
+    },
+    {
+      "id": "bmr",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/bmr",
+      "engine": "calc",
+      "zh": "BMR / TDEE",
+      "en": "BMR & TDEE",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "基础代谢",
+        "TDEE",
+        "BMR",
+        "每日消耗",
+        "metabolism",
+        "calorie calculator"
+      ],
+      "desc": {
+        "zh": "用 Mifflin-St Jeor 公式估算基础代谢和每日总消耗。",
+        "en": "Estimate basal metabolic rate and daily energy expenditure."
+      }
+    },
+    {
+      "id": "body-fat",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/body-fat",
+      "engine": "calc",
+      "zh": "体脂率估算",
+      "en": "Body Fat Estimate",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "体脂率",
+        "体脂",
+        "腰围",
+        "体脂计算",
+        "body fat",
+        "navy body fat"
+      ],
+      "desc": {
+        "zh": "用美国海军围度公式估算体脂率、脂肪量和瘦体重。",
+        "en": "Estimate body fat, fat mass and lean mass with the US Navy formula."
+      }
+    },
+    {
+      "id": "pregnancy",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/pregnancy",
+      "engine": "calc",
+      "zh": "预产期计算",
+      "en": "Due Date Calculator",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "预产期",
+        "怀孕",
+        "孕周",
+        "due date",
+        "pregnancy calculator"
+      ],
+      "desc": {
+        "zh": "按末次月经和周期长度估算预产期、当前孕周和剩余天数。",
+        "en": "Estimate due date, gestational age and days remaining."
+      }
+    },
+    {
+      "id": "word-count",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/word-count",
+      "engine": "text",
+      "zh": "字数统计",
+      "en": "Word & Character Count",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "字数",
+        "字符数",
+        "词数",
+        "行数",
+        "阅读时长",
+        "word count",
+        "character count"
+      ],
+      "desc": {
+        "zh": "统计中英文字数、字符数、行数和阅读时长。",
+        "en": "Count characters, words, lines and reading time."
+      }
+    },
+    {
+      "id": "case",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/case",
+      "engine": "text",
+      "zh": "大小写转换",
+      "en": "Case Converter",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "大小写",
+        "大写",
+        "小写",
+        "首字母大写",
+        "驼峰",
+        "case converter",
+        "uppercase",
+        "lowercase"
+      ],
+      "desc": {
+        "zh": "英文大写、小写、标题格式和句首大写转换。",
+        "en": "Upper case, lower case, title case and sentence case."
+      }
+    },
+    {
+      "id": "json",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/json",
+      "engine": "text",
+      "zh": "JSON 格式化",
+      "en": "JSON Formatter",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "JSON",
+        "格式化",
+        "压缩",
+        "校验",
+        "json formatter",
+        "json validator",
+        "minify"
+      ],
+      "desc": {
+        "zh": "JSON 格式化、压缩和语法校验，全部在本地完成。",
+        "en": "Format, minify and validate JSON locally."
+      }
+    },
+    {
+      "id": "json-csv",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/json-csv",
+      "engine": "text",
+      "zh": "JSON 与 CSV 互转",
+      "en": "JSON ↔ CSV",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "JSON转CSV",
+        "CSV转JSON",
+        "表格转换",
+        "json to csv",
+        "csv to json"
+      ],
+      "desc": {
+        "zh": "在 JSON 对象数组和 CSV 表格之间双向转换。",
+        "en": "Convert between a JSON array of objects and CSV tables."
+      }
+    },
+    {
+      "id": "base64",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/base64",
+      "engine": "text",
+      "zh": "Base64 编解码",
+      "en": "Base64 Encode / Decode",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "Base64",
+        "编码",
+        "解码",
+        "base64 encode",
+        "base64 decode"
+      ],
+      "desc": {
+        "zh": "UTF-8 文本与 Base64 字符串互转，本地完成。",
+        "en": "Convert UTF-8 text to and from Base64 locally."
+      }
+    },
+    {
+      "id": "url-encode",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/url",
+      "engine": "text",
+      "zh": "URL 编解码",
+      "en": "URL Encode / Decode",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "URL编码",
+        "URL解码",
+        "百分号编码",
+        "url encode",
+        "url decode",
+        "percent encoding"
+      ],
+      "desc": {
+        "zh": "对 URL 参数和文本做百分号编码或解码。",
+        "en": "Percent-encode or decode URL components and text."
+      }
+    },
+    {
+      "id": "hash",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/hash",
+      "engine": "text",
+      "zh": "哈希计算",
+      "en": "Hash Generator",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "哈希",
+        "SHA-256",
+        "SHA-1",
+        "摘要",
+        "hash generator",
+        "sha256",
+        "digest"
+      ],
+      "desc": {
+        "zh": "计算文本的 SHA-1/SHA-256/SHA-384/SHA-512 摘要。",
+        "en": "Compute SHA-1, SHA-256, SHA-384 or SHA-512 digests."
+      }
+    },
+    {
+      "id": "uuid",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/uuid",
+      "engine": "text",
+      "zh": "UUID 生成",
+      "en": "UUID Generator",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "UUID",
+        "GUID",
+        "唯一标识",
+        "uuid generator",
+        "guid"
+      ],
+      "desc": {
+        "zh": "批量生成随机 UUID v4，可复制或下载。",
+        "en": "Generate random UUID v4 values in bulk and copy them."
+      }
+    },
+    {
+      "id": "regex",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/regex",
+      "engine": "text",
+      "zh": "正则测试",
+      "en": "Regex Tester",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "正则",
+        "正则表达式",
+        "匹配测试",
+        "regex tester",
+        "regexp"
+      ],
+      "desc": {
+        "zh": "测试 JavaScript 正则表达式并高亮匹配结果。",
+        "en": "Test JavaScript regular expressions and highlight matches."
+      }
+    },
+    {
+      "id": "text-diff",
+      "hub": "text",
+      "subhub": "data",
+      "slug": "text/diff",
+      "engine": "text",
+      "zh": "文本对比",
+      "en": "Text Diff",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "文本对比",
+        "差异对比",
+        "diff",
+        "text compare",
+        "compare text"
+      ],
+      "desc": {
+        "zh": "逐行比较两段文本，标出新增、删除和相同行。",
+        "en": "Compare two texts line by line and mark additions and deletions."
+      }
+    },
+    {
+      "id": "image-compress",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-compress",
+      "engine": "image",
+      "zh": "图片压缩",
+      "en": "Image Compressor",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片压缩",
+        "压缩图片",
+        "照片压缩",
+        "compress image",
+        "image compressor",
+        "jpg compress"
+      ],
+      "desc": {
+        "zh": "在浏览器本地压缩 JPG、PNG、WebP，可调质量和最大宽度。",
+        "en": "Compress JPG, PNG and WebP locally with quality and max width controls."
+      }
+    },
+    {
+      "id": "image-convert",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-convert",
+      "engine": "image",
+      "zh": "图片格式转换",
+      "en": "Image Converter",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片格式",
+        "PNG转JPG",
+        "JPG转PNG",
+        "WebP",
+        "image converter",
+        "png to jpg"
+      ],
+      "desc": {
+        "zh": "在 JPG、PNG、WebP 之间本地转换，支持质量调节。",
+        "en": "Convert between JPG, PNG and WebP locally with quality control."
+      }
+    },
+    {
+      "id": "image-resize",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-resize",
+      "engine": "image",
+      "zh": "图片缩放",
+      "en": "Image Resizer",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片缩放",
+        "修改尺寸",
+        "图片大小",
+        "resize image",
+        "image dimensions"
+      ],
+      "desc": {
+        "zh": "按像素调整图片宽高，可锁定比例并导出。",
+        "en": "Resize an image by pixel width and height with optional aspect lock."
+      }
+    },
+    {
+      "id": "image-rotate",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-rotate",
+      "engine": "image",
+      "zh": "图片旋转与翻转",
+      "en": "Rotate & Flip Image",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片旋转",
+        "翻转图片",
+        "旋转90度",
+        "rotate image",
+        "flip image"
+      ],
+      "desc": {
+        "zh": "本地旋转 90°/180°/270° 或水平、垂直翻转图片。",
+        "en": "Rotate by 90°, 180° or 270°, or flip horizontally and vertically."
+      }
+    },
+    {
+      "id": "image-filter",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-filter",
+      "engine": "image",
+      "zh": "图片滤镜",
+      "en": "Image Filters",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片滤镜",
+        "黑白",
+        "复古",
+        "反色",
+        "image filter",
+        "grayscale",
+        "sepia"
+      ],
+      "desc": {
+        "zh": "本地应用黑白、复古、反色、亮度对比度滤镜。",
+        "en": "Apply grayscale, sepia, invert, brightness and contrast filters locally."
+      }
+    },
+    {
+      "id": "image-crop",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-crop",
+      "engine": "image",
+      "zh": "图片裁剪",
+      "en": "Image Cropper",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "裁剪图片",
+        "图片裁剪",
+        "裁剪",
+        "crop image",
+        "image cropper"
+      ],
+      "desc": {
+        "zh": "按 1:1、4:3、16:9 等比例居中裁剪图片。",
+        "en": "Center-crop images to 1:1, 4:3, 16:9 and other ratios."
+      }
+    },
+    {
+      "id": "image-watermark",
+      "hub": "files",
+      "subhub": "image",
+      "slug": "files/image-watermark",
+      "engine": "image",
+      "zh": "图片加水印",
+      "en": "Image Watermark",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "图片水印",
+        "加水印",
+        "文字水印",
+        "watermark image",
+        "image watermark"
+      ],
+      "desc": {
+        "zh": "在图片上添加文字水印，可调位置、透明度和大小。",
+        "en": "Add a text watermark with adjustable position, opacity and size."
+      }
+    },
+    {
+      "id": "pdf-merge",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-merge",
+      "engine": "pdf",
+      "zh": "PDF 合并",
+      "en": "PDF Merge",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "PDF合并",
+        "合并PDF",
+        "拼接PDF",
+        "merge PDF",
+        "combine PDF"
+      ],
+      "desc": {
+        "zh": "在浏览器本地按顺序合并多个 PDF，文件不上传。",
+        "en": "Merge multiple PDFs in order locally; files are never uploaded."
+      }
+    },
+    {
+      "id": "pdf-split",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-split",
+      "engine": "pdf",
+      "zh": "PDF 拆分 / 提取",
+      "en": "PDF Split / Extract",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "PDF拆分",
+        "PDF提取",
+        "提取页面",
+        "split PDF",
+        "extract pages"
+      ],
+      "desc": {
+        "zh": "按页码范围提取 PDF 页面，生成新的 PDF。",
+        "en": "Extract a page range from a PDF into a new file."
+      }
+    },
+    {
+      "id": "pdf-rotate",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-rotate",
+      "engine": "pdf",
+      "zh": "PDF 旋转",
+      "en": "PDF Rotate",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "PDF旋转",
+        "旋转页面",
+        "倒转PDF",
+        "rotate PDF",
+        "rotate pages"
+      ],
+      "desc": {
+        "zh": "将 PDF 所有页面旋转 90°、180° 或 270° 并下载。",
+        "en": "Rotate every page of a PDF by 90°, 180° or 270°."
+      }
+    },
+    {
+      "id": "pdf-remove-pages",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-remove-pages",
+      "engine": "pdf",
+      "zh": "PDF 删除页面",
+      "en": "Remove PDF Pages",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "PDF删除页面",
+        "移除页面",
+        "删除PDF页",
+        "remove PDF pages",
+        "delete pages"
+      ],
+      "desc": {
+        "zh": "按页码删除 PDF 页面，生成新的 PDF 文件。",
+        "en": "Delete selected pages from a PDF and create a new file."
+      }
+    },
+    {
+      "id": "image-to-pdf",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/image-to-pdf",
+      "engine": "pdf",
+      "zh": "图片转 PDF",
+      "en": "Images to PDF",
+      "status": "live",
+      "phase": "P2",
+      "indexable": true,
+      "aliases": [
+        "图片转PDF",
+        "照片转PDF",
+        "JPG转PDF",
+        "image to PDF",
+        "jpg to pdf"
+      ],
+      "desc": {
+        "zh": "把多张 JPG、PNG、WebP 图片按顺序合成一个 PDF。",
+        "en": "Combine multiple JPG, PNG and WebP images into one PDF in order."
+      }
+    },
+    {
+      "id": "pdf-page-numbers",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-page-numbers",
+      "engine": "pdf",
+      "zh": "PDF 页码",
+      "en": "PDF Page Numbers",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "PDF页码",
+        "添加页码",
+        "PDF page numbers",
+        "number PDF"
+      ],
+      "desc": {
+        "zh": "给 PDF 每页添加页码，可设起始页和位置。",
+        "en": "Add page numbers to a PDF with a start number and position."
+      }
+    },
+    {
+      "id": "pdf-watermark",
+      "hub": "files",
+      "subhub": "pdf",
+      "slug": "files/pdf-watermark",
+      "engine": "pdf",
+      "zh": "PDF 水印",
+      "en": "PDF Watermark",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "PDF水印",
+        "加水印",
+        "PDF watermark",
+        "watermark PDF"
+      ],
+      "desc": {
+        "zh": "给 PDF 每页添加斜向文字水印。",
+        "en": "Add a diagonal text watermark to every page of a PDF."
+      }
+    },
+    {
+      "id": "paint",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/paint",
+      "engine": "calc",
+      "zh": "涂料用量",
+      "en": "Paint Calculator",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "涂料",
+        "油漆",
+        "墙漆",
+        "刷墙",
+        "paint calculator",
+        "wall paint"
+      ],
+      "desc": {
+        "zh": "按房间尺寸、涂刷遍数和涂布率估算墙漆用量与桶数。",
+        "en": "Estimate wall paint from room dimensions, coats and coverage."
+      }
+    },
+    {
+      "id": "percentage",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/percentage",
+      "engine": "calc",
+      "zh": "百分比计算",
+      "en": "Percentage Calculator",
+      "status": "live",
+      "phase": "P3",
+      "indexable": true,
+      "aliases": [
+        "百分比",
+        "百分数",
+        "占比",
+        "涨跌幅",
+        "percentage",
+        "percent change"
+      ],
+      "desc": {
+        "zh": "计算百分数、占比和增减幅，三种常用模式。",
+        "en": "Calculate a percentage of a number, a proportion and percent change."
+      }
+    },
+    {
+      "id": "tip",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/tip",
+      "engine": "calc",
+      "zh": "小费计算",
+      "en": "Tip Calculator",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "小费",
+        "服务费",
+        "tip",
+        "tip calculator",
+        "gratuity"
+      ],
+      "desc": {
+        "zh": "按账单金额、小费比例和人数算小费与人均。",
+        "en": "Calculate tip and per-person totals from a bill and party size."
+      }
+    },
+    {
+      "id": "tax",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/tax",
+      "engine": "calc",
+      "zh": "含税 / 不含税",
+      "en": "Tax Calculator",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "含税",
+        "不含税",
+        "税率",
+        "增值税",
+        "tax calculator",
+        "vat"
+      ],
+      "desc": {
+        "zh": "在含税价和不含税价之间换算税额。",
+        "en": "Convert between tax-inclusive and tax-exclusive prices."
+      }
+    },
+    {
+      "id": "electricity",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/electricity",
+      "engine": "calc",
+      "zh": "电费计算",
+      "en": "Electricity Cost",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "电费",
+        "耗电",
+        "千瓦时",
+        "度电",
+        "electricity cost",
+        "kwh cost"
+      ],
+      "desc": {
+        "zh": "按电器功率、使用时长和电价估算耗电与电费。",
+        "en": "Estimate energy use and cost from power, hours and price."
+      }
+    },
+    {
+      "id": "fuel-cost",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/fuel-cost",
+      "engine": "calc",
+      "zh": "油费计算",
+      "en": "Fuel Cost Calculator",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "油费",
+        "油耗费用",
+        "每公里油费",
+        "fuel cost",
+        "petrol cost"
+      ],
+      "desc": {
+        "zh": "按里程、百公里油耗和油价估算油费和每公里成本。",
+        "en": "Estimate fuel cost and cost per kilometer from distance and consumption."
+      }
+    },
+    {
+      "id": "pace",
+      "hub": "body",
+      "subhub": "fitness",
+      "slug": "body/pace",
+      "engine": "calc",
+      "zh": "配速计算",
+      "en": "Pace Calculator",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "配速",
+        "跑步配速",
+        "速度",
+        "pace calculator",
+        "running pace"
+      ],
+      "desc": {
+        "zh": "按距离和时间计算配速、时速和每公里分段。",
+        "en": "Calculate pace, speed and per-kilometer splits."
+      }
+    },
+    {
+      "id": "water",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/water",
+      "engine": "calc",
+      "zh": "每日饮水",
+      "en": "Daily Water Intake",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "饮水",
+        "喝水",
+        "每天喝多少水",
+        "water intake",
+        "hydration"
+      ],
+      "desc": {
+        "zh": "按体重、运动量和气候估算每日饮水范围。",
+        "en": "Estimate a daily water range from weight, exercise and climate."
+      }
+    },
+    {
+      "id": "fraction",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/fraction",
+      "engine": "calc",
+      "zh": "分数计算",
+      "en": "Fraction Calculator",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "分数",
+        "约分",
+        "小数转分数",
+        "fraction",
+        "simplify fraction"
+      ],
+      "desc": {
+        "zh": "分数约分、转小数和百分比。",
+        "en": "Simplify fractions and convert to decimals and percentages."
+      }
+    },
+    {
+      "id": "statistics",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/statistics",
+      "engine": "calc",
+      "zh": "基本统计",
+      "en": "Basic Statistics",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "统计",
+        "平均数",
+        "中位数",
+        "标准差",
+        "statistics",
+        "mean median stdev"
+      ],
+      "desc": {
+        "zh": "计算数量、总和、平均值、中位数、极值和样本标准差。",
+        "en": "Count, sum, mean, median, min, max and sample standard deviation."
+      }
+    },
+    {
+      "id": "base",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/base",
+      "engine": "calc",
+      "zh": "进制转换",
+      "en": "Number Base Converter",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "进制",
+        "二进制",
+        "十六进制",
+        "十进制",
+        "base converter",
+        "binary hex"
+      ],
+      "desc": {
+        "zh": "在二进制、八进制、十进制和十六进制之间转换。",
+        "en": "Convert between binary, octal, decimal and hexadecimal."
+      }
+    },
+    {
+      "id": "download-time",
+      "hub": "study",
+      "subhub": "tech",
+      "slug": "study/download-time",
+      "engine": "calc",
+      "zh": "下载时间",
+      "en": "Download Time",
+      "status": "live",
+      "phase": "P4",
+      "indexable": true,
+      "aliases": [
+        "下载时间",
+        "网速",
+        "文件大小",
+        "download time",
+        "bandwidth"
+      ],
+      "desc": {
+        "zh": "按文件大小和网络速度估算下载时间。",
+        "en": "Estimate download time from file size and network speed."
+      }
+    },
+    {
+      "id": "savings-goal",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/savings-goal",
+      "engine": "calc",
+      "zh": "存款目标",
+      "en": "Savings Goal",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "存款目标",
+        "攒钱",
+        "存钱",
+        "目标金额",
+        "savings goal",
+        "save money"
+      ],
+      "desc": {
+        "zh": "按当前存款、每月存入和利率估算达标时间。",
+        "en": "Estimate how long it takes to reach a savings target."
+      }
+    },
+    {
+      "id": "installment",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/installment",
+      "engine": "calc",
+      "zh": "分期付款",
+      "en": "Installment Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "分期",
+        "分期付款",
+        "信用卡分期",
+        "手续费",
+        "installment",
+        "credit card installment"
+      ],
+      "desc": {
+        "zh": "按分期金额、期数和月费率估算月供与总手续费。",
+        "en": "Estimate monthly payment and total fees for an installment plan."
+      }
+    },
+    {
+      "id": "tile",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/tile",
+      "engine": "calc",
+      "zh": "瓷砖用量",
+      "en": "Tile Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "瓷砖",
+        "地砖",
+        "墙砖",
+        "瓷砖数量",
+        "tile calculator",
+        "tiles"
+      ],
+      "desc": {
+        "zh": "按面积、瓷砖尺寸和损耗估算瓷砖数量和箱数。",
+        "en": "Estimate tile count and boxes from area, tile size and waste."
+      }
+    },
+    {
+      "id": "wallpaper",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/wallpaper",
+      "engine": "calc",
+      "zh": "壁纸用量",
+      "en": "Wallpaper Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "壁纸",
+        "墙纸",
+        "壁纸卷数",
+        "wallpaper calculator",
+        "wallpaper rolls"
+      ],
+      "desc": {
+        "zh": "按墙面面积、卷规格和损耗估算壁纸卷数。",
+        "en": "Estimate wallpaper rolls from wall area, roll size and waste."
+      }
+    },
+    {
+      "id": "floor",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/floor",
+      "engine": "calc",
+      "zh": "地板用量",
+      "en": "Flooring Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "地板",
+        "木地板",
+        "地板用量",
+        "flooring calculator",
+        "laminate flooring"
+      ],
+      "desc": {
+        "zh": "按面积、地板规格和损耗估算片数与箱数。",
+        "en": "Estimate planks and boxes from area, plank size and waste."
+      }
+    },
+    {
+      "id": "coffee",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/coffee",
+      "engine": "calc",
+      "zh": "咖啡比例",
+      "en": "Coffee Ratio",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "咖啡",
+        "手冲",
+        "咖啡比例",
+        "粉水比",
+        "coffee ratio",
+        "pour over"
+      ],
+      "desc": {
+        "zh": "按咖啡粉量和粉水比计算注水量与杯数。",
+        "en": "Calculate water and cups from coffee dose and brew ratio."
+      }
+    },
+    {
+      "id": "ppi",
+      "hub": "study",
+      "subhub": "tech",
+      "slug": "study/ppi",
+      "engine": "calc",
+      "zh": "屏幕 PPI",
+      "en": "Screen PPI",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "PPI",
+        "像素密度",
+        "屏幕清晰度",
+        "ppi calculator",
+        "pixels per inch"
+      ],
+      "desc": {
+        "zh": "按分辨率和屏幕对角线计算像素密度。",
+        "en": "Calculate pixel density from resolution and diagonal size."
+      }
+    },
+    {
+      "id": "color",
+      "hub": "study",
+      "subhub": "tech",
+      "slug": "study/color",
+      "engine": "calc",
+      "zh": "颜色转换",
+      "en": "Color Converter",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "颜色",
+        "HEX",
+        "RGB",
+        "HSL",
+        "color converter",
+        "hex to rgb"
+      ],
+      "desc": {
+        "zh": "HEX、RGB 和 HSL 颜色值互转，并显示色块。",
+        "en": "Convert HEX, RGB and HSL color values with a preview swatch."
+      }
+    },
+    {
+      "id": "dice",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/dice",
+      "engine": "calc",
+      "zh": "骰子",
+      "en": "Dice Roller",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "骰子",
+        "掷骰子",
+        "随机骰子",
+        "dice roller",
+        "roll dice"
+      ],
+      "desc": {
+        "zh": "掷 1–10 个多面骰，显示点数和总和。",
+        "en": "Roll 1–10 dice with multiple sides and see results and total."
+      }
+    },
+    {
+      "id": "coin",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/coin",
+      "engine": "calc",
+      "zh": "抛硬币",
+      "en": "Coin Flip",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "抛硬币",
+        "硬币",
+        "正反面",
+        "coin flip",
+        "heads or tails"
+      ],
+      "desc": {
+        "zh": "抛 1–100 枚硬币，统计正面和反面数量。",
+        "en": "Flip 1–100 coins and count heads and tails."
+      }
+    },
+    {
+      "id": "recipe",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/recipe",
+      "engine": "calc",
+      "zh": "食谱缩放",
+      "en": "Recipe Scaler",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "食谱",
+        "配方缩放",
+        "份量换算",
+        "recipe scaler",
+        "recipe converter"
+      ],
+      "desc": {
+        "zh": "按份数比例缩放食材用量，保留单位。",
+        "en": "Scale ingredient quantities by serving ratio while keeping units."
+      }
+    },
+    {
+      "id": "oven",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/oven",
+      "engine": "calc",
+      "zh": "烤箱温度",
+      "en": "Oven Temperature",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "烤箱温度",
+        "烤箱",
+        "燃气档位",
+        "摄氏华氏",
+        "oven temperature",
+        "gas mark"
+      ],
+      "desc": {
+        "zh": "在摄氏、华氏、燃气档位和热风炉之间换算烤箱温度。",
+        "en": "Convert oven temperatures between Celsius, Fahrenheit, gas mark and fan."
+      }
+    },
+    {
+      "id": "heart-rate",
+      "hub": "body",
+      "subhub": "fitness",
+      "slug": "body/heart-rate",
+      "engine": "calc",
+      "zh": "心率区间",
+      "en": "Heart Rate Zones",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "心率",
+        "运动心率",
+        "最大心率",
+        "心率区间",
+        "heart rate zones",
+        "max heart rate"
+      ],
+      "desc": {
+        "zh": "按年龄和静息心率估算最大心率和五个训练区间。",
+        "en": "Estimate max heart rate and five training zones from age and resting HR."
+      }
+    },
+    {
+      "id": "steps",
+      "hub": "body",
+      "subhub": "fitness",
+      "slug": "body/steps",
+      "engine": "calc",
+      "zh": "步数换算",
+      "en": "Steps Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "步数",
+        "走路距离",
+        "步数卡路里",
+        "steps to km",
+        "steps calculator"
+      ],
+      "desc": {
+        "zh": "把步数换算成距离、时间和估算消耗。",
+        "en": "Convert steps to distance, time and estimated calories."
+      }
+    },
+    {
+      "id": "final-grade",
+      "hub": "study",
+      "subhub": "school",
+      "slug": "study/final-grade",
+      "engine": "calc",
+      "zh": "期末成绩",
+      "en": "Final Grade Needed",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "期末成绩",
+        "考试分数",
+        "需要考多少",
+        "final grade",
+        "grade calculator"
+      ],
+      "desc": {
+        "zh": "按当前成绩和目标，计算期末需要考多少分。",
+        "en": "Calculate the final exam score needed to reach a target grade."
+      }
+    },
+    {
+      "id": "aspect-ratio",
+      "hub": "study",
+      "subhub": "tech",
+      "slug": "study/aspect-ratio",
+      "engine": "calc",
+      "zh": "宽高比",
+      "en": "Aspect Ratio",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "宽高比",
+        "比例",
+        "尺寸缩放",
+        "aspect ratio",
+        "resize ratio"
+      ],
+      "desc": {
+        "zh": "计算宽高比，并按比例换算目标尺寸。",
+        "en": "Calculate an aspect ratio and scale to a target dimension."
+      }
+    },
+    {
+      "id": "cagr",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/cagr",
+      "engine": "calc",
+      "zh": "年复合增长率",
+      "en": "CAGR Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "CAGR",
+        "年复合增长率",
+        "年均增长",
+        "复合增长",
+        "compound annual growth rate"
+      ],
+      "desc": {
+        "zh": "按期初、期末和年数计算年复合增长率。",
+        "en": "Calculate compound annual growth rate from start, end and years."
+      }
+    },
+    {
+      "id": "random-number",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/random-number",
+      "engine": "calc",
+      "zh": "随机数",
+      "en": "Random Number",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "随机数",
+        "随机数字",
+        "抽号",
+        "random number",
+        "random integer"
+      ],
+      "desc": {
+        "zh": "生成指定范围和数量的随机整数，可去重。",
+        "en": "Generate random integers in a range, with optional uniqueness."
+      }
+    },
+    {
+      "id": "picker",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/picker",
+      "engine": "calc",
+      "zh": "随机抽签",
+      "en": "Random Picker",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "抽签",
+        "随机选择",
+        "随机抽取",
+        "picker",
+        "random picker"
+      ],
+      "desc": {
+        "zh": "从粘贴的名单中随机抽取一个或多个选项。",
+        "en": "Pick one or more random items from a pasted list."
+      }
+    },
+    {
+      "id": "zodiac",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/zodiac",
+      "engine": "calc",
+      "zh": "星座与生肖",
+      "en": "Zodiac Signs",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "星座",
+        "生肖",
+        "属相",
+        "zodiac",
+        "chinese zodiac"
+      ],
+      "desc": {
+        "zh": "按出生日期查西方星座和中国生肖。",
+        "en": "Find your Western zodiac sign and Chinese zodiac animal by birth date."
+      }
+    },
+    {
+      "id": "dedupe",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/dedupe",
+      "engine": "text",
+      "zh": "去除重复行",
+      "en": "Remove Duplicate Lines",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "去重",
+        "重复行",
+        "删除重复",
+        "dedupe",
+        "remove duplicates"
+      ],
+      "desc": {
+        "zh": "删除文本中的重复行，保留首次出现。",
+        "en": "Remove duplicate lines and keep the first occurrence."
+      }
+    },
+    {
+      "id": "sort-lines",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/sort",
+      "engine": "text",
+      "zh": "文本排序",
+      "en": "Sort Lines",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "排序",
+        "文本排序",
+        "按字母排序",
+        "sort lines",
+        "alphabetical sort"
+      ],
+      "desc": {
+        "zh": "按字母、数字、长度或倒序排列文本行。",
+        "en": "Sort lines alphabetically, numerically, by length or reverse."
+      }
+    },
+    {
+      "id": "trim",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/trim",
+      "engine": "text",
+      "zh": "整理空白",
+      "en": "Trim Whitespace",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "去空格",
+        "空行",
+        "整理文本",
+        "trim whitespace",
+        "remove blank lines"
+      ],
+      "desc": {
+        "zh": "删除行首尾空格、空行和多余空格。",
+        "en": "Remove leading/trailing spaces, blank lines and extra spaces."
+      }
+    },
+    {
+      "id": "reverse",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/reverse",
+      "engine": "text",
+      "zh": "文本反转",
+      "en": "Reverse Text",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "反转",
+        "倒序",
+        "文字倒过来",
+        "reverse text",
+        "backwards text"
+      ],
+      "desc": {
+        "zh": "反转字符、单词或行顺序。",
+        "en": "Reverse characters, words or line order."
+      }
+    },
+    {
+      "id": "slug",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/slug",
+      "engine": "text",
+      "zh": "URL Slug 生成",
+      "en": "Slug Generator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "slug",
+        "URL slug",
+        "标题转URL",
+        "slug generator"
+      ],
+      "desc": {
+        "zh": "把标题转成小写、连字符分隔的 URL slug。",
+        "en": "Turn a title into a lowercase, hyphen-separated URL slug."
+      }
+    },
+    {
+      "id": "lorem",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/lorem",
+      "engine": "text",
+      "zh": "Lorem Ipsum",
+      "en": "Lorem Ipsum",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "Lorem",
+        "占位文本",
+        "假文",
+        "lorem ipsum generator"
+      ],
+      "desc": {
+        "zh": "生成 Lorem Ipsum 占位文本，用于排版测试。",
+        "en": "Generate Lorem Ipsum placeholder text for layout testing."
+      }
+    },
+    {
+      "id": "password",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/password",
+      "engine": "text",
+      "zh": "密码生成",
+      "en": "Password Generator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "密码",
+        "随机密码",
+        "强密码",
+        "password generator",
+        "strong password"
+      ],
+      "desc": {
+        "zh": "生成指定长度和字符集的随机密码。",
+        "en": "Generate random passwords with a chosen length and character set."
+      }
+    },
+    {
+      "id": "password-strength",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/password-strength",
+      "engine": "text",
+      "zh": "密码强度",
+      "en": "Password Strength",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "密码强度",
+        "密码安全",
+        "熵",
+        "password strength",
+        "entropy"
+      ],
+      "desc": {
+        "zh": "估算密码熵和暴力破解时间。",
+        "en": "Estimate password entropy and brute-force time."
+      }
+    },
+    {
+      "id": "roman",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/roman",
+      "engine": "text",
+      "zh": "罗马数字",
+      "en": "Roman Numerals",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "罗马数字",
+        "罗马数字转换",
+        "roman numerals",
+        "roman converter"
+      ],
+      "desc": {
+        "zh": "阿拉伯数字与罗马数字互转。",
+        "en": "Convert between Arabic numbers and Roman numerals."
+      }
+    },
+    {
+      "id": "morse",
+      "hub": "text",
+      "subhub": "text",
+      "slug": "text/morse",
+      "engine": "text",
+      "zh": "摩斯电码",
+      "en": "Morse Code",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "摩斯电码",
+        "摩尔斯",
+        "morse code",
+        "morse"
+      ],
+      "desc": {
+        "zh": "英文和数字与摩斯电码互转。",
+        "en": "Convert English letters and digits to and from Morse code."
+      }
+    },
+    {
+      "id": "date-add",
+      "hub": "time",
+      "subhub": "date",
+      "slug": "time/date-add",
+      "engine": "time",
+      "zh": "日期加减",
+      "en": "Date Add / Subtract",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "日期加",
+        "日期减",
+        "几天后",
+        "日期计算",
+        "date add",
+        "date calculator"
+      ],
+      "desc": {
+        "zh": "在指定日期上加减年、月、周、天。",
+        "en": "Add or subtract years, months, weeks and days from a date."
+      }
+    },
+    {
+      "id": "duration",
+      "hub": "time",
+      "subhub": "date",
+      "slug": "time/duration",
+      "engine": "time",
+      "zh": "时间间隔",
+      "en": "Time Duration",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "时间间隔",
+        "时长",
+        "几个小时",
+        "duration",
+        "time between"
+      ],
+      "desc": {
+        "zh": "计算两个日期时间之间的小时、分钟和天数。",
+        "en": "Calculate days, hours and minutes between two date-times."
+      }
+    },
+    {
+      "id": "macro",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/macro",
+      "engine": "calc",
+      "zh": "宏量营养素分配",
+      "en": "Macro Split",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "宏量营养素",
+        "蛋白质碳水脂肪",
+        "三大营养素",
+        "macro calculator",
+        "macros"
+      ],
+      "desc": {
+        "zh": "按每日热量和比例计算蛋白质、碳水、脂肪的克数。",
+        "en": "Turn daily calories and macro percentages into grams of protein, carbs and fat."
+      }
+    },
+    {
+      "id": "one-rep-max",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/one-rep-max",
+      "engine": "calc",
+      "zh": "1RM 最大重量",
+      "en": "One-Rep Max",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "1RM",
+        "最大重量",
+        "极限重量",
+        "one rep max",
+        "1rm calculator"
+      ],
+      "desc": {
+        "zh": "用重量和次数估算 1RM，并给出训练百分比表。",
+        "en": "Estimate your one-rep max from weight and reps, with a training percentage table."
+      }
+    },
+    {
+      "id": "ideal-weight",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/ideal-weight",
+      "engine": "calc",
+      "zh": "理想体重",
+      "en": "Ideal Weight",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "理想体重",
+        "标准体重",
+        "身高体重",
+        "ideal body weight",
+        "ibw"
+      ],
+      "desc": {
+        "zh": "按身高和性别用四种公式估算理想体重，并给出健康 BMI 范围。",
+        "en": "Estimate ideal weight with four formulas and compare it with a healthy BMI range."
+      }
+    },
+    {
+      "id": "waist-hip",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/waist-hip",
+      "engine": "calc",
+      "zh": "腰臀比",
+      "en": "Waist-to-Hip Ratio",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "腰臀比",
+        "腰围臀围",
+        "WHR",
+        "waist hip ratio",
+        "whr calculator"
+      ],
+      "desc": {
+        "zh": "用腰围和臀围计算腰臀比，并按 WHO 阈值提示风险。",
+        "en": "Calculate waist-to-hip ratio and flag risk using WHO thresholds."
+      }
+    },
+    {
+      "id": "sleep",
+      "hub": "body",
+      "subhub": "health",
+      "slug": "body/sleep",
+      "engine": "calc",
+      "zh": "睡眠周期",
+      "en": "Sleep Cycle",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "睡眠周期",
+        "最佳入睡时间",
+        "睡眠时间",
+        "sleep calculator",
+        "sleep cycle"
+      ],
+      "desc": {
+        "zh": "按 90 分钟睡眠周期倒推入睡或起床时间。",
+        "en": "Work backward from a wake time, or forward from bedtime, in 90-minute sleep cycles."
+      }
+    },
+    {
+      "id": "inflation",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/inflation",
+      "engine": "calc",
+      "zh": "通胀 / 购买力",
+      "en": "Inflation Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "通胀",
+        "通货膨胀",
+        "购买力",
+        "钱贬值",
+        "inflation calculator",
+        "purchasing power"
+      ],
+      "desc": {
+        "zh": "按年平均通胀率计算未来物价或现在货币的购买力。",
+        "en": "Project future prices or today's purchasing power using an average inflation rate."
+      }
+    },
+    {
+      "id": "roi",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/roi",
+      "engine": "calc",
+      "zh": "ROI 投资回报率",
+      "en": "ROI Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "ROI",
+        "投资回报率",
+        "收益率",
+        "投入产出",
+        "return on investment"
+      ],
+      "desc": {
+        "zh": "计算投资利润、ROI 和年化回报率。",
+        "en": "Calculate profit, total ROI and annualized return."
+      }
+    },
+    {
+      "id": "apr",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/apr",
+      "engine": "calc",
+      "zh": "APR / APY 换算",
+      "en": "APR & APY",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "APR",
+        "APY",
+        "年化利率",
+        "实际年利率",
+        "effective annual rate"
+      ],
+      "desc": {
+        "zh": "把名义年利率换算成实际年利率 APY，并显示每期利率。",
+        "en": "Convert a nominal APR into the effective annual rate APY and periodic rates."
+      }
+    },
+    {
+      "id": "down-payment",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/down-payment",
+      "engine": "calc",
+      "zh": "首付与月供",
+      "en": "Down Payment",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "首付",
+        "首付比例",
+        "月供",
+        "down payment calculator",
+        "house down payment"
+      ],
+      "desc": {
+        "zh": "按房价、首付比例、利率和期限计算首付、贷款和月供。",
+        "en": "Calculate the down payment, loan amount and monthly payment from price, rate and term."
+      }
+    },
+    {
+      "id": "debt-payoff",
+      "hub": "money",
+      "subhub": "finance",
+      "slug": "money/debt-payoff",
+      "engine": "calc",
+      "zh": "信用卡还款",
+      "en": "Debt Payoff",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "信用卡还款",
+        "还清欠款",
+        "债务",
+        "debt payoff",
+        "credit card payoff"
+      ],
+      "desc": {
+        "zh": "按月还款额估算还清欠款所需月数和总利息。",
+        "en": "Estimate months to clear a balance and the total interest at a fixed monthly payment."
+      }
+    },
+    {
+      "id": "ac-btu",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/ac-btu",
+      "engine": "calc",
+      "zh": "空调匹数 / BTU",
+      "en": "AC Size (BTU)",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "空调匹数",
+        "空调制冷量",
+        "BTU",
+        "空调大小",
+        "ac btu calculator"
+      ],
+      "desc": {
+        "zh": "按房间面积、层高、楼层、朝向和人数估算空调制冷量。",
+        "en": "Estimate air-conditioner capacity from room area, height, floor, sun exposure and occupants."
+      }
+    },
+    {
+      "id": "curtain",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/curtain",
+      "engine": "calc",
+      "zh": "窗帘用料",
+      "en": "Curtain Fabric",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "窗帘",
+        "窗帘尺寸",
+        "窗帘布料",
+        "curtain calculator",
+        "curtain fabric"
+      ],
+      "desc": {
+        "zh": "按窗宽、褶皱倍数和布幅计算窗帘幅数和用料。",
+        "en": "Calculate curtain panels and fabric from window width, fullness and fabric width."
+      }
+    },
+    {
+      "id": "rug",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/rug",
+      "engine": "calc",
+      "zh": "地毯尺寸",
+      "en": "Rug Size",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "地毯尺寸",
+        "客厅地毯",
+        "卧室地毯",
+        "rug size calculator",
+        "area rug"
+      ],
+      "desc": {
+        "zh": "按房间尺寸和覆盖率推荐地毯尺寸和标准规格。",
+        "en": "Recommend a rug size and nearest standard size from room dimensions and coverage."
+      }
+    },
+    {
+      "id": "pool",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/pool",
+      "engine": "calc",
+      "zh": "泳池水量 / 用盐",
+      "en": "Pool Volume",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "泳池水量",
+        "泳池体积",
+        "泳池加盐",
+        "pool volume",
+        "pool salt"
+      ],
+      "desc": {
+        "zh": "按泳池形状和深度计算水量、吨位和用盐量。",
+        "en": "Calculate water volume, tonnage and salt for rectangular or round pools."
+      }
+    },
+    {
+      "id": "gpa",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/gpa",
+      "engine": "calc",
+      "zh": "GPA 绩点",
+      "en": "GPA Calculator",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "GPA",
+        "绩点",
+        "平均绩点",
+        "成绩换算",
+        "gpa calculator"
+      ],
+      "desc": {
+        "zh": "按课程学分和等级计算 4.0 制 GPA。",
+        "en": "Calculate a 4.0-scale GPA from course credits and letter grades."
+      }
+    },
+    {
+      "id": "scientific",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/scientific",
+      "engine": "calc",
+      "zh": "科学计数法",
+      "en": "Scientific Notation",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "科学计数法",
+        "有效数字",
+        "数量级",
+        "scientific notation",
+        "significant figures"
+      ],
+      "desc": {
+        "zh": "把数字转成科学计数法、E 表示和工程计数法。",
+        "en": "Convert a number into scientific notation, E notation and engineering notation."
+      }
+    },
+    {
+      "id": "quadratic",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/quadratic",
+      "engine": "calc",
+      "zh": "二次方程",
+      "en": "Quadratic Solver",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "二次方程",
+        "一元二次方程",
+        "求根",
+        "quadratic formula",
+        "quadratic solver"
+      ],
+      "desc": {
+        "zh": "解 ax²+bx+c=0，显示判别式、根和顶点。",
+        "en": "Solve ax²+bx+c=0 with discriminant, roots and vertex."
+      }
+    },
+    {
+      "id": "gcd-lcm",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/gcd-lcm",
+      "engine": "calc",
+      "zh": "最大公约数 / 最小公倍数",
+      "en": "GCD & LCM",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "最大公约数",
+        "最小公倍数",
+        "约数",
+        "倍数",
+        "gcd lcm calculator"
+      ],
+      "desc": {
+        "zh": "计算两个整数的最大公约数、最小公倍数和质因数分解。",
+        "en": "Find the GCD, LCM and prime factorisation of two integers."
+      }
+    },
+    {
+      "id": "rounding",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/rounding",
+      "engine": "calc",
+      "zh": "四舍五入 / 小数位",
+      "en": "Rounding",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "四舍五入",
+        "保留小数",
+        "取整",
+        "银行家舍入",
+        "rounding calculator"
+      ],
+      "desc": {
+        "zh": "按指定小数位和舍入规则处理数字。",
+        "en": "Round a number to a chosen number of decimals with several rounding rules."
+      }
+    },
+    {
+      "id": "permutation",
+      "hub": "study",
+      "subhub": "math",
+      "slug": "study/permutation",
+      "engine": "calc",
+      "zh": "排列组合",
+      "en": "Permutations & Combinations",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "排列组合",
+        "阶乘",
+        "组合数",
+        "nPr",
+        "nCr",
+        "permutation calculator"
+      ],
+      "desc": {
+        "zh": "计算排列数、组合数和阶乘。",
+        "en": "Calculate permutations, combinations and factorials."
+      }
+    },
+    {
+      "id": "rps",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/rps",
+      "engine": "calc",
+      "zh": "石头剪刀布",
+      "en": "Rock Paper Scissors",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "石头剪刀布",
+        "猜拳",
+        "剪刀石头布",
+        "rock paper scissors"
+      ],
+      "desc": {
+        "zh": "和电脑玩石头剪刀布，记录胜负平比分。",
+        "en": "Play rock-paper-scissors against the computer and track the score."
+      }
+    },
+    {
+      "id": "magic-8",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/magic-8",
+      "engine": "calc",
+      "zh": "魔术八球",
+      "en": "Magic 8 Ball",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "魔术八球",
+        "神奇八号球",
+        "答案球",
+        "magic 8 ball"
+      ],
+      "desc": {
+        "zh": "输入问题，摇一摇得到随机答案。",
+        "en": "Ask a question and shake for a random answer."
+      }
+    },
+    {
+      "id": "lottery",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/lottery",
+      "engine": "calc",
+      "zh": "彩票概率",
+      "en": "Lottery Odds",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "彩票概率",
+        "中奖概率",
+        "双色球",
+        "大乐透",
+        "lottery odds"
+      ],
+      "desc": {
+        "zh": "计算从 n 个号码中选 k 个、命中 m 个的概率。",
+        "en": "Calculate the chance of matching m numbers when k are drawn from n."
+      }
+    },
+    {
+      "id": "birthday",
+      "hub": "fun",
+      "subhub": "random",
+      "slug": "fun/birthday",
+      "engine": "calc",
+      "zh": "生日倒计时",
+      "en": "Birthday Countdown",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "生日倒计时",
+        "距离生日",
+        "下次生日",
+        "birthday countdown"
+      ],
+      "desc": {
+        "zh": "计算距离下次生日的天数、星期和将满年龄。",
+        "en": "Count the days to your next birthday, with weekday and turning age."
+      }
+    },
+    {
+      "id": "concrete",
+      "hub": "life",
+      "subhub": "home",
+      "slug": "life/concrete",
+      "engine": "calc",
+      "zh": "混凝土用量",
+      "en": "Concrete Volume",
+      "status": "live",
+      "phase": "P5",
+      "indexable": true,
+      "aliases": [
+        "混凝土",
+        "水泥用量",
+        "沙子石子",
+        "concrete calculator",
+        "concrete volume"
+      ],
+      "desc": {
+        "zh": "按尺寸和损耗估算混凝土体积、水泥袋数、沙和石子。",
+        "en": "Estimate concrete volume, cement bags, sand and gravel from dimensions and waste."
+      }
+    }
+  ]
+}

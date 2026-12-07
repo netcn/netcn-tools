@@ -1,0 +1,984 @@
+{
+  "currencies": [
+    {
+      "code": "USD",
+      "zh": "美元",
+      "en": "US dollar",
+      "symbol": "$",
+      "decimals": 2,
+      "aliases": [
+        "美元",
+        "美金",
+        "US dollar",
+        "USD"
+      ]
+    },
+    {
+      "code": "CNY",
+      "zh": "人民币",
+      "en": "Chinese yuan",
+      "symbol": "¥",
+      "decimals": 2,
+      "aliases": [
+        "人民币",
+        "元",
+        "Chinese yuan",
+        "CNY",
+        "RMB"
+      ]
+    },
+    {
+      "code": "EUR",
+      "zh": "欧元",
+      "en": "Euro",
+      "symbol": "€",
+      "decimals": 2,
+      "aliases": [
+        "欧元",
+        "Euro",
+        "EUR"
+      ]
+    },
+    {
+      "code": "JPY",
+      "zh": "日元",
+      "en": "Japanese yen",
+      "symbol": "¥",
+      "decimals": 0,
+      "aliases": [
+        "日元",
+        "日币",
+        "Japanese yen",
+        "JPY"
+      ]
+    },
+    {
+      "code": "GBP",
+      "zh": "英镑",
+      "en": "British pound",
+      "symbol": "£",
+      "decimals": 2,
+      "aliases": [
+        "英镑",
+        "British pound",
+        "GBP"
+      ]
+    },
+    {
+      "code": "HKD",
+      "zh": "港币",
+      "en": "Hong Kong dollar",
+      "symbol": "HK$",
+      "decimals": 2,
+      "aliases": [
+        "港币",
+        "港元",
+        "Hong Kong dollar",
+        "HKD"
+      ]
+    },
+    {
+      "code": "AUD",
+      "zh": "澳元",
+      "en": "Australian dollar",
+      "symbol": "A$",
+      "decimals": 2,
+      "aliases": [
+        "澳元",
+        "澳大利亚元",
+        "Australian dollar",
+        "AUD"
+      ]
+    },
+    {
+      "code": "CAD",
+      "zh": "加元",
+      "en": "Canadian dollar",
+      "symbol": "C$",
+      "decimals": 2,
+      "aliases": [
+        "加元",
+        "加拿大元",
+        "Canadian dollar",
+        "CAD"
+      ]
+    },
+    {
+      "code": "CHF",
+      "zh": "瑞士法郎",
+      "en": "Swiss franc",
+      "symbol": "CHF",
+      "decimals": 2,
+      "aliases": [
+        "瑞士法郎",
+        "瑞郎",
+        "Swiss franc",
+        "CHF"
+      ]
+    },
+    {
+      "code": "SGD",
+      "zh": "新加坡元",
+      "en": "Singapore dollar",
+      "symbol": "S$",
+      "decimals": 2,
+      "aliases": [
+        "新加坡元",
+        "新币",
+        "Singapore dollar",
+        "SGD"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "slug": "usd-cny",
+      "from": "USD",
+      "to": "CNY",
+      "zh": "美元到人民币",
+      "en": "US Dollar to Chinese Yuan",
+      "aliases": [
+        "美元",
+        "人民币",
+        "美金",
+        "USD CNY",
+        "美元人民币汇率",
+        "usd to cny"
+      ],
+      "intro": {
+        "zh": "查看美元兑人民币的在线参考汇率、金额换算和近 30 天走势。汇率来自公开数据源，实际换汇以银行/支付机构为准；所有在线源失败时页面会直接提示，不显示估算结果。",
+        "en": "Check the latest online USD/CNY reference rate, convert amounts and view a 30-day trend. Rates come from public sources; actual exchange rates vary by provider. If every online source fails, the page reports the failure and shows no estimate."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 美元等于多少人民币？",
+            "en": "How much is 100 USD in CNY?"
+          },
+          "a": {
+            "zh": "按当前参考价，输入 100 后结果会即时显示；如果在线数据获取失败，页面会提示失败，不显示估算结果。",
+            "en": "At the current reference rate, enter 100 to see the result; if the live fetch fails, the page reports the failure and shows no estimate."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么和银行汇率不一样？",
+            "en": "Why is it different from my bank?"
+          },
+          "a": {
+            "zh": "这里是中间参考价；银行和支付机构会加减买卖差价并收取手续费。",
+            "en": "This is a mid-market reference rate; banks and payment providers add spreads and fees."
+          }
+        },
+        {
+          "q": {
+            "zh": "周末会更新吗？",
+            "en": "Do rates update on weekends?"
+          },
+          "a": {
+            "zh": "通常不会。周末和节假日一般沿用最近一个工作日的数据，页头会显示数据日期。",
+            "en": "Usually not. Weekends and holidays use the latest business-day data; the page shows the data date."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eur-cny",
+      "from": "EUR",
+      "to": "CNY",
+      "zh": "欧元到人民币",
+      "en": "Euro to Chinese Yuan",
+      "aliases": [
+        "欧元",
+        "人民币",
+        "EUR CNY",
+        "欧元人民币汇率",
+        "eur to cny"
+      ],
+      "intro": {
+        "zh": "欧元兑人民币在线参考汇率换算。适合旅行预算、跨境购物和报价比较；汇率不是交易价，实际换汇以银行/支付机构为准。",
+        "en": "Convert EUR to CNY with an online reference rate. Useful for travel budgets, cross-border shopping and quotes; this is not a transaction rate, and actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 欧元等于多少人民币？",
+            "en": "How much is 100 EUR in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价即时换算；在线数据失败时不显示估算结果。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no estimate is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "欧元和人民币的汇率每天更新吗？",
+            "en": "Does EUR/CNY update daily?"
+          },
+          "a": {
+            "zh": "公开参考价通常每个工作日更新一次；周末和节假日不更新。",
+            "en": "Public reference rates usually update once per business day and do not update on weekends or holidays."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jpy-cny",
+      "from": "JPY",
+      "to": "CNY",
+      "zh": "日元到人民币",
+      "en": "Japanese Yen to Chinese Yuan",
+      "aliases": [
+        "日元",
+        "日币",
+        "人民币",
+        "JPY CNY",
+        "日元人民币汇率",
+        "jpy to cny"
+      ],
+      "intro": {
+        "zh": "日元兑人民币在线参考汇率换算。日元面额较大，输入金额时注意单位；汇率仅供参考，实际换汇以银行/支付机构为准。",
+        "en": "Convert JPY to CNY with an online reference rate. Japanese yen amounts are large; check the unit when entering values. This is a reference rate; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "10000 日元等于多少人民币？",
+            "en": "How much is 10,000 JPY in CNY?"
+          },
+          "a": {
+            "zh": "输入 10000 后按当前参考价即时换算；失败时页面会提示数据获取失败。",
+            "en": "Enter 10,000 to convert at the current reference rate; if the fetch fails, the page reports it."
+          }
+        },
+        {
+          "q": {
+            "zh": "日元金额为什么没有小数？",
+            "en": "Why does JPY show no decimals?"
+          },
+          "a": {
+            "zh": "日元常用整数金额，页面按 0 位小数格式化；换算汇率仍显示小数。",
+            "en": "JPY is commonly shown as whole yen; the page formats amounts with zero decimals while the rate still shows decimals."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gbp-cny",
+      "from": "GBP",
+      "to": "CNY",
+      "zh": "英镑到人民币",
+      "en": "British Pound to Chinese Yuan",
+      "aliases": [
+        "英镑",
+        "人民币",
+        "GBP CNY",
+        "英镑人民币汇率",
+        "gbp to cny"
+      ],
+      "intro": {
+        "zh": "英镑兑人民币在线参考汇率换算。适合英国旅行、留学费用和跨境购物估算；参考价不是银行成交价。",
+        "en": "Convert GBP to CNY with an online reference rate. Useful for UK travel, tuition and cross-border shopping estimates; the reference rate is not a bank transaction price."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 英镑等于多少人民币？",
+            "en": "How much is 100 GBP in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；在线数据失败时不显示结果。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no result is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "英镑和欧元哪个更值钱？",
+            "en": "Is the pound worth more than the euro?"
+          },
+          "a": {
+            "zh": "汇率会变化；用页面上方换算器比较当前参考价，不要用固定印象。",
+            "en": "Rates change; compare the current reference rate above rather than relying on a fixed assumption."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hkd-cny",
+      "from": "HKD",
+      "to": "CNY",
+      "zh": "港币到人民币",
+      "en": "Hong Kong Dollar to Chinese Yuan",
+      "aliases": [
+        "港币",
+        "港元",
+        "人民币",
+        "HKD CNY",
+        "港币人民币汇率",
+        "hkd to cny"
+      ],
+      "intro": {
+        "zh": "港币兑人民币在线参考汇率换算。适合香港旅行、购物和跨境转账估算；实际换汇以银行/支付机构为准。",
+        "en": "Convert HKD to CNY with an online reference rate. Useful for Hong Kong travel, shopping and transfer estimates; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1000 港币等于多少人民币？",
+            "en": "How much is 1,000 HKD in CNY?"
+          },
+          "a": {
+            "zh": "输入 1000 后按当前参考价换算；失败时页面会直接提示。",
+            "en": "Enter 1,000 to convert at the current reference rate; if the fetch fails, the page reports it."
+          }
+        },
+        {
+          "q": {
+            "zh": "港币和人民币的汇率接近 1 吗？",
+            "en": "Is HKD close to CNY?"
+          },
+          "a": {
+            "zh": "港币兑人民币通常在 0.9 附近波动，但会随市场变化；以页面当前参考价为准。",
+            "en": "HKD/CNY often moves near 0.9 but changes with the market; use the current reference rate on this page."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aud-cny",
+      "from": "AUD",
+      "to": "CNY",
+      "zh": "澳元到人民币",
+      "en": "Australian Dollar to Chinese Yuan",
+      "aliases": [
+        "澳元",
+        "澳大利亚元",
+        "人民币",
+        "AUD CNY",
+        "澳元人民币汇率",
+        "aud to cny"
+      ],
+      "intro": {
+        "zh": "澳元兑人民币在线参考汇率换算。适合澳洲旅行、留学和跨境购物；汇率是参考价，不是交易价。",
+        "en": "Convert AUD to CNY with an online reference rate. Useful for Australian travel, study and cross-border shopping; this is a reference rate, not a transaction price."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 澳元等于多少人民币？",
+            "en": "How much is 100 AUD in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；在线数据失败时不显示估算。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no estimate is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "澳元和美元哪个换人民币多？",
+            "en": "Which is worth more in CNY, AUD or USD?"
+          },
+          "a": {
+            "zh": "汇率会变化；用当前参考价比较，不要用固定汇率。",
+            "en": "Rates change; compare the current reference rates rather than a fixed rate."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cad-cny",
+      "from": "CAD",
+      "to": "CNY",
+      "zh": "加元到人民币",
+      "en": "Canadian Dollar to Chinese Yuan",
+      "aliases": [
+        "加元",
+        "加拿大元",
+        "人民币",
+        "CAD CNY",
+        "加元人民币汇率",
+        "cad to cny"
+      ],
+      "intro": {
+        "zh": "加元兑人民币在线参考汇率换算。适合加拿大旅行、留学和跨境购物；实际换汇以银行/支付机构为准。",
+        "en": "Convert CAD to CNY with an online reference rate. Useful for Canadian travel, study and cross-border shopping; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 加元等于多少人民币？",
+            "en": "How much is 100 CAD in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；失败时页面会提示。",
+            "en": "Enter 100 to convert at the current reference rate; if the fetch fails, the page reports it."
+          }
+        },
+        {
+          "q": {
+            "zh": "加元和美元一样吗？",
+            "en": "Is the Canadian dollar the same as the US dollar?"
+          },
+          "a": {
+            "zh": "不一样。两者是不同货币，汇率会变化；不要按 1:1 估算。",
+            "en": "No. They are different currencies and the rate changes; do not assume 1:1."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "chf-cny",
+      "from": "CHF",
+      "to": "CNY",
+      "zh": "瑞士法郎到人民币",
+      "en": "Swiss Franc to Chinese Yuan",
+      "aliases": [
+        "瑞士法郎",
+        "瑞郎",
+        "人民币",
+        "CHF CNY",
+        "瑞郎人民币汇率",
+        "chf to cny"
+      ],
+      "intro": {
+        "zh": "瑞士法郎兑人民币在线参考汇率换算。适合瑞士旅行、跨境购物和报价比较；参考价不是银行成交价。",
+        "en": "Convert CHF to CNY with an online reference rate. Useful for Swiss travel, cross-border shopping and quotes; the reference rate is not a bank transaction price."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 瑞郎等于多少人民币？",
+            "en": "How much is 100 CHF in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；在线数据失败时不显示结果。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no result is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "瑞郎为什么常被视为避险货币？",
+            "en": "Why is CHF often considered a safe-haven currency?"
+          },
+          "a": {
+            "zh": "这与瑞士经济、金融体系和货币政策有关；本页只做汇率换算，不构成投资建议。",
+            "en": "It is linked to Switzerland's economy, financial system and monetary policy; this page only converts rates and is not investment advice."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sgd-cny",
+      "from": "SGD",
+      "to": "CNY",
+      "zh": "新加坡元到人民币",
+      "en": "Singapore Dollar to Chinese Yuan",
+      "aliases": [
+        "新加坡元",
+        "新币",
+        "人民币",
+        "SGD CNY",
+        "新币人民币汇率",
+        "sgd to cny"
+      ],
+      "intro": {
+        "zh": "新加坡元兑人民币在线参考汇率换算。适合新加坡旅行、留学和跨境购物；实际换汇以银行/支付机构为准。",
+        "en": "Convert SGD to CNY with an online reference rate. Useful for Singapore travel, study and cross-border shopping; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 新币等于多少人民币？",
+            "en": "How much is 100 SGD in CNY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；失败时页面会提示。",
+            "en": "Enter 100 to convert at the current reference rate; if the fetch fails, the page reports it."
+          }
+        },
+        {
+          "q": {
+            "zh": "新币和人民币的汇率大概是多少？",
+            "en": "What is the approximate SGD/CNY rate?"
+          },
+          "a": {
+            "zh": "汇率会变化；以页面当前参考价为准，不要使用过时数字。",
+            "en": "Rates change; use the current reference rate on this page rather than an outdated figure."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eur-usd",
+      "from": "EUR",
+      "to": "USD",
+      "zh": "欧元到美元",
+      "en": "Euro to US Dollar",
+      "aliases": [
+        "欧元",
+        "美元",
+        "EUR USD",
+        "欧元美元汇率",
+        "eur to usd"
+      ],
+      "intro": {
+        "zh": "欧元兑美元在线参考汇率换算。EUR/USD 是全球交易量最大的货币对之一；本页提供参考价，不构成交易建议。",
+        "en": "Convert EUR to USD with an online reference rate. EUR/USD is one of the most traded currency pairs; this page provides a reference rate, not trading advice."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 欧元等于多少美元？",
+            "en": "How much is 100 EUR in USD?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；在线数据失败时不显示估算。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no estimate is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "EUR/USD 是什么意思？",
+            "en": "What does EUR/USD mean?"
+          },
+          "a": {
+            "zh": "表示 1 欧元可以兑换多少美元；前面是基础货币，后面是报价货币。",
+            "en": "It means how many US dollars one euro can buy; the first currency is the base and the second is the quote."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jpy-usd",
+      "from": "JPY",
+      "to": "USD",
+      "zh": "日元到美元",
+      "en": "Japanese Yen to US Dollar",
+      "aliases": [
+        "日元",
+        "美元",
+        "JPY USD",
+        "日元美元汇率",
+        "jpy to usd"
+      ],
+      "intro": {
+        "zh": "日元兑美元在线参考汇率换算。日元金额通常较大，注意单位；参考价不是银行成交价。",
+        "en": "Convert JPY to USD with an online reference rate. Yen amounts are large; check the unit. The reference rate is not a bank transaction price."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "10000 日元等于多少美元？",
+            "en": "How much is 10,000 JPY in USD?"
+          },
+          "a": {
+            "zh": "输入 10000 后按当前参考价换算；失败时页面会提示。",
+            "en": "Enter 10,000 to convert at the current reference rate; if the fetch fails, the page reports it."
+          }
+        },
+        {
+          "q": {
+            "zh": "日元为什么金额很大？",
+            "en": "Why are yen amounts so large?"
+          },
+          "a": {
+            "zh": "日元的货币单位面额较大，同样购买力的金额数字会比美元大；换算时看汇率即可。",
+            "en": "The yen has a larger numeric denomination; the same purchasing power produces a larger number than in USD. Use the rate for conversion."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gbp-usd",
+      "from": "GBP",
+      "to": "USD",
+      "zh": "英镑到美元",
+      "en": "British Pound to US Dollar",
+      "aliases": [
+        "英镑",
+        "美元",
+        "GBP USD",
+        "英镑美元汇率",
+        "gbp to usd"
+      ],
+      "intro": {
+        "zh": "英镑兑美元在线参考汇率换算。GBP/USD 常被称为「 cable 」；本页只做参考价换算，不构成交易建议。",
+        "en": "Convert GBP to USD with an online reference rate. GBP/USD is often called cable; this page only provides reference conversion, not trading advice."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 英镑等于多少美元？",
+            "en": "How much is 100 GBP in USD?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价换算；在线数据失败时不显示结果。",
+            "en": "Enter 100 to convert at the current reference rate; if the live data fails, no result is shown."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么英镑比美元贵？",
+            "en": "Why is the pound worth more than the dollar?"
+          },
+          "a": {
+            "zh": "汇率由市场、利率、经济和政治等因素共同决定；本页不做预测。",
+            "en": "Exchange rates reflect markets, interest rates, the economy and politics; this page does not forecast them."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eur-gbp",
+      "from": "EUR",
+      "to": "GBP",
+      "zh": "欧元到英镑",
+      "en": "Euro to British Pound",
+      "aliases": [
+        "欧元",
+        "英镑",
+        "EUR GBP",
+        "欧元英镑汇率",
+        "eur to gbp"
+      ],
+      "intro": {
+        "zh": "查看欧元兑英镑的在线参考汇率、金额换算和近 30 天走势。欧元区和英国经济联系紧密，EUR/GBP 常受利率、通胀和贸易消息影响；实际换汇以银行/支付机构为准。",
+        "en": "Check the latest online EUR/GBP reference rate, convert amounts and view a 30-day trend. The euro area and the UK are closely linked, so EUR/GBP reacts to rates, inflation and trade news; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 欧元等于多少英镑？",
+            "en": "How much is 100 EUR in GBP?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价即时显示；在线数据失败时页面会提示，不给出估算值。",
+            "en": "Enter 100 to see the current reference conversion; if live data fails, the page reports it and gives no estimate."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么和银行报价不一样？",
+            "en": "Why is it different from my bank?"
+          },
+          "a": {
+            "zh": "这里是中间参考价；银行和支付机构会加减买卖差价并收取手续费。",
+            "en": "This is a mid-market reference rate; banks and providers add spreads and fees."
+          }
+        },
+        {
+          "q": {
+            "zh": "周末会更新吗？",
+            "en": "Do rates update on weekends?"
+          },
+          "a": {
+            "zh": "通常不会。周末和节假日一般沿用最近一个工作日的数据，页头会显示数据日期。",
+            "en": "Usually not. Weekends and holidays use the latest business-day data shown at the top."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aud-usd",
+      "from": "AUD",
+      "to": "USD",
+      "zh": "澳元到美元",
+      "en": "Australian Dollar to US Dollar",
+      "aliases": [
+        "澳元",
+        "美元",
+        "AUD USD",
+        "澳元美元汇率",
+        "aud to usd"
+      ],
+      "intro": {
+        "zh": "查看澳元兑美元的在线参考汇率、金额换算和近 30 天走势。澳元对大宗商品价格和全球风险偏好较敏感，汇率波动通常比主要储备货币更大；仅供参考，不构成交易建议。",
+        "en": "Check the latest online AUD/USD reference rate, convert amounts and view a 30-day trend. The Australian dollar is sensitive to commodity prices and global risk appetite, so it often moves more than major reserve currencies; for reference only, not trading advice."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 澳元等于多少美元？",
+            "en": "How many USD are in 1 AUD?"
+          },
+          "a": {
+            "zh": "按当前参考价即时显示；所有在线源失败时页面会明确提示，不显示旧汇率。",
+            "en": "The current reference rate is shown live; if every source fails, the page reports it and shows no old rate."
+          }
+        },
+        {
+          "q": {
+            "zh": "澳元为什么波动较大？",
+            "en": "Why does AUD move more?"
+          },
+          "a": {
+            "zh": "澳大利亚经济与矿产、能源出口相关，全球商品价格和风险情绪会放大汇率波动。",
+            "en": "Australia exports commodities and energy, so global prices and risk sentiment can amplify currency moves."
+          }
+        },
+        {
+          "q": {
+            "zh": "可以直接用这个价格换汇吗？",
+            "en": "Can I exchange at this rate?"
+          },
+          "a": {
+            "zh": "不能。这是参考价，不含银行点差和手续费，实际成交价以机构报价为准。",
+            "en": "No. This is a reference rate excluding bank spreads and fees; the provider quote applies."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "chf-usd",
+      "from": "CHF",
+      "to": "USD",
+      "zh": "瑞士法郎到美元",
+      "en": "Swiss Franc to US Dollar",
+      "aliases": [
+        "瑞士法郎",
+        "瑞郎",
+        "美元",
+        "CHF USD",
+        "瑞郎美元汇率",
+        "chf to usd"
+      ],
+      "intro": {
+        "zh": "查看瑞士法郎兑美元的在线参考汇率、金额换算和近 30 天走势。瑞郎常被视为避险货币，在市场紧张时可能走强；瑞士央行政策也会影响汇率。仅供参考，不构成投资建议。",
+        "en": "Check the latest online CHF/USD reference rate, convert amounts and view a 30-day trend. The franc is often treated as a safe-haven currency and may strengthen during stress; Swiss National Bank policy also matters. For reference only, not investment advice."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 瑞郎等于多少美元？",
+            "en": "How many USD are in 1 CHF?"
+          },
+          "a": {
+            "zh": "按当前参考价即时显示；失败时页面提示数据获取失败，不给出结果。",
+            "en": "The current reference rate is shown live; on failure the page reports it and gives no result."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么瑞郎常被当作避险货币？",
+            "en": "Why is CHF a safe haven?"
+          },
+          "a": {
+            "zh": "瑞士政治和金融体系稳定、经常账户顺差，市场紧张时资金常流入瑞郎。",
+            "en": "Switzerland has a stable political and financial system and a current-account surplus, attracting flows during stress."
+          }
+        },
+        {
+          "q": {
+            "zh": "周末汇率会变吗？",
+            "en": "Do rates change on weekends?"
+          },
+          "a": {
+            "zh": "外汇市场周末休市；页面通常沿用最近工作日的数据并标注日期。",
+            "en": "The FX market is closed on weekends; the page uses the latest business-day data and shows its date."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cad-usd",
+      "from": "CAD",
+      "to": "USD",
+      "zh": "加元到美元",
+      "en": "Canadian Dollar to US Dollar",
+      "aliases": [
+        "加元",
+        "美元",
+        "CAD USD",
+        "加元美元汇率",
+        "cad to usd"
+      ],
+      "intro": {
+        "zh": "查看加元兑美元的在线参考汇率、金额换算和近 30 天走势。加拿大与美国贸易联系紧密，加元也受原油价格影响；两国时区和结算习惯不同，跨境付款前先确认费用。",
+        "en": "Check the latest online CAD/USD reference rate, convert amounts and view a 30-day trend. Canada and the US are closely linked by trade, and the loonie is also sensitive to oil prices. Confirm fees before cross-border payments."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 加元等于多少美元？",
+            "en": "How many USD are in 1 CAD?"
+          },
+          "a": {
+            "zh": "按当前参考价即时显示；在线数据失败时页面不显示估算值。",
+            "en": "The current reference rate is shown live; the page gives no estimate if live data fails."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么加元受油价影响？",
+            "en": "Why is CAD affected by oil?"
+          },
+          "a": {
+            "zh": "加拿大是重要能源出口国，油价变化会影响贸易收入和加元需求。",
+            "en": "Canada is a major energy exporter, so oil prices affect export income and demand for the loonie."
+          }
+        },
+        {
+          "q": {
+            "zh": "这个汇率含手续费吗？",
+            "en": "Does the rate include fees?"
+          },
+          "a": {
+            "zh": "不含。参考价不包含银行点差、电汇费或支付平台费用。",
+            "en": "No. The reference rate excludes bank spreads, wire fees and payment-platform charges."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sgd-usd",
+      "from": "SGD",
+      "to": "USD",
+      "zh": "新加坡元到美元",
+      "en": "Singapore Dollar to US Dollar",
+      "aliases": [
+        "新加坡元",
+        "新币",
+        "美元",
+        "SGD USD",
+        "新币美元汇率",
+        "sgd to usd"
+      ],
+      "intro": {
+        "zh": "查看新加坡元兑美元的在线参考汇率、金额换算和近 30 天走势。新加坡是亚洲金融和贸易中心，SGD 受区域贸易、利率和资金流动影响；数据仅供参考，实际换汇以机构报价为准。",
+        "en": "Check the latest online SGD/USD reference rate, convert amounts and view a 30-day trend. Singapore is a regional finance and trade hub, so SGD is influenced by trade, interest rates and capital flows. Reference only; actual exchange rates vary by provider."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 新币等于多少美元？",
+            "en": "How many USD are in 1 SGD?"
+          },
+          "a": {
+            "zh": "按当前参考价即时显示；失败时明确提示数据获取失败。",
+            "en": "The current reference rate is shown live; failures are reported explicitly."
+          }
+        },
+        {
+          "q": {
+            "zh": "新币和人民币怎么换？",
+            "en": "How do I convert SGD to CNY?"
+          },
+          "a": {
+            "zh": "可以先看 SGD/USD，再看 USD/CNY，或用汇率页的任意币种互换；交叉汇率会有舍入误差。",
+            "en": "Use SGD/USD and USD/CNY, or the currency converter for any pair; cross rates include rounding."
+          }
+        },
+        {
+          "q": {
+            "zh": "周末和节假日更新吗？",
+            "en": "Do rates update on weekends and holidays?"
+          },
+          "a": {
+            "zh": "通常不更新，沿用最近工作日的数据；页头会显示实际数据日期。",
+            "en": "Usually not; the latest business-day data is used and its date is shown at the top."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eur-jpy",
+      "from": "EUR",
+      "to": "JPY",
+      "zh": "欧元到日元",
+      "en": "Euro to Japanese Yen",
+      "aliases": [
+        "欧元",
+        "日元",
+        "EUR JPY",
+        "欧元日元汇率",
+        "eur to jpy"
+      ],
+      "intro": {
+        "zh": "查看欧元兑日元的在线参考汇率、金额换算和近 30 天走势。EUR/JPY 是主要交叉盘之一，受欧洲和日本利率差、避险情绪影响较大；汇率波动可能比直盘更明显，仅供参考。",
+        "en": "Check the latest online EUR/JPY reference rate, convert amounts and view a 30-day trend. EUR/JPY is a major cross rate and is sensitive to the euro-area/Japan rate differential and risk sentiment; it can move more than major pairs. Reference only."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "100 欧元等于多少日元？",
+            "en": "How much is 100 EUR in JPY?"
+          },
+          "a": {
+            "zh": "输入 100 后按当前参考价即时显示；在线数据失败时不给出估算。",
+            "en": "Enter 100 for the current reference conversion; no estimate is given if live data fails."
+          }
+        },
+        {
+          "q": {
+            "zh": "日元为什么经常是低息货币？",
+            "en": "Why is JPY often a low-yield currency?"
+          },
+          "a": {
+            "zh": "日本长期维持低利率，日元常被用于融资交易，风险情绪变化会放大其波动。",
+            "en": "Japan has kept rates low for a long time, so JPY is often used for funding trades, amplifying moves when risk sentiment changes."
+          }
+        },
+        {
+          "q": {
+            "zh": "在哪里看历史走势？",
+            "en": "Where is the historical trend?"
+          },
+          "a": {
+            "zh": "页面下方有近 30 天走势；如果走势接口失败，汇率换算仍可使用。",
+            "en": "A 30-day chart appears below; if the chart API fails, conversion still works."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gbp-jpy",
+      "from": "GBP",
+      "to": "JPY",
+      "zh": "英镑到日元",
+      "en": "British Pound to Japanese Yen",
+      "aliases": [
+        "英镑",
+        "日元",
+        "GBP JPY",
+        "英镑日元汇率",
+        "gbp to jpy"
+      ],
+      "intro": {
+        "zh": "查看英镑兑日元的在线参考汇率、金额换算和近 30 天走势。GBP/JPY 以波动较大著称，受英国通胀、利率预期和全球风险偏好影响；仅供参考，不构成交易建议。",
+        "en": "Check the latest online GBP/JPY reference rate, convert amounts and view a 30-day trend. GBP/JPY is known for volatility and reacts to UK inflation, rate expectations and global risk appetite. Reference only, not trading advice."
+      },
+      "faq": [
+        {
+          "q": {
+            "zh": "1 英镑等于多少日元？",
+            "en": "How many JPY are in 1 GBP?"
+          },
+          "a": {
+            "zh": "按当前参考价即时显示；所有在线源失败时页面会直接报错。",
+            "en": "The current reference rate is shown live; if every source fails, the page reports it directly."
+          }
+        },
+        {
+          "q": {
+            "zh": "为什么 GBP/JPY 波动大？",
+            "en": "Why is GBP/JPY volatile?"
+          },
+          "a": {
+            "zh": "英镑和日元都受各自央行政策和风险情绪影响，两个方向的变化可能叠加。",
+            "en": "Both currencies react to their central banks and risk sentiment, and the moves can compound."
+          }
+        },
+        {
+          "q": {
+            "zh": "这个页面能用于交易吗？",
+            "en": "Can I trade from this page?"
+          },
+          "a": {
+            "zh": "不能。页面只提供公开参考价和换算，不构成投资或交易建议。",
+            "en": "No. It provides public reference rates and conversion only, not investment or trading advice."
+          }
+        }
+      ]
+    }
+  ]
+}
