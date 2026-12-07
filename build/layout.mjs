@@ -47,7 +47,7 @@ function navLinks(lang) {
     ['https://ask.netcn.org/', 'ask', isEn(lang) ? 'Science Q&A' : '科学问答'],
     ['https://quiz.netcn.org/', 'quiz', isEn(lang) ? 'Brain Teasers' : '头脑体操'],
     [urlFor(lang, ''), 'tools', isEn(lang) ? 'Tools' : '工具箱'],
-    ['https://template.netcn.org/' + (isEn(lang) ? 'en/' : ''), 'template', isEn(lang) ? 'Templates' : '模板库'],
+    ['https://tpl.netcn.org/' + (isEn(lang) ? 'en/' : ''), 'template', isEn(lang) ? 'Templates' : '模板库'],
     ['https://sky.netcn.org/', 'sky', isEn(lang) ? 'Sky Watch' : '火烧云'],
     ['https://game.netcn.org/', 'game', isEn(lang) ? 'Games' : '玩游戏']
   ];
@@ -147,7 +147,7 @@ function footer(lang) {
     ['https://ask.netcn.org/', 'ask', isEn(lang) ? 'Science Q&A' : '科学问答'],
     ['https://quiz.netcn.org/', 'quiz', isEn(lang) ? 'Brain Teasers' : '头脑体操'],
     [urlFor(lang, ''), 'tools', isEn(lang) ? 'Tools' : '工具箱'],
-    ['https://template.netcn.org/' + (isEn(lang) ? 'en/' : ''), 'template', isEn(lang) ? 'Templates' : '模板库'],
+    ['https://tpl.netcn.org/' + (isEn(lang) ? 'en/' : ''), 'template', isEn(lang) ? 'Templates' : '模板库'],
     ['https://sky.netcn.org/', 'sky', isEn(lang) ? 'Sky Watch' : '火烧云'],
     ['https://game.netcn.org/', 'game', isEn(lang) ? 'Games' : '玩游戏']
   ];
