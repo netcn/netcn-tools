@@ -1,5 +1,5 @@
 /* netcn tools service worker · 20261207h4 */
-const CACHE = 'netcn-tools-20261207h4';
+const CACHE = 'web-tools-calculators-20261207h4';
 const CORE = [
   "/",
   "/en/",
