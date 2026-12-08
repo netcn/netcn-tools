@@ -1,5 +1,5 @@
 /* netcn tools service worker · 20261207h4 */
-const CACHE = 'web-tools-calculators-20261207h4';
+const CACHE = 'web-tools-calculators-20261208f1';
 const CORE = [
   "/",
   "/en/",
@@ -23,7 +23,7 @@ const CORE = [
   "/assets/icon-192.png",
   "/assets/icon-512.png",
   "/assets/icon.svg",
-  "/shell/shell.js?v=20261207f1",
+  "/shell/shell.js?v=20261208f1",
   "/shell/netcn-shell.css?v=20261207a2",
   "/shell/netcn-ui.css?v=20261207a2"
 ];

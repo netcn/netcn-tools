@@ -1,6 +1,6 @@
 const SITE = 'https://tools.netcn.org';
 const ASSET = '20261207h4';
-const SHELL_JS = '20261207f1';
+const SHELL_JS = '20261208f1';
 const SHELL_CSS = '20261207a2';
 
 export { SITE, ASSET, SHELL_JS, SHELL_CSS };
