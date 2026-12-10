@@ -2284,7 +2284,7 @@ function buildServiceWorker() {
     `/shell/netcn-ui.css?v=${SHELL_CSS}`
   ];
   writeFile('sw.js', `/* netcn tools service worker · ${ASSET} */
-const CACHE = 'web-tools-calculators-${ASSET}';
+const CACHE = 'web-tools-calculators-${SHELL_JS}';
 const CORE = ${JSON.stringify(core, null, 2)};
 
 self.addEventListener('install', (event) => {

@@ -26,13 +26,13 @@
   <link rel="stylesheet" href="/assets/tools.css?v=20261207h4">
   <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261207a2">
   <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261207a2">
-  <script src="/shell/shell.js?v=20261208f1"></script>
+  <script src="/shell/shell.js?v=20261210a1"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"UUID 生成 | netcn 工具","description":"生成符合 UUID v4 格式的随机标识符，一次可生成 1、5、10 或 50 个，支持大写和复制。使用浏览器的加密随机数接口，适合测试数据、数据库主键和临时标识。","url":"https://tools.netcn.org/text/uuid/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Text","item":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":3,"name":"UUID 生成","item":"https://tools.netcn.org/text/uuid/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"UUID 会重复吗？","acceptedAnswer":{"@type":"Answer","text":"理论上可能，但 v4 的随机空间极大，正常使用中碰撞概率可以忽略。"}},{"@type":"Question","name":"UUID 可以当密码吗？","acceptedAnswer":{"@type":"Answer","text":"不建议。UUID 不是为保密设计的，应使用专用的随机令牌和密码哈希。"}},{"@type":"Question","name":"支持 UUID v7 吗？","acceptedAnswer":{"@type":"Answer","text":"本页只生成 v4；v7 需要时间排序语义，后续可作为独立工具。"}}]}]}</script>
 </head>
 <body class="tools-page">
 <nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
   <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
-  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://tpl.netcn.org/" data-nc-to="template">模板库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="template">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
   <form class="nc-search has-icon" action="/search/" method="get">
     <span class="search-icon" aria-hidden="true">⌕</span>
     <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
@@ -87,7 +87,7 @@
 </main>
 <footer class="nc-foot">
   <nav class="nc-foot-nav" aria-label="netcn 站点">
-<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://tpl.netcn.org/" data-nc-to="template">模板库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="template">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
   </nav>
   <span class="nc-foot-note">CC BY 4.0 · netcn.org</span>
   <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
