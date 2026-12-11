@@ -1,7 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+/* 版本常量唯一源：core/sites.json（批次 1 收编；改版本只改 sites.json） */
+const SITE_CFG = JSON.parse(fs.readFileSync(path.resolve(HERE, '../../core/sites.json'), 'utf8'));
+
 const SITE = 'https://tools.netcn.org';
-const ASSET = '20261207h4';
-const SHELL_JS = '20261210a1';
-const SHELL_CSS = '20261207a2';
+const ASSET = SITE_CFG.version;
+const SHELL_JS = SITE_CFG.version;
+const SHELL_CSS = SITE_CFG.version;
 
 export { SITE, ASSET, SHELL_JS, SHELL_CSS };
 
