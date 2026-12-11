@@ -23,10 +23,10 @@
   <meta property="og:description" content="把文本编码成 Base64，或把 Base64 解码回文本。使用 UTF-8 处理中文和 emoji，避免传统 btoa 对非 Latin-1 字符报错；适合调试接口、邮件头和简单数据嵌入。">
   <meta property="og:url" content="https://tools.netcn.org/text/base64/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/tools.css?v=20261211a1">
-  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a1">
-  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a1">
-  <script src="/shell/shell.js?v=20261211a1"></script>
+  <link rel="stylesheet" href="/assets/tools.css?v=20261211a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a2">
+  <script src="/shell/shell.js?v=20261211a2"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"Base64 编解码 | netcn 工具","description":"把文本编码成 Base64，或把 Base64 解码回文本。使用 UTF-8 处理中文和 emoji，避免传统 btoa 对非 Latin-1 字符报错；适合调试接口、邮件头和简单数据嵌入。","url":"https://tools.netcn.org/text/base64/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Text","item":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":3,"name":"Base64 编解码","item":"https://tools.netcn.org/text/base64/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Base64 能加密吗？","acceptedAnswer":{"@type":"Answer","text":"不能。它只是可逆编码，不提供任何保密性。"}},{"@type":"Question","name":"为什么中文会报错？","acceptedAnswer":{"@type":"Answer","text":"浏览器旧接口 btoa 只接受 Latin-1；本工具先按 UTF-8 转字节，再编码，所以支持中文。"}},{"@type":"Question","name":"解码失败怎么办？","acceptedAnswer":{"@type":"Answer","text":"检查是否包含非 Base64 字符、是否缺填充或数据被截断；可先去掉空格和换行再试。"}}]}]}</script>
 </head>
 <body class="tools-page">
@@ -95,8 +95,8 @@
   <span class="nc-foot-site">工具站 · 本地计算</span>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/tools.js?v=20261211a1"></script>
-<script src="/assets/text-tools.js?v=20261211a1"></script>
+<script src="/assets/tools.js?v=20261211a2"></script>
+<script src="/assets/text-tools.js?v=20261211a2"></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 </body>
 </html>

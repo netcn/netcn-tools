@@ -23,10 +23,10 @@
   <meta property="og:description" content="输入数字和小数位数，选择四舍五入、银行家舍入、向上、向下或截断，输出结果以及上下界和误差。适合作业、报表和编程对拍；注意 JavaScript 浮点数和 Excel 的舍入规则可能不同。">
   <meta property="og:url" content="https://tools.netcn.org/study/rounding/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/tools.css?v=20261211a1">
-  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a1">
-  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a1">
-  <script src="/shell/shell.js?v=20261211a1"></script>
+  <link rel="stylesheet" href="/assets/tools.css?v=20261211a2">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a2">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a2">
+  <script src="/shell/shell.js?v=20261211a2"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"四舍五入 / 小数位 | netcn 工具","description":"输入数字和小数位数，选择四舍五入、银行家舍入、向上、向下或截断，输出结果以及上下界和误差。适合作业、报表和编程对拍；注意 JavaScript 浮点数和 Excel 的舍入规则可能不同。","url":"https://tools.netcn.org/study/rounding/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"学习 / 办公 / 开发","item":"https://tools.netcn.org/study/"},{"@type":"ListItem","position":3,"name":"四舍五入 / 小数位","item":"https://tools.netcn.org/study/rounding/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什么是银行家舍入？","acceptedAnswer":{"@type":"Answer","text":"恰好一半时取偶数，例如 2.5→2、3.5→4。"}},{"@type":"Question","name":"为什么 1.005 保留两位不是 1.01？","acceptedAnswer":{"@type":"Answer","text":"二进制浮点表示可能略小于 1.005，本工具按数值实际大小处理。"}},{"@type":"Question","name":"向上和向下怎么定义？","acceptedAnswer":{"@type":"Answer","text":"向上向正无穷，向下向负无穷；截断是去掉小数部分。"}}]}]}</script>
 </head>
 <body class="tools-page">
@@ -95,8 +95,8 @@
   <span class="nc-foot-site">工具站 · 本地计算</span>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/tools.js?v=20261211a1"></script>
-<script src="/assets/calc-tools.js?v=20261211a1"></script>
+<script src="/assets/tools.js?v=20261211a2"></script>
+<script src="/assets/calc-tools.js?v=20261211a2"></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 </body>
 </html>
