@@ -23,16 +23,16 @@
   <meta property="og:description" content="输入账单金额、小费百分比和人数，算出小费、总额和每人应付。适合餐厅、出租车和外卖；不同国家的小费习惯差异很大，先确认是否已含服务费。">
   <meta property="og:url" content="https://tools.netcn.org/money/tip/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/tools.css?v=20261211a3">
-  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a3">
-  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a3">
-  <script src="/shell/shell.js?v=20261211a3"></script>
+  <link rel="stylesheet" href="/assets/tools.css?v=20261211a4">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a4">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a4">
+  <script src="/shell/shell.js?v=20261211a4"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"小费计算 | netcn 工具","description":"输入账单金额、小费百分比和人数，算出小费、总额和每人应付。适合餐厅、出租车和外卖；不同国家的小费习惯差异很大，先确认是否已含服务费。","url":"https://tools.netcn.org/money/tip/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"算钱","item":"https://tools.netcn.org/money/"},{"@type":"ListItem","position":3,"name":"小费计算","item":"https://tools.netcn.org/money/tip/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"小费应该按税前还是税后？","acceptedAnswer":{"@type":"Answer","text":"都可以，常见做法是按税前金额；按税后算会略高。"}},{"@type":"Question","name":"服务费已包含还要给小费吗？","acceptedAnswer":{"@type":"Answer","text":"看当地习惯；已含服务费时通常不必再给，或只补少量。"}},{"@type":"Question","name":"多人怎么分摊？","acceptedAnswer":{"@type":"Answer","text":"总额除以人数即可；本工具按平均分摊计算。"}}]}]}</script>
 </head>
 <body class="tools-page">
 <nav class="nc-shell" data-nc="tools" aria-label="netcn 站点导航">
   <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">工具</span></a>
-  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="template">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
   <form class="nc-search has-icon" action="/search/" method="get">
     <span class="search-icon" aria-hidden="true">⌕</span>
     <input type="search" name="q" placeholder="搜索工具..." aria-label="搜索">
@@ -95,15 +95,15 @@
 </main>
 <footer class="nc-foot">
   <nav class="nc-foot-nav" aria-label="netcn 站点">
-<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="template">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
+<a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="/" data-nc-to="tools" aria-current="page">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a>
   </nav>
   <span class="nc-foot-note">CC BY 4.0 · netcn.org</span>
   <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
   <span class="nc-foot-site">工具站 · 本地计算</span>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/tools.js?v=20261211a3"></script>
-<script src="/assets/calc-tools.js?v=20261211a3"></script>
+<script src="/assets/tools.js?v=20261211a4"></script>
+<script src="/assets/calc-tools.js?v=20261211a4"></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 </body>
 </html>

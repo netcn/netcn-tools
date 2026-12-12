@@ -1,31 +1,31 @@
-/* netcn tools service worker · 20261211a3 */
-const CACHE = 'web-tools-calculators-20261211a3';
+/* netcn tools service worker · 20261211a4 */
+const CACHE = 'web-tools-calculators-20261211a4';
 const CORE = [
   "/",
   "/en/",
   "/offline.html",
   "/manifest.webmanifest",
   "/favicon.ico",
-  "/assets/tools.css?v=20261211a3",
-  "/assets/tools.js?v=20261211a3",
-  "/assets/units.js?v=20261211a3",
-  "/assets/fx-core.js?v=20261211a3",
-  "/assets/fx.js?v=20261211a3",
-  "/assets/rates.js?v=20261211a3",
-  "/assets/travel.js?v=20261211a3",
-  "/assets/time-core.js?v=20261211a3",
-  "/assets/time.js?v=20261211a3",
-  "/assets/text-tools.js?v=20261211a3",
-  "/assets/image-tools.js?v=20261211a3",
-  "/assets/pdf-tools.js?v=20261211a3",
-  "/assets/calc-tools.js?v=20261211a3",
-  "/assets/search.js?v=20261211a3",
+  "/assets/tools.css?v=20261211a4",
+  "/assets/tools.js?v=20261211a4",
+  "/assets/units.js?v=20261211a4",
+  "/assets/fx-core.js?v=20261211a4",
+  "/assets/fx.js?v=20261211a4",
+  "/assets/rates.js?v=20261211a4",
+  "/assets/travel.js?v=20261211a4",
+  "/assets/time-core.js?v=20261211a4",
+  "/assets/time.js?v=20261211a4",
+  "/assets/text-tools.js?v=20261211a4",
+  "/assets/image-tools.js?v=20261211a4",
+  "/assets/pdf-tools.js?v=20261211a4",
+  "/assets/calc-tools.js?v=20261211a4",
+  "/assets/search.js?v=20261211a4",
   "/assets/icon-192.png",
   "/assets/icon-512.png",
   "/assets/icon.svg",
-  "/shell/shell.js?v=20261211a3",
-  "/shell/netcn-shell.css?v=20261211a3",
-  "/shell/netcn-ui.css?v=20261211a3"
+  "/shell/shell.js?v=20261211a4",
+  "/shell/netcn-shell.css?v=20261211a4",
+  "/shell/netcn-ui.css?v=20261211a4"
 ];
 
 self.addEventListener('install', (event) => {
