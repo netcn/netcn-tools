@@ -23,10 +23,10 @@
   <meta property="og:description" content="输入密码，估算字符集大小、熵（bits）和离线暴力破解时间，并给出改进建议。适合检查密码复杂度；估算假设攻击者拥有高速哈希设备，实际风险还受泄露和复用影响。">
   <meta property="og:url" content="https://tools.netcn.org/text/password-strength/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/tools.css?v=20261211a2">
-  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a2">
-  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a2">
-  <script src="/shell/shell.js?v=20261211a2"></script>
+  <link rel="stylesheet" href="/assets/tools.css?v=20261211a3">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a3">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a3">
+  <script src="/shell/shell.js?v=20261211a3"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"密码强度 | netcn 工具","description":"输入密码，估算字符集大小、熵（bits）和离线暴力破解时间，并给出改进建议。适合检查密码复杂度；估算假设攻击者拥有高速哈希设备，实际风险还受泄露和复用影响。","url":"https://tools.netcn.org/text/password-strength/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Text","item":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":3,"name":"密码强度","item":"https://tools.netcn.org/text/password-strength/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"熵多少算强？","acceptedAnswer":{"@type":"Answer","text":"一般 60 bits 以上较好，80 bits 以上更强；还要看是否泄露和复用。"}},{"@type":"Question","name":"密码会发送到服务器吗？","acceptedAnswer":{"@type":"Answer","text":"不会，全部在浏览器本地计算。"}},{"@type":"Question","name":"为什么常见密码熵也高？","acceptedAnswer":{"@type":"Answer","text":"本工具按字符集估算理论上限，常见密码会被字典攻击快速猜到。"}}]}]}</script>
 </head>
 <body class="tools-page">
@@ -97,8 +97,8 @@
   <span class="nc-foot-site">工具站 · 本地计算</span>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/tools.js?v=20261211a2"></script>
-<script src="/assets/text-tools.js?v=20261211a2"></script>
+<script src="/assets/tools.js?v=20261211a3"></script>
+<script src="/assets/text-tools.js?v=20261211a3"></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 </body>
 </html>

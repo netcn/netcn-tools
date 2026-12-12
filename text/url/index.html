@@ -23,10 +23,10 @@
   <meta property="og:description" content="使用 encodeURIComponent 对查询参数值进行百分号编码，或把 %E4%B8%AD 这样的编码解码回文本。适合拼接 API 参数、调试链接和处理中文搜索词。">
   <meta property="og:url" content="https://tools.netcn.org/text/url/">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="/assets/tools.css?v=20261211a2">
-  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a2">
-  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a2">
-  <script src="/shell/shell.js?v=20261211a2"></script>
+  <link rel="stylesheet" href="/assets/tools.css?v=20261211a3">
+  <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261211a3">
+  <link rel="stylesheet" href="/shell/netcn-ui.css?v=20261211a3">
+  <script src="/shell/shell.js?v=20261211a3"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tools.netcn.org/#website","name":"netcn 工具","url":"https://tools.netcn.org/","inLanguage":"zh-CN"},{"@type":"WebApplication","name":"URL 编解码 | netcn 工具","description":"使用 encodeURIComponent 对查询参数值进行百分号编码，或把 %E4%B8%AD 这样的编码解码回文本。适合拼接 API 参数、调试链接和处理中文搜索词。","url":"https://tools.netcn.org/text/url/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.netcn.org/"},{"@type":"ListItem","position":2,"name":"Text","item":"https://tools.netcn.org/text/"},{"@type":"ListItem","position":3,"name":"URL 编解码","item":"https://tools.netcn.org/text/url/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"encodeURI 和 encodeURIComponent 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"encodeURI 保留 :/?#& 等结构字符；encodeURIComponent 会把它们也编码，适合参数值。"}},{"@type":"Question","name":"空格会变成什么？","acceptedAnswer":{"@type":"Answer","text":"编码后变成 %20；表单提交有时会把空格写成 +，解码时两种都可能遇到。"}},{"@type":"Question","name":"为什么中文解码后是乱码？","acceptedAnswer":{"@type":"Answer","text":"原链接可能使用 GBK 等非 UTF-8 编码；本工具按 UTF-8 解码，无法自动识别所有旧编码。"}}]}]}</script>
 </head>
 <body class="tools-page">
@@ -95,8 +95,8 @@
   <span class="nc-foot-site">工具站 · 本地计算</span>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/assets/tools.js?v=20261211a2"></script>
-<script src="/assets/text-tools.js?v=20261211a2"></script>
+<script src="/assets/tools.js?v=20261211a3"></script>
+<script src="/assets/text-tools.js?v=20261211a3"></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 </body>
 </html>
